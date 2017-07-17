@@ -1,7 +1,7 @@
-# Welcome to the clincoded wiki!
+# Welcome to the ClinGen wiki!
 
 Website: https://curation.clinicalgenome.org
 
 Demo Website: https://curation-test.clinicalgenome.org
 
-Signup: clingen-helpdesk@stanford.edu
+User Signup: clingen-helpdesk@lists.stanford.edu
