@@ -2,6 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
+* Homepage text updated for both test and production interfaces
 * Updated text on landing page for unregistered users that have gone through Auth0 process
 * HPO browser link added to free text part of disease modal (where HPO terms is an option)
 
@@ -9,25 +10,24 @@
 * Added additional score options of 0.1 and 0.25 to Individual (proband) forms for "Score" and "Review"
 * Prevent (gray out) option to "Score" when checkbox not checked in Experimental
 * Require curator to select Case Information Type once they have selected Score as status
-* 
+* OLS links removed from Experimental sections
 
 ### Variant Curation Interface (GCI)
 * REVEL data now available via MyVariant.info API (instead of from PredictVar API, which is no longer accessible)
 * Fixed broken link to HumanSplicingFinder
 * BP6 and PP5 criteria have now been made not editable
-* 
-
+* Evidence Summary free text box added to Summary
+* ClinVar Interpretations tables relabeled on Basic Info tab
+* Highest MAF text updated in Population tab
+* ExAC Population data now sorted by descending allele frequency
+* "Segregation/Case" tab renamed to "Case/Segregation"
+* Links to ExAC coverage region now provided for variants not found in ExAC
 
 ### Bug Fixes
 * Fixed bug where curators unable to save Family when no variant added
 * Fixed Copy disease from Associated Family button which appears after deleting disease from proband when no Family disease
-* 
+* AWS test instances failure fixed
 
-
-
-
-
-### Variant Curation Interface (VCI)
 
 # Release 11 (2017-06-15)
 ## Added functionality and features
