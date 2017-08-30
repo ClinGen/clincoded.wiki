@@ -1,7 +1,31 @@
 # Release 12 (2017-08-31)
 ## Added functionality and features
+
+### Sitewide
+* Updated text on landing page for unregistered users that have gone through Auth0 process
+* HPO browser link added to free text part of disease modal (where HPO terms is an option)
+
 ### Gene Curation Interface (GCI)
+* Added additional score options of 0.1 and 0.25 to Individual (proband) forms for "Score" and "Review"
+* Prevent (gray out) option to "Score" when checkbox not checked in Experimental
+* Require curator to select Case Information Type once they have selected Score as status
 * 
+
+### Variant Curation Interface (GCI)
+* REVEL data now available via MyVariant.info API (instead of from PredictVar API, which is no longer accessible)
+* Fixed broken link to HumanSplicingFinder
+* BP6 and PP5 criteria have now been made not editable
+* 
+
+
+### Bug Fixes
+* Fixed bug where curators unable to save Family when no variant added
+* Fixed Copy disease from Associated Family button which appears after deleting disease from proband when no Family disease
+* 
+
+
+
+
 
 ### Variant Curation Interface (VCI)
 
