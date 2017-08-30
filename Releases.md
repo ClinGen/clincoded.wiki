@@ -25,7 +25,7 @@
 
 ### Bug Fixes
 * Fixed bug where curators unable to save Family when no variant added
-* Fixed Copy disease from Associated Family button which appears after deleting disease from proband when no Family disease
+* Fixed Copy disease from Associated Family button which appeared after deleting disease from proband when no Family disease
 * AWS test instances failure fixed
 
 
