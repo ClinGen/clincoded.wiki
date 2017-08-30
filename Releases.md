@@ -12,7 +12,7 @@
 * OLS links removed from Experimental sections
 * Prevent (gray out) option to "Score" when checkbox not checked in Experimental
 
-### Variant Curation Interface (GCI)
+### Variant Curation Interface (VCI)
 * Evidence Summary free text box added to Summary
 * Highest MAF text updated in Population tab
 * ExAC Population data now sorted by descending allele frequency
