@@ -1,3 +1,8 @@
+# Release 12 (2017-08-31)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* Ability to annotate to Orphanet, Disease Ontology (DO), OMIM, and NCIt (NCI Thesaurus) disease terms present in the Monarch Disease Ontology (MonDO), thus greatly expanding the scope of allowed disease terms (significant data model enhancement required)
+
 # Release 11 (2017-06-15)
 ## Added functionality and features
 ### Gene Curation Interface (GCI)
