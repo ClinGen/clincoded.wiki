@@ -90,6 +90,13 @@
 
 # Release 09 (2016-11-06)
 ## Added functionality and features
+## Sitewide
+* Update to Auth0 authentication system because Persona is shutting down
+* Update of authentication/login information in Help Document
+* “Demo Login” feature that allows user to explore demo/test version of interface with registering their email and password.
+* PubMed modal now returns citation for user to verify before adding to either Gene-Disease record or Variant Interpretation record
+* Update to mode of inheritance list to provide only “core” modes of inheritance to be used for both gene and variant curation
+
 ### Gene Curation Interface (GCI)
 * Restructuring of data model to support new scoring system
 * Addition of Case-Control entry form
@@ -116,13 +123,6 @@
 * ClinVar and ClinGen Allele Registry links on Select Variant page now open in new tab/window
 * Updates to ClinGen’s Allele Registry that return GRCh37 and GRCh38 allele representations allow for the return of Population and Predictive evidence for novel variants registered using either GRCh37 or GRCh38 allele representations.
 * Bug fixes
-
-## Sitewide
-* Update to Auth0 authentication system because Persona is shutting down
-* Update of authentication/login information in Help Document
-* “Demo Login” feature that allows user to explore demo/test version of interface with registering their email and password.
-* PubMed modal now returns citation for user to verify before adding to either Gene-Disease record or Variant Interpretation record
-* Update to mode of inheritance list to provide only “core” modes of inheritance to be used for both gene and variant curation
 
 ## Known Limitations
 ### GCI
