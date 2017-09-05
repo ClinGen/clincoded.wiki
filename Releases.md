@@ -87,3 +87,45 @@
 ### Variant Curation Interface (VCI)
 * Fixed user-reported issue that Interpretations were not displaying correctly in the interface
 * Fixed user-reported issue that gene-centric tab stalled for a specific variant
+
+# Release 09 (2016-11-06)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* Restructuring of data model to support new scoring system
+* Addition of Case-Control entry form
+* Allows curator to add information about a Case Cohort side-by-side with a Control Cohort
+* Provides ability to capture fields needed to evaluate & score the strength of the Case-Control Study
+* Updates to the Family page
+* Required updates to fields to support the capture of information needed for consideration of Segregation and the capture of published LOD scores or calculation of estimated LOD scores, necessary for new scoring framework
+* Addition of fields to capture zygosity, necessary for new scoring framework
+* Direct link to Evidence View in the Variant Curation Interface for variants associated with the Family
+* Direct link to “Curate Variant” page for variants
+* Updates to fields in Demographics section
+* Updates to Individual page
+* Addition of fields to capture zygosity, necessary for new scoring framework
+* Direct link to Evidence View in the Variant Curation Interface for variants associated with the Individual
+* Direct link to “Curate Variant” page for variants
+* Addition of ability to indicate whether proband will be scored, needs review, or provides evidence that contradicts the gene-disease association
+* Updates to “Curate Variant” page
+* Addition of ability to select gene impact of variant, required for scoring
+* Direct link to Evidence View for variant in the Variant Curation Interface
+* Removal of certain fields no longer needed
+* Removal of assessment of Segregation and Variant according to new scoring framework
+
+### Variant Curation Interface (VCI)
+* ClinVar and ClinGen Allele Registry links on Select Variant page now open in new tab/window
+* Updates to ClinGen’s Allele Registry that return GRCh37 and GRCh38 allele representations allow for the return of Population and Predictive evidence for novel variants registered using either GRCh37 or GRCh38 allele representations.
+* Bug fixes
+
+## Sitewide
+* Update to Auth0 authentication system because Persona is shutting down
+* Update of authentication/login information in Help Document
+* “Demo Login” feature that allows user to explore demo/test version of interface with registering their email and password.
+* PubMed modal now returns citation for user to verify before adding to either Gene-Disease record or Variant Interpretation record
+* Update to mode of inheritance list to provide only “core” modes of inheritance to be used for both gene and variant curation
+
+## Known Limitations
+### GCI
+* Scores are not yet calculated for Case Level evidence as this is still somewhat in flux; Experimental evidence scoring will be updated at same time as Case Level
+* Summary View is not yet available as it requires solidified scoring algorithm, which was still in flux at time of this release
+* Gene Curation Interface supports entry of one or two ClinVar VariationIDs or one CinVar VariationID and a non-ClinVar variant using any reasonable representation of that allele (CA IDs strongly encouraged).  Right now, we are not able to support the addition of two non-ClinVar VariationIDs.  When entering one ClinVar variant and a second non-CinVar variant, please enter the ClinVar variant first using its ClinVar VariationID and then add the second non-ClinVar allele.  This and the ability to programmatically add a CA ID (as in the VariationID) will be addressed in the next release.  The ability to capture zygosity is also affected by this issue when the first (or only) variant is a non-ClinVar variant. This issue is also a high priority issue that will be addressed in the next release.
