@@ -59,3 +59,31 @@
 * Fix to "Score" pull-down that affected a second curator's permission to score the evidence when changed back to "No Selection" 
 ## Major Software Updates
 * Update to React 15
+
+# Release 10 (2017-02-20)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* HPO fields: the HPO entry fields have now been increased in size to allow the display of many HPO IDs; additionally, this entry box can now be expanded even further if more room is needed (user request)
+* Model Systems HPO fields: per the request of curators, the HPO fields in this experimental evidence category allow more than one HPO term to be entered
+* Modify Classification pull-down: the calculated classification value (e.g. "Limited") for a Summary has been removed from the Modify classification pull-down to eliminate confusion
+* Modify Classification pull-down: the term "No Reported Evidence" has been added to the Modify Classification pull-down so curators can choose this when they save a Classification that has only Experimental evidence comprising its score
+* The phrase "No reported evidence," initially used to indicate a Summary had not been saved, has been removed from the header and replaced with the word "None" to eliminate confusion (user request)
+* Orphanet colons: Orphanet terms can now be entered with or without a colon separating ORPHA from the id number (e.g. a user can now enter ORPHA15 or ORPHA:15) to make it easier to copy/paste terms directly from the Orphanet (user request)
+
+### Variant Curation Interface (VCI)
+* gnomAD data: although gnomAD data is not yet available for download or via API, we have included a gnomAD section with links to gnomAD data for a variant wherever possible as well as a link to the gnomAD home page (user request)
+* ExAC "mis Z" (corrected missense Z) and "syn Z" (corrected synonymous Z) scores (for "All ExAC," "Non-psych," and "Non-TCGA" datasets) have been added to the gene-centric tab (user request)
+* Orphanet colons: Orphanet terms can now be entered with or without a colon separating ORPHA from the id number (e.g. a user can now enter ORPHA15 or ORPHA:15) to make it easier to copy/paste terms directly from the Orphanet site (user request)
+
+## Known Limitations
+### Gene Curation Interface (GCI)
+* A second curator cannot curate evidence from a PMID added to the Gene:Disease record by another curator
+* A second curator currently can’t choose to count a LOD score added by another curator
+
+Bug Fixes
+### Gene Curation Interface (GCI)
+* Fixed user-reported issue where adding an additional PMID to a Gene:Disease record duplicated the proband score
+
+### Variant Curation Interface (VCI)
+* Fixed user-reported issue that Interpretations were not displaying correctly in the interface
+* Fixed user-reported issue that gene-centric tab stalled for a specific variant
