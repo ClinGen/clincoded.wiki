@@ -80,7 +80,7 @@
 * A second curator cannot curate evidence from a PMID added to the Gene:Disease record by another curator
 * A second curator currently can’t choose to count a LOD score added by another curator
 
-Bug Fixes
+## Bug Fixes
 ### Gene Curation Interface (GCI)
 * Fixed user-reported issue where adding an additional PMID to a Gene:Disease record duplicated the proband score
 
