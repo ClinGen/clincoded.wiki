@@ -161,15 +161,6 @@
 ## Bug Fixes
 * Thank you to Raj Ghosh, who spotted a bug in the ExAC population table whereby zero values were incorrectly rendered. This has now been fixed.
 
-## Known limitations, currently under development:
-* The "View Summary" button is tagged with a yellow bar (  ) in the interface to show that it is not yet functional
-* Currently, each curator can create one Interpretation/variant - in future releases, curators will be able to create multiple Interpretations for a variant
-* Functional and Segregation/Case tabs are still under construction (note: in addition to other evidence, each of these tabs will display evidence curated during gene curation)
-* Gene-centric tab is incomplete, we plan to show a visual representation of variants along protein domains and include links to clinical resources
-* Splicing algorithm data is "In progress;" however, links to relevant resources are provided
-* Values for 13 functional predictors are currently returned using MyVariant.info<http://myvariant.info/>; 6 additional predictors will be returned in
-future releases
-* Population and Computational data is currently returned for SNPs only
-* Contextual help is not yet included, with the exception of the new links to the Variant Curation Interface Help Document
-* The full set of LRG representations and their associated molecular consequences will be included in a future release
+## Known limitations
+* Currently, each curator can only create one Interpretation/variant 
 * Our current login authentication provider, Persona, does not work with the most recent version of Firefox (v48). We recommend using Google Chrome instead.
