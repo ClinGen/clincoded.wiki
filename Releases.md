@@ -129,3 +129,47 @@
 * Scores are not yet calculated for Case Level evidence as this is still somewhat in flux; Experimental evidence scoring will be updated at same time as Case Level
 * Summary View is not yet available as it requires solidified scoring algorithm, which was still in flux at time of this release
 * Gene Curation Interface supports entry of one or two ClinVar VariationIDs or one CinVar VariationID and a non-ClinVar variant using any reasonable representation of that allele (CA IDs strongly encouraged).
+
+# Release 08 (2016-08-19)
+## Added functionality and features
+### Variant Curation Interface (VCI)
+* New links at the top of all pages support quick navigation within and between interfaces
+* 'New Variant Curation' links to the 'Select Variant for Variant Curation' page
+* 'New Gene Curation' links to the 'Select Gene-Disease Record' page
+* '?' icon links to a Variant Curation Interface Help Document
+* Improved display of criteria evaluations to minimize vertical space and scrolling
+* New checkbox functionality for tabs, enabling curators to indicate when they have finished their evaluation of the evidence for that tab
+* New sub-tabs now divide the evidence in the Predictors tab by molecular consequence, either 'Missense', 'Loss of Function', Silent & Intron' or 'In-frame Indel'
+* Added ability to evaluate each of the 28 ACMG criteria
+* Added ability to adjust the strength of an evaluation of an individual criterion
+* Added all specified built-in checks to avoid positive evaluation of contradictory criteria
+* Included ability to distinguish between a new evaluation and updates to a previous evaluation through use of "Save" vs. "Update" buttons
+* Within the Variant Interpretation Record, a Progress bar now summarizes the number and strength of benign and/or pathogenic criteria met as well as the calculated pathogenicity
+* The number of criteria meeting a certain strength is updated on-the-fly each time an evaluation of criterion/criteria is saved
+* The pathogenicity is automatically calculated and updated on the Progress bar each time an evaluation of criterion/criteria is saved
+* Added 'ClinVar Interpretations' table, which contains the Review Status, Clinical Significance and associated Disease(s) for each RCV from ClinVar
+* Added 'RefSeq Transcripts' table, which includes the full set of RefSeq representations from Entrez and their associated molecular consequences
+* All transcript tables now include an  'Exon' column that shows the exonic position of the variant within the transcript, where appropriate
+* 'Canonical transcript' highlighted with an asterisk within the transcript tables
+* New 'ExAC Constraint Scores' table that includes the pLI, pRec and pNull scores for all, non-psych and non-TCGA populations
+* New link to ClinVar which returns all variants in the same gene
+* New 'Gene Resources' table containing useful links to resources about the gene
+* New 'Protein Resources' table with useful links pertaining to the protein product of the gene, where appropriate
+* Attributions to resources used to aggregate data from external resources (e.g. MyVariant.info, MyGene.info and Variant Effect Predictor)
+* Ability to compare old and new stored evidence, enabling a notice to curators when some of the data they based an evaluation upon has changed
+
+## Bug Fixes
+* Thank you to Raj Ghosh, who spotted a bug in the ExAC population table whereby zero values were incorrectly rendered. This has now been fixed.
+
+## Known limitations, currently under development:
+* The "View Summary" button is tagged with a yellow bar (  ) in the interface to show that it is not yet functional
+* Currently, each curator can create one Interpretation/variant - in future releases, curators will be able to create multiple Interpretations for a variant
+* Functional and Segregation/Case tabs are still under construction (note: in addition to other evidence, each of these tabs will display evidence curated during gene curation)
+* Gene-centric tab is incomplete, we plan to show a visual representation of variants along protein domains and include links to clinical resources
+* Splicing algorithm data is "In progress;" however, links to relevant resources are provided
+* Values for 13 functional predictors are currently returned using MyVariant.info<http://myvariant.info/>; 6 additional predictors will be returned in
+future releases
+* Population and Computational data is currently returned for SNPs only
+* Contextual help is not yet included, with the exception of the new links to the Variant Curation Interface Help Document
+* The full set of LRG representations and their associated molecular consequences will be included in a future release
+* Our current login authentication provider, Persona, does not work with the most recent version of Firefox (v48). We recommend using Google Chrome instead.
