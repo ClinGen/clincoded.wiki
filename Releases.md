@@ -161,7 +161,7 @@
 ## Bug Fixes
 * Thank you to Raj Ghosh, who spotted a bug in the ExAC population table whereby zero values were incorrectly rendered. This has now been fixed.
 
-## Known limitations
+## Known Limitations
 * Currently, each curator can only create one Interpretation/variant 
 * Our current login authentication provider, Persona, does not work with the most recent version of Firefox (v48). We recommend using Google Chrome instead.
 
@@ -188,7 +188,7 @@
 * Direct links to relevant resources for variant
 * Interpretation history
 
-## Known limitations
+## Known Limitations
 * Two UI features included but not yet functional: 1) "Calculate Pathogenicity" button and 2) the bar displaying the 28 criteria that will also track the progress of "met" criteria; a future release will include integration with Baylor's Pathogenicity Calculator.  These UI features are tagged with a yellow bar (  ) in the interface
 * Currently, each curator can create only one Interpretation/variant
 * Population and Computational data is currently returned for SNPs only
