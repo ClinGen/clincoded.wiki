@@ -216,7 +216,7 @@
 * Placement of title on Submit pages
 
 ## Data model changes
-​* Adjust schema to store ClinVar preferred name for a variant
+* Adjust schema to store ClinVar preferred name for a variant
 
 ## Bug fixes
 * Fixed PMID not shown as selected (out of view in PMID list) for long lists of PMIDs
