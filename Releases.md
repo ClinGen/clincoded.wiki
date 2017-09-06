@@ -164,3 +164,34 @@
 ## Known limitations
 * Currently, each curator can only create one Interpretation/variant 
 * Our current login authentication provider, Persona, does not work with the most recent version of Firefox (v48). We recommend using Google Chrome instead.
+
+
+# Release 07 (2016-07-17)
+## Added functionality and features
+### Variant Curation Interface (VCI)
+* Ability to enter and view any existing evidence for 1) a ClinVar variant using a ClinVar VariationID or 2) a novel allele that has been registered with Baylor's ClinGen Allele Registry<http://reg.clinicalgenome.org/> using the CA ID provided by this registry
+* "View Evidence" and "Interpretation" modes for each variant
+* Population evidence, when it exists for the variant, from ExAC, 1000 Genomes, and ESP
+* Highest MAF value calculated and returned
+* Ability to set desired CI and automatically calculate lower- and upper-CI values when in Interpretation mode
+* Computational and predictive evidence, when it exists for the variant, from the ClinGen meta-predictor REVEL<https://sites.google.com/site/revelgenomics/about> (Bustamante Group) and dbNSFP<https://sites.google.com/site/jpopgen/dbNSFP>
+* Search ClinVar for variants in same codon (Molecular Consequence: missense)
+* Links to region +/- 30 bp of variant (Molecular Consequence: In-frame indel)
+* Random Forest ensemble pathogenicity predictive information for the CFTR gene (Bustamante lab)
+* Ability to move from "View Evidence" to "Interpretation" mode
+* Ability to evaluate criteria associated with existing evidence
+* Population: BA1, PM2, BS1
+* Computational & Predictive: BP4, PP3, BP7, PM5, PS1, BP1, PP2, BP3, PM4
+* Ability to associate a disease (Orphanet term) with an Interpretation
+* Ability to view and distinguish between disease-dependent and -independent criteria
+* Collapsible section headers
+* Direct links to relevant resources for variant
+* Interpretation history
+
+## Known limitations
+* Two UI features included but not yet functional: 1) "Calculate Pathogenicity" button and 2) the bar displaying the 28 criteria that will also track the progress of "met" criteria; a future release will include integration with Baylor's Pathogenicity Calculator.  These UI features are tagged with a yellow bar (  ) in the interface
+* Currently, each curator can create only one Interpretation/variant
+* Population and Computational data is currently returned for SNPs only
+* Manual refresh of a page causes page to refresh several times
+
+
