@@ -189,9 +189,30 @@
 * Interpretation history
 
 ## Known Limitations
-* Two UI features included but not yet functional: 1) "Calculate Pathogenicity" button and 2) the bar displaying the 28 criteria that will also track the progress of "met" criteria; a future release will include integration with Baylor's Pathogenicity Calculator.  These UI features are tagged with a yellow bar (  ) in the interface
 * Currently, each curator can create only one Interpretation/variant
 * Population and Computational data is currently returned for SNPs only
 * Manual refresh of a page causes page to refresh several times
+
+
+# Release 03 (2016-01-16)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* "Genome-wide Study?" method question updated with clarified text for Group/Family/Individual creation
+* Curation central page (Gene-Disease-Mode main page) will default to show the first PMID abstract if none has been selected
+* Updated delete functionality:
+         - Report to user all related sub-items that would be deleted before deletion occurs
+         - Make all children of the deleted item also have a status of 'deleted'
+         - Items marked as deleted will not be returned in search results
+* Generate Summary button greyed out and turned off on the Summary page
+* For Group, Orphanet ID is no longer a required field if either an HPO or free text phenotype is entered - i.e. only one of the following is required for a Group: Orphanet ID, HPO term, or phenotype free text.
+* Add ability to copy Orphanet ID or Phenotype (HPO) or Phenotype (free text) from parent Group or parent Family
+* On Group and Family pages, updated text for Phenotype and Disease
+* Text expanded for methods 'High resolution melting' and 'Sanger sequencing'
+* Additional explanatory text for HPO term or Phenotype description requirements
+
+## Bug Fixes
+* Fixed login on Windows 7 + IE11
+* Fixed unresponsive delete button on Windows 7 and Chrome
+* Multiple open window handling: Use REST call to get up-to-date version of the parent object before save
 
 
