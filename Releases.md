@@ -193,6 +193,32 @@
 * Population and Computational data is currently returned for SNPs only
 * Manual refresh of a page causes page to refresh several times
 
+# Release 05 (2016-03-18)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* Added note above Segregation Assessment on edit Family page when the assessment is not editable
+* Added note to Edit/Assess page to indicate that the original curator has not yet provided an assessment
+* Extended help text on Family page to indicate when a proband has been added to the Family
+* Updated help text on Group Information edit page to clarify the options available for curators after a Group is created
+* Updated help text for variants without ClinVar VariationIDs
+* Established consistent use of "VariationID" and "ClinVar Preferred Title" labels throughout the site
+
+## Bug Fixes
+* Fixed instruction text to make sure it never overlays the buttons in a narrow browser window
+* Fixed form error message on Experimental Data Information page which previously remained displayed after the fields had been reset
+* Fixed variant text in "Associated Variants" panel of the GDM page so that it doesn't wrap to the next line
+* Fixed Mutalyzer text displaying on the line below on Family page in a narrow browser window
+* Fixed error that occurred when clicking on some of the Variant pages' navigation breadcrumb links
+* Fixed error where curators could not update the names of some variants in the production interface
+* Fixed bug where Family segregation could be assessed without any segregation data
+
+## Software/Data Upgrades
+* Upgraded user interface JavaScript framework to React 0.14
+* Added ClinVar Preferred Titles for all variants that had a ClinVar VariationID
+
+## Development/Release Processes
+* Version compiled JavaScript and CSS for new releases to prevent caching of old versions
+* Added ability to write JavaScript maps while in development mode
 
 # Release 04 (2016-02-12)
 ## Added functionality and features
