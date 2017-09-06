@@ -195,7 +195,7 @@
 
 # Release 06 (2016-04-25)
 ## Added functionality and features
-### Gene Curation Interface (GCI)
+To be completed...
 
 # Release 05 (2016-03-18)
 ## Added functionality and features
