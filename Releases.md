@@ -194,6 +194,45 @@
 * Manual refresh of a page causes page to refresh several times
 
 
+# Release 04 (2016-02-12)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* Ability to return to the Gene-Disease-Mode+selected PMID from various locations
+* Obtain ClinVar preferred name based on ClinVar Variation ID [curator request]
+* Check for ClinVar preferred name based on ClinVar variation ID and ask curator if variant is correct
+* Display ClinVar preferred name (if it is available in database) throughout site  [curator request]
+* Variant section (blue bars near top) on main Gene-Disease-Mode page
+* Variant curation palette (area on bottom of curation palette on right side of Gene-Disease-Mode page)
+* Better differentiation of selected/non-selected PMID (background/text color + box around citation + Abstract)
+* Add help note to Name/Label fields  [curator request]
+* Change "Name" to "Label" for Group, Family and Individual [curator request]
+* Change slanted less than or equal to standard less than or equal on Summary
+* Add link to Mutalyzer to interface where variants are entered
+* Add warning note to "Individual Name" field  [curator request]
+* Switching between A and B for Experimental evidence types should clear entry fields
+* Add example text under "Other description" for variant [curator request]
+* Add message to check if individual/family part of group [curator request]
+* Add note to Summary page when contradictory assessment exists
+* Placement of title on Submit pages
+
+## Data model changes
+​* Adjust schema to store ClinVar preferred name for a variant
+
+## Bug fixes
+* Fixed PMID not shown as selected (out of view in PMID list) for long lists of PMIDs
+* Fixed spinning "Add Article" button after invalid PMID added
+* Restored ability to add multiple variants on Experimental curation
+* Fixed Assessment panel not being visible on View pages
+* Fixed Assessment/page navigation disabling subsequent curation forms
+* Fixed Curate Variant page (not rendering properly)
+* Fixed explanation text for HPO terms (was HP_ instead of HP:)
+* Fixed Family creation: Indiv name + Orphanet required only if VariationID present OR "Other description" has variant info
+* Fixed inability to cancel Add PMID and Add OMIM ID modals on IE11
+
+## Development processes
+* Added configs for testing of Chrome on Windows virtual machines
+
+
 # Release 03 (2016-01-16)
 ## Added functionality and features
 ### Gene Curation Interface (GCI)
