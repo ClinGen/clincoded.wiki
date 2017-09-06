@@ -193,6 +193,10 @@
 * Population and Computational data is currently returned for SNPs only
 * Manual refresh of a page causes page to refresh several times
 
+# Release 06 (2016-04-25)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+
 # Release 05 (2016-03-18)
 ## Added functionality and features
 ### Gene Curation Interface (GCI)
