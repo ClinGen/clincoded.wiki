@@ -305,7 +305,7 @@
 * Copy Orphanet ID for Orphanet field for Family, Individual pages when coming from a Group (Family, Individual) or Family (Individual)
 * Linkouts to HPO, ClinVar, PubMed, Uberon, QuickGO for various IDs throught the site
 * Show term names, when available, for IDs (e.g. disease names for Orphanet IDs)
-* Enhancements to show clearly show test vs. production sites for curators who may access both
+* Enhancements to clearly show test vs. production sites
 * Increase methods in "Experimental"->"Protein Interactions"->"Method by which interaction detected"
 * Orphanet ID no longer required for Group/Family/non-proband Individual
 
