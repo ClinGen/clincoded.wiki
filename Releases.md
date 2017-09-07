@@ -23,7 +23,7 @@
 * ClinVar Interpretations tables relabeled on Basic Info tab
 * Segregation/Case tab renamed to Case/Segregation
 
-### Bug Fixes
+### Bug fixes
 * Fixed bug where curators unable to save Family when no variant added
 * Fixed Copy disease from Associated Family button which appeared after deleting disease from proband when no Family disease
 * AWS test instances failure fixed
@@ -54,7 +54,7 @@
 ## Known Limitations
 ### Gene Curation Interface (GCI)
 * A second curator currently can’t choose to count a LOD score added by another curator
-## Bug Fixes
+## Bug fixes
 * User reported issue with ExAC data for multi-allelic variants (due to changes in ExAC's file format) was fixed in collaboration with MyVariant.info
 * Fix to "Score" pull-down that affected a second curator's permission to score the evidence when changed back to "No Selection" 
 ## Major Software Updates
@@ -80,7 +80,7 @@
 * A second curator cannot curate evidence from a PMID added to the Gene:Disease record by another curator
 * A second curator currently can’t choose to count a LOD score added by another curator
 
-## Bug Fixes
+## Bug fixes
 ### Gene Curation Interface (GCI)
 * Fixed user-reported issue where adding an additional PMID to a Gene:Disease record duplicated the proband score
 
@@ -157,7 +157,7 @@
 * Attributions to resources used to aggregate data from external resources (e.g. MyVariant.info, MyGene.info and Variant Effect Predictor)
 * Ability to compare old and new stored evidence, enabling a notice to curators when some of the data they based an evaluation upon has changed
 
-## Bug Fixes
+## Bug fixes
 * Thank you to Raj Ghosh, who spotted a bug in the ExAC population table whereby zero values were incorrectly rendered. This has now been fixed.
 
 ## Known Limitations
@@ -193,7 +193,7 @@
 * Manual refresh of a page causes page to refresh several times
 
 # Release 06 (2016-04-25)
-## Bug Fixes
+## Bug fixes
 * Implement variant list refresh on submitForm of Individual Edit page 
 * Link text in curation palettes are offset from the baseline
 *  Briefcase button  
@@ -288,7 +288,7 @@
 * Text expanded for methods 'High resolution melting' and 'Sanger sequencing'
 * Additional explanatory text for HPO term or Phenotype description requirements
 
-## Bug Fixes
+## Bug fixes
 * Fixed login on Windows 7 + IE11
 * Fixed unresponsive delete button on Windows 7 and Chrome
 * Multiple open window handling: Use REST call to get up-to-date version of the parent object before save
@@ -308,7 +308,7 @@
 * Increase methods in "Experimental"->"Protein Interactions"->"Method by which interaction detected"
 * Orphanet ID no longer required for Group/Family/non-proband Individual
 
-## Bug Fixes
+## Bug fixes
 * Generate New Summary button now inactive on Provisional page
 * Potential error in counting when 3 curators working on a record resolved
 
@@ -348,7 +348,7 @@
 * Variant
 * Gene-Disease-Mode parent object
 
-## Bug Fixes
+## Bug fixes
 * Submission of some forms using Firefox
 * Owner of object changed on update by addtional curator
 * Parameters passed to assessments
