@@ -216,7 +216,7 @@
 * Updated help text for variants without ClinVar VariationIDs
 * Established consistent use of "VariationID" and "ClinVar Preferred Title" labels throughout the site
 
-## Bug Fixes
+## Bug fixes
 * Fixed instruction text to make sure it never overlays the buttons in a narrow browser window
 * Fixed form error message on Experimental Data Information page which previously remained displayed after the fields had been reset
 * Fixed variant text in "Associated Variants" panel of the GDM page so that it doesn't wrap to the next line
