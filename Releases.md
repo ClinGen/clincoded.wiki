@@ -294,4 +294,25 @@
 * Fixed unresponsive delete button on Windows 7 and Chrome
 * Multiple open window handling: Use REST call to get up-to-date version of the parent object before save
 
+# Release 02 (2015-12-14)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* Improved ability to track history/provenance of records
+* Added lines to history items on dashboard to make them clearer
+* Entire Gene-Disease-Mode block now clickable
+* ClinVar Variation ID linked to ClinVar
+* Link to Family from family name from Individual when User needs to edit it to change Variant
+* Copy Orphanet ID for Orphanet field for Family, Individual pages when coming from a Group (Family, Individual) or Family (Individual)
+* Linkouts to HPO, ClinVar, PubMed, Uberon, QuickGO for various IDs throught the site
+* Show term names, when available, for IDs (e.g. disease names for Orphanet IDs)
+* Enhancements to show clearly show test vs. production sites for curators who may access both
+* Increase methods in "Experimental"->"Protein Interactions"->"Method by which interaction detected"
+* Orphanet ID no longer required for Group/Family/non-proband Individual
 
+## Bug Fixes
+* Generate New Summary button now inactive on Provisional page
+* Potential error in counting when 3 curators working on a record resolved
+
+## Development processes
+* Upgrade to Node 5 and npm 3
+* Move to eslint JavaScript style/error checking vs JSX/JShint, plus use babel package for JS
