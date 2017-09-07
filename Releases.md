@@ -168,12 +168,12 @@
 # Release 07 (2016-07-17)
 ## Added functionality and features
 ### Variant Curation Interface (VCI)
-* Ability to enter and view any existing evidence for 1) a ClinVar variant using a ClinVar VariationID or 2) a novel allele that has been registered with Baylor's ClinGen Allele Registry<http://reg.clinicalgenome.org/> using the CA ID provided by this registry
+* Ability to enter and view any existing evidence for 1) a ClinVar variant using a ClinVar VariationID or 2) a novel allele that has been registered with Baylor's ClinGen Allele Registry <http://reg.clinicalgenome.org/> using the CA ID provided by this registry
 * "View Evidence" and "Interpretation" modes for each variant
 * Population evidence, when it exists for the variant, from ExAC, 1000 Genomes, and ESP
 * Highest MAF value calculated and returned
 * Ability to set desired CI and automatically calculate lower- and upper-CI values when in Interpretation mode
-* Computational and predictive evidence, when it exists for the variant, from the ClinGen meta-predictor REVEL<https://sites.google.com/site/revelgenomics/about> (Bustamante Group) and dbNSFP<https://sites.google.com/site/jpopgen/dbNSFP>
+* Computational and predictive evidence, when it exists for the variant, from the ClinGen meta-predictor REVEL <https://sites.google.com/site/revelgenomics/about> (Bustamante Group) and dbNSFP <https://sites.google.com/site/jpopgen/dbNSFP>
 * Search ClinVar for variants in same codon (Molecular Consequence: missense)
 * Links to region +/- 30 bp of variant (Molecular Consequence: In-frame indel)
 * Random Forest ensemble pathogenicity predictive information for the CFTR gene (Bustamante lab)
