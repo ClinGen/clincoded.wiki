@@ -316,3 +316,46 @@
 ## Development processes
 * Upgrade to Node 5 and npm 3
 * Move to eslint JavaScript style/error checking vs JSX/JShint, plus use babel package for JS
+
+# Release 01 (2015-10-15)
+## Added functionality and features
+### Gene Curation Interface (GCI)
+* Variant curation/assessment
+* Experimental Data curation/assessment
+* Assessments for Family segregation
+* Summary and Provisional Classification
+* Display/Usability changes throughout site
+* Variant curated icon
+* Proband icon
+* Changed required fields for Group curation
+* Individual curation proband designation moved to more prominent location
+* Displaying waiting symbol on form Save buttons while Save is in progress
+* Demo notice will not be shown on production site
+* Only 2 Variants can be added for Family and Individuals
+* Direct users to create proband for Family only through Edit Family page
+* Family segregation assessment can only be made if segregation data added
+* Curator can generate and save Summary and Provisional Classification
+
+## Data model changes
+* Assessments
+* Pathogenicity
+* Experimetal
+* Provisional Classification
+* Group
+* Family
+* Annotation
+* Article
+* Individual
+* Variant
+* Gene-Disease-Mode parent object
+
+## Bug Fixes
+* Submission of some forms using Firefox
+* Owner of object changed on update by addtional curator
+* Parameters passed to assessments
+* PMID invalid message despite successful PMID addition
+* Assessment of Experimental Data had incorrect evidence_type
+* Multiple assessment objects created from View page
+* Prevent multiple form submissions
+* Prevent pathogenicity being shared amongst multiple users
+* Remove cross Gene-Disease record assessments
