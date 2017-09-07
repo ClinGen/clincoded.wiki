@@ -54,7 +54,7 @@
 ## Known Limitations
 ### Gene Curation Interface (GCI)
 * A second curator currently can’t choose to count a LOD score added by another curator
-## Bug fixes
+## Bug Fixes
 * User reported issue with ExAC data for multi-allelic variants (due to changes in ExAC's file format) was fixed in collaboration with MyVariant.info
 * Fix to "Score" pull-down that affected a second curator's permission to score the evidence when changed back to "No Selection" 
 ## Major Software Updates
@@ -122,7 +122,6 @@
 ### Variant Curation Interface (VCI)
 * ClinVar and ClinGen Allele Registry links on Select Variant page now open in new tab/window
 * Updates to ClinGen’s Allele Registry that return GRCh37 and GRCh38 allele representations allow for the return of Population and Predictive evidence for novel variants registered using either GRCh37 or GRCh38 allele representations.
-* Bug fixes
 
 ## Known Limitations
 ### GCI
