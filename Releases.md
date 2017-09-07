@@ -194,8 +194,18 @@
 * Manual refresh of a page causes page to refresh several times
 
 # Release 06 (2016-04-25)
-## Added functionality and features
-To be completed...
+## Bug Fixes
+* Implement variant list refresh on submitForm of Individual Edit page 
+* Link text in curation palettes are offset from the baseline
+*  Briefcase button  
+* The edit form of Group/Family Method does not retain pre-existing data
+*  Set character limit on Group, Family, Individual and Experimental Labels
+* Fix overhanging labels on curation palette
+* Publications should be sorted only alphabetically and not by case
+
+## Software/Data Upgrades
+* Replace deprecated react-tools and jstransform with babel
+* Cloud monitoring of production site 
 
 # Release 05 (2016-03-18)
 ## Added functionality and features
