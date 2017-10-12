@@ -9,7 +9,7 @@
 * Multiple changes to 'Experimental/Rescue' section, including two additional new pulldown options, text changes, and changes to scoring
 * Text changes to 'Experimental/Functional Alteration' pulldown options
 * Text changes to 'Experimental/Model Systems' pulldown options
-* Additional species (Fission yeast, budding yeast, and Chlamydomonas) added to non-human model organism pulldown
+* Additional species (fission yeast, budding yeast, and Chlamydomonas) added to non-human model organism pulldown
  
 ### Variant Curation Interface (VCI)
 * 
