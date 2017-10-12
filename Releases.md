@@ -1,3 +1,23 @@
+# Release 13 (2017-10-##)
+## Added functionality and features
+
+### Sitewide
+* 
+
+### Gene Curation Interface (GCI)
+* Remodeled Classification Matrix to reflect changes made to the Experimental section of the SOP
+* Multiple changes to 'Experimental/Rescue' section, including two additional new pulldown options, text changes, and changes to scoring
+* Text changes to 'Experimental/Functional Alteration' pulldown options
+* Text changes to 'Experimental/Model Systems' pulldown options
+* Additional species (Fission yeast, budding yeast, and Chlamydomonas) added to non-human model organism pulldown
+ 
+### Variant Curation Interface (VCI)
+* 
+
+### Bug fixes
+* AWS test instances failure fixed
+
+
 # Release 12 (2017-08-31)
 ## Added functionality and features
 
