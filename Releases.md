@@ -1,4 +1,4 @@
-# Release 13 (2017-10-14)
+# Release 13 (2017-10-13)
 ## Added functionality and features
 
 ### Gene Curation Interface (GCI)
