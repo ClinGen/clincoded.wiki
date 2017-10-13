@@ -1,21 +1,19 @@
 # Release 13 (2017-10-##)
 ## Added functionality and features
 
-### Sitewide
-* 
-
 ### Gene Curation Interface (GCI)
-* Remodeled Classification Matrix to reflect changes made to the Experimental section of the SOP
+* New Evidence Summary table created, which contains a summary of all the evidence evaluated by a curator
 * Multiple changes to 'Experimental/Rescue' section, including two additional new pulldown options, text changes, and changes to scoring
 * Text changes to 'Experimental/Functional Alteration' pulldown options
 * Text changes to 'Experimental/Model Systems' pulldown options
 * Additional species (fission yeast, budding yeast, and Chlamydomonas) added to non-human model organism pulldown
- 
-### Variant Curation Interface (VCI)
-* 
+* Remodeled Classification Matrix to reflect changes made to the Experimental section of the SOP
+* Evidence Summary free text field added to Summary page
 
 ### Bug fixes
 * AWS test instances failure fixed
+* Fixed the bugs generated when curators clicked on Edit in Record Curation Central, (e.g. blank pages or ability to score was blocked for certain experimental types)
+* Fixed the highlighting for the error message when a non-EFO/CL ID is added into Experimental/Model Systems
 
 
 # Release 12 (2017-08-31)
