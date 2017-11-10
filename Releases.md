@@ -1,3 +1,19 @@
+# Release 14 (2017-11-10)
+## Added functionality and features
+
+### Sitewide
+* Disease modals updated so that diseases can now only be added via MONDO IDs
+
+### Gene Curation Interface (GCI)
+* Maximum segregation score changed from 7 to 3
+* Descriptive text added to LOD section to help curators
+
+### Variant Curation Interface (VCI)
+* Contextual help added to predictors tab (linkouts to sources, table of prediction codes, and 'impact threshold" column)
+
+### Bug fixes
+* Fixed issue with some indel variants returning incorrect data
+
 # Release 13 (2017-10-13)
 ## Added functionality and features
 
