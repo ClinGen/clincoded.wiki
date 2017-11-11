@@ -3,7 +3,7 @@
 
 ### Sitewide
 * Disease modals updated to support MONDO IDs in coordination with the Monarch Initiative and EBI's Ontology Lookup Service (OLS)
-* Existing disease terms mapped to MONDO IDs and updated in the production database
+* Existing disease annotations in the production database transferred to corresponding MONDO IDs (curators contacted when this resulted in different term labels and/or definitions)
 
 ### Gene Curation Interface (GCI)
 * Maximum segregation score changed from "7" to "3"
