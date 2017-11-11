@@ -3,10 +3,11 @@
 
 ### Sitewide
 * Disease modals updated so that diseases can now only be added via MONDO IDs
+* Existing disease terms mapped to MONDO IDs and updated in the production database
 
 ### Gene Curation Interface (GCI)
 * Maximum segregation score changed from 7 to 3
-* Descriptive text added to LOD section to help curators
+* Descriptive text added to LOD section
 
 ### Variant Curation Interface (VCI)
 * Contextual help added to predictors tab (linkouts to sources, table of prediction codes, and 'impact threshold" column)
