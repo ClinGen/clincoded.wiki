@@ -2,12 +2,12 @@
 ## Added functionality and features
 
 ### Sitewide
-* Disease modals updated so that diseases can now only be added via MONDO IDs
+* Disease modals updated to support MONDO IDs in coordination with the Monarch Initiative and EBI's Ontology Lookup Service (OLS)
 * Existing disease terms mapped to MONDO IDs and updated in the production database
 
 ### Gene Curation Interface (GCI)
-* Maximum segregation score changed from 7 to 3
-* Descriptive text added to LOD section
+* Maximum segregation score changed from "7" to "3"
+* Descriptive text added to LOD section to remind curators about minimum LOD score for inclusion in segregation score
 
 ### Variant Curation Interface (VCI)
 * Contextual help added to predictors tab (linkouts to sources, table of prediction codes, and 'impact threshold" column)
