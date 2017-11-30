@@ -11,6 +11,7 @@
 
 ### Variant Curation Interface (VCI)
 * Contextual help added to predictors tab (linkouts to sources, table of prediction codes, and 'impact threshold" column)
+* PAGE Study data added to population tab in production site (released as supplement on 2017-11-17)
 
 ### Bug fixes
 * Fixed issue with some indel variants returning incorrect data
