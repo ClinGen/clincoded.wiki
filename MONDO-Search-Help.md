@@ -1,4 +1,5 @@
-***MONDO Search Help*** 
+#MONDO Search
+**Help Documentation
 
 **Allowed ontology (MONDO IDs)**
 
@@ -7,7 +8,7 @@ MonDO (Monarch Disease Ontology) merges several different vocabularies into a si
 The interface supports the entry of MONDO IDs, which may be mapped to one or more different ontologies such as those listed above.
 
 
-Finding a MonDO term
+**Finding a MonDO term**
 
 1. Use the MonDO OLS Search to find the correct disease term (this search is linked from the disease modal in the ClinGen interfaces).  Note: be certain you are only searching MONDO in the OLS as it supports the search of a wide variety of ontologies:
 
@@ -25,6 +26,7 @@ Finding a MonDO term
 
 
 If provided, read the “definition” to make certain it matches the disease to which you are curating.
+
 
 4. If the term is correct, copy the “id” in the Term info window (“MONDO:0000218” in this example) and paste it into the interface disease modal that appears in the GCI and VCI when you choose to add a disease:
 
