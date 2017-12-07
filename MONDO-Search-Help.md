@@ -30,7 +30,7 @@ If provided, read the “definition” to make certain it matches the disease to
 
 4. If the term is correct, copy the “id” in the Term info window (“MONDO:0000218” in this example) and paste it into the interface disease modal that appears in the GCI and VCI when you choose to add a disease:
 
-Add MONDO ID to disease Modal:
+**Add MONDO ID to disease Modal:**
 
 
 
