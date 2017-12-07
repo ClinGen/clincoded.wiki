@@ -29,6 +29,6 @@ If provided, read the “definition” to make certain it matches the disease to
 
 **Add MONDO ID to disease Modal:**
 
-![](https://drive.google.com/a/stanford.edu/file/d/1JdWFvPV10tx60V8H2sAYFDmFDspDEltp/view?usp=sharing)
+![MONDO Add Disease](https://drive.google.com/a/stanford.edu/file/d/1JdWFvPV10tx60V8H2sAYFDmFDspDEltp/view?usp=sharing)
 
 If you have any questions about searching and identifying MonDO terms using the OLS, please reach out to us at clingen-helpdesk@lists.stanford.edu.
