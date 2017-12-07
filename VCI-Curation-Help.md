@@ -67,7 +67,7 @@ a.	Your preferred email address (which you will use to log in to the interfaces)
 
 b.	Your preferred display name (first and last name)
 
-c.	Any affiliation you have with ClinGen
+c.	Any affiliation you have with [ClinGen](https://www.clinicalgenome.org/)
 
 
 iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
@@ -77,7 +77,7 @@ iii.	We will write back to you to confirm that your email address has been regis
 
 1. Demo Login
 
-You can try out the test/demo version of the ClinGen interfaces (https://curation-test.clinicalgenome.org/) by simply clicking on the 'Demo Login' button in the header.
+You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the 'Demo Login' button in the header.
 
 
 
@@ -91,22 +91,22 @@ You will be logged in to the test version of the interfaces under a generic “C
 
 2. ClinGen Registered User Login
 
-In both the test (https://curation-test.clinicalgenome.org/) and production (https://curation.clinicalgenome.org/) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “Login” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
+In both the test ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
 
-a.	If you are a first time user you will need to go to the “Sign Up” tab and enter your registered email address, enter your desired password, and then click “Sign Up.” 
+a.	If you are a first time user you will need to go to the “**Sign Up**” tab and enter your registered email address, enter your desired password, and then click “**Sign Up**.” 
 
 
 
 As a first time user, you will also need to be verified by Auth0. When you sign up you will be sent an email in which you need to click the link in order to verify your account. After doing this you should be able to now “log in” using your email and password.
 
-b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “Log In” tab and then click “LOG IN.” 
+b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “**Log In**” tab and then click “**LOG IN**.” 
 
 c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
 
 
 3. Google Login
 
-You will note that one of the options on the login window is “LOG-IN WITH GOOGLE.” 
+You will note that one of the options on the login window is “**LOG-IN WITH GOOGLE**.” 
 
 
 
@@ -158,7 +158,7 @@ Select “Select Variant for Variant Curation” under the “Tools” Section
 
 
 2. Select variant ID
-Read instructions carefully on how to select a variant, and then choose whether you want to enter a ClinVar variant using a ClinVar Variation ID or a novel variant that you have registered with Baylor’s ClinGen Allele Registry. Select “Add ClinVar ID.”
+Read instructions carefully on how to select a variant, and then choose whether you want to enter a [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) variant using a ClinVar Variation ID or a novel variant that you have registered with Baylor’s [ClinGen Allele Registry](http://reg.clinicalgenome.org/). Select “Add ClinVar ID.”
 
  
 
@@ -193,15 +193,16 @@ Once you have selected a variant, there are currently 3 major modes:
 2.	Interpretation
 3.	Interpretation with Disease Association
 
+
 1. Evidence View (see previous section for tab organization)
 Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators.
 
-In this mode, you can view all the evidence associated with a variant, clicking between tabs (see above).  The ACMG criteria do not appear in this mode.
+In this mode, you can view all the evidence associated with a variant, clicking between tabs (see above).  The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) do not appear in this mode.
 
 The Evidence View mode displays the following types of evidence:
 
 External evidence
-The curation interface aggregates evidence from external resources such as ExAC, 1000 Genomes, ESP, ClinVar, dbNSFP, etc.  Each curator logged in to the interface can view this evidence when on the Evidence View pages.
+The curation interface aggregates evidence from external resources such as [ExAC](http://exac.broadinstitute.org/), [1000 Genomes](http://www.internationalgenome.org/), [ESP](), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), [dbNSFP](), etc.  Each curator logged in to the interface can view this evidence when on the Evidence View pages.
 
 Manually curated evidence
 Any evidence a curator enters for a PubMed ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for more information regarding workflow. 
