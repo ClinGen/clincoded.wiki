@@ -4,7 +4,7 @@
 ## Table of Contents
 
 **[OVERVIEW OF CURATION](#overview-of-curation)**
-1. [Quick Reference Guide](#1.-quick-reference-guide)
+1. [Quick Reference Guide](#1-quick-reference-guide)
 2. Curator Workflow
 
 **REGISTRATION**
