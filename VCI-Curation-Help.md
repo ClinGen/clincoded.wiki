@@ -1,13 +1,14 @@
-# VCI Curation Help Documentation
+# Variant Curation Interface
+**Help Documentation**
 
-Table of Contents
+## Table of Contents
 
-REGISTRATION  		    								3
+**REGISTRATION**  		    								3
 
 1.	When to Register
 2.	How to Register
 
-LOGGING IN  		    								4
+**LOGGING IN**		    								4
 
 1.	Demo Login
 2.	ClinGen Registered User Login
