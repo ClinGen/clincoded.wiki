@@ -1,6 +1,7 @@
 # MONDO Search
 ## Help Documentation
 
+
 **Allowed ontology (MONDO IDs)**
 
 [MONDO (Monarch Disease Ontology)](https://github.com/monarch-initiative/monarch-disease-ontology) merges several different vocabularies into a single ontology structure, including some non-human disease ontologies.  These include [Orphanet](http://www.orpha.net/consor/cgi-bin/index.php), [OMIM](https://www.omim.org/), [Disease Ontology (DO)](http://www.disease-ontology.org/), [NCIt](https://ncit.nci.nih.gov/ncitbrowser/), [EFO](https://www.ebi.ac.uk/efo/) and others.
