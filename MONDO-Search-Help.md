@@ -3,19 +3,19 @@
 
 **Allowed ontology (MONDO IDs)**
 
-MonDO (Monarch Disease Ontology) merges several different vocabularies into a single ontology structure, including some non-human disease ontologies (for more information, see https://github.com/monarch-initiative/monarch-disease-ontology).  These include Orphanet, OMIM, Disease Ontology (DO), NCIt, EFO and others.
+MONDO (Monarch Disease Ontology) merges several different vocabularies into a single ontology structure, including some non-human disease ontologies (for more information, see https://github.com/monarch-initiative/monarch-disease-ontology).  These include Orphanet, OMIM, Disease Ontology (DO), NCIt, EFO and others.
 
 The interface supports the entry of MONDO IDs, which may be mapped to one or more different ontologies such as those listed above.
 
 
-**Finding a MonDO term**
+**Finding a MONDO term**
 
-1. Use the MonDO OLS Search to find the correct disease term (this search is linked from the disease modal in the ClinGen interfaces).  Note: be certain you are only searching MONDO in the OLS as it supports the search of a wide variety of ontologies:
+1. Use the MONDO OLS Search to find the correct disease term (this search is linked from the disease modal in the ClinGen interfaces).  Note: be certain you are only searching MONDO in the OLS as it supports the search of a wide variety of ontologies:
 
 ![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
 
 
-2. The MonDO OLS has a type-ahead function – below is an example of what is found after typing “preimplan…”
+2. The MONDO OLS has a type-ahead function – below is an example of what is found after typing “preimplan…”
 
 ![](https://drive.google.com/uc?id=1NfRqrZkA-rsZINJ-zwiDON-gvMZd7vLV)
 
@@ -35,4 +35,4 @@ If provided, read the “definition” to make certain it matches the disease to
 ![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
 
 
-If you have any questions about searching and identifying MonDO terms using the OLS, please reach out to us at clingen-helpdesk@lists.stanford.edu.
+If you have any questions about searching and identifying MONDO terms using the OLS, please reach out to us at clingen-helpdesk@lists.stanford.edu.
