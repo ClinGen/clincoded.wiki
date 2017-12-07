@@ -51,7 +51,7 @@ Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
 **REGISTRATION**
 
-*1. When to Register*
+1. When to Register
 
 ClinGen curators who would like to access the production version of the ClinGen curation interfaces (https://curation.clinicalgenome.org/) will need to register for production interface (see section 2, below, on how to register).  Data entered into the production interface is permanently saved, so this interface should only be used for “real” curation.
 
@@ -62,9 +62,13 @@ You can explore the ClinGen test/demo curation interfaces (https://curation-test
 i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. However, the ClinGen Gene Curation Interface is currently restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
 
 ii.	When you write to us please let us know the following:
+
 a.	Your preferred email address (which you will use to log in to the interfaces)
+
 b.	Your preferred display name (first and last name)
+
 c.	Any affiliation you have with ClinGen
+
 
 iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
 
@@ -145,7 +149,7 @@ m. Logout – available from all pages
 
 
 
-SELECTING A VARIANT FOR VARIANT CURATION
+**SELECTING A VARIANT FOR VARIANT CURATION**
 
 1. Begin variant curation
 
@@ -182,7 +186,7 @@ The Predictors tab contains sub-tabs such that you can look at the appropriate e
 
 
  
-OVERALL WORKFLOW
+**OVERALL WORKFLOW**
 
 Once you have selected a variant, there are currently 3 major modes:
 1.	Evidence View (see previous section)
@@ -222,9 +226,13 @@ Note: If another curator(s) has started/completed an Interpretation for the same
 Once in Interpretation mode, the following will appear: 
 
 a.	Criteria bar – scroll over individual criteria codes to see a description for each criteria 
+
 b.	Interpretation Progress bar that indicates the strength of criteria met and the calculated pathogenicity
+
 c.	The ACMG criteria evaluations where you can indicate whether an individual criterion is “Met” (see next section, “Evaluating Criteria”)
+
 d.	“Disease +” and “Inheritance +” buttons for associating a Disease and Mode of Inheritance with the variant
+
 e.	“View Summary” button to view a Summary of all the evaluations
 
 
@@ -232,7 +240,8 @@ e.	“View Summary” button to view a Summary of all the evaluations
 
 3. Evaluation Summary/Provisional Interpretation (Please see Evaluation Summary/Provisional Interpretation Section, p. 16) 
 
-EVALUATING CRITERIA 
+
+**EVALUATING CRITERIA** 
 
 1. Criteria placement & organization
 
@@ -268,14 +277,14 @@ Note: When 2 (or more) criteria are opposites or cannot otherwise be “Met” a
 
 
 
-CRITERIA BAR
+**CRITERIA BAR**
 
 As you Save your evaluations, you will notice that the Criteria bar will indicate which criteria have been “Met” (solid color background with white criteria code), “Not Met” (grey background with colored criteria code), or remain “Not Evaluated” (white background with colored criteria code).
 
 
 
 
-CALCULATED PATHOGENICITY
+**CALCULATED PATHOGENICITY**
 
 As you Save your evaluation, you will notice the Progress bar will indicate the number of criteria met according to the strength of the evaluation and whether they are Benign or Pathogenic.  Additionally, it will automatically calculate the Pathogenicity each time you Save or update an evaluation:
 
@@ -291,7 +300,9 @@ The Calculated Pathogenicity outcomes are as follows:
 4.	Likely Pathogenic
 5.	Uncertain significance – insignificant evidence: there is not enough evidence to meet any of the above (1-4); there can be conflicting evidence
 6.	Uncertain significance – conflicting evidence: there is enough evidence to meet the above (1-4), but some of it is conflicting
-CURATION CHECKBOXES ON TAB PAGES
+
+
+**CURATION CHECKBOXES ON TAB PAGES**
 
 If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant sub-tabs to your satisfaction) and a check will appear on the tab for your reference:
 
@@ -304,7 +315,7 @@ This checkbox will remain regardless of which tab you are on in the interface an
 
 
 
-ADDING DISEASE & MODE OF INHERITANCE
+**ADDING DISEASE & MODE OF INHERITANCE**
 
 1. Interpretation with Disease Association
 
@@ -337,7 +348,7 @@ This will take you to a page where you can enter a free text term (up to 100 cha
 
 
 
-2. Interpretation with Mode of Inheritance
+3. Interpretation with Mode of Inheritance
 
 You can add the mode of inheritance by clicking the “Inheritance +” button.
 
@@ -359,7 +370,7 @@ Now you will see the mode of inheritance term under the variant name in the gray
 
 
 
-EVALUATION SUMMARY/PROVISIONAL INTERPRETATION
+**EVALUATION SUMMARY/PROVISIONAL INTERPRETATION**
 
 If you have evaluated all the evidence to your satisfaction, you can click the “View Summary” button in the grey header to view a Summary of all your evaluations:
 
@@ -392,25 +403,39 @@ At the bottom of the Summary page, all the ACMG criteria are split into three se
 
 These tables summarize the evaluations made for each criterion into the following fields: 
 
-•	B/P: The color of these icons, red for pathogenic and purple for benign, indicates whether each criteria is pathogenic or benign. “Met” criteria have ticks in a circle, “Not met” have crosses in a circle, and “Not evaluated” criteria have an empty circle.  
+•	B/P: The color of these icons, red for pathogenic and purple for benign, indicates whether each criteria is pathogenic or benign. “Met” criteria have ticks in a circle, “Not met” have crosses in a circle, and “Not evaluated” criteria have an empty circle. 
+ 
 •	Criteria: All of the criteria are listed using their ACMG criteria codes, and their color indicates their pathogenicity on a scale from ‘purple’ benign to ‘red’ pathogenic.
-•	Criteria Descriptions: Short descriptions to explain the ACMG criteria
+
+•	Criteria Descriptions: Short descriptions to explain the ACMG criteria.
+
 •	Modified: ‘yes’ or ‘no’ indicates whether or not a criterion has been modified. If it has, then ‘purple down arrows’ indicate a benign modification, and ‘red up arrows’ indicate a pathogenic modification.
+
 •	Evaluation Status: Criteria are shown as “Met”, “Not Met” and “Not evaluated”. Additionally, “Met” indicates any modifications: _Strong, _Moderate, _Supporting, _Very strong, _Stand-alone.
+
 •	Evaluation Explanation: This shows the explanation provided by the curator when evaluating each criterion.
 
 
 Above these Summary tables is an overview of the interpretation so far, including the pathogenicity calculations:
 
 a.	Calculated Pathogenicity – the pathogenicity calculated based on all the evaluations saved so far
+
 b.	Modified Pathogenicity – the pathogenicity selected by the curator 
+
 c.	Provisional Interpretation Status – indicates the current status of the Interpretation
+
 d.	Disease – shows a disease where one has been associated with the variant
+
 e.	Mode of inheritance – shows inheritance type where one has been associated with the variant
+
 f.	Modify Pathogenicity – pull-down which allows curator to select the pathogenicity
+
 g.	Explain reason(s) for change – allows curators to add free text to explain why they have selected an alternative pathogenicity to the one calculated
+
 h.	Change status to “Provisional Interpretation” – this tick box allows curators to change the status of their Interpretation to “Provisional”
+
 i.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical significance 
+
 j.	Save – must be clicked to save a modification to the pathogenicity and/or a change in the status of the Interpretation
 
 
