@@ -3,61 +3,53 @@
 
 ## Table of Contents
 
-**REGISTRATION**  		    								3
-
+**REGISTRATION**
 1.	When to Register
 2.	How to Register
 
-**LOGGING IN**		    								4
-
+**LOGGING IN**
 1.	Demo Login
 2.	ClinGen Registered User Login
 3.	Google Login
 4.	Login Troubleshooting
 
-GENERAL NAVIGATION									8
-
+**GENERAL NAVIGATION**
 1.	Dashboard View
 
-SELECTING A VARIANT FOR VARIANT CURATION						9
-	
+**SELECTING A VARIANT FOR VARIANT CURATION**	
 1.	Begin variant curation
 2.	Select variant ID
 3.	Proceed to Evidence Only View
 
-GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)				11
-
+**GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
 1.	Overall tab organization
 2.	Predictors tab: sub-tab organization by variant type
 
-OVERALL WORKFLOW									12
-
+**OVERALL WORKFLOW**
 1.	Evidence View 
 2.	Interpretation 
 3.	Evaluation Summary/Provisional Interpretation
 
-EVALUATING CRITERIA									15
-
+**EVALUATING CRITERIA**	
 1.	Criteria placement & organization
 2.	Criteria evaluation choices
 3.	Steps for evaluating criterion or criteria
 
-CRITERIA BAR										17
+**CRITERIA BAR**
 
-CALCULATED PATHOGENICITY								18
+**CALCULATED PATHOGENICITY**
 
-CURATION CHECKBOXES ON TAB PAGES							18
+**CURATION CHECKBOXES ON TAB PAGES**
 
-ADDING DISEASE & MODE OF INHERITANCE						19
+**ADDING DISEASE & MODE OF INHERITANCE**
 
-EVALUATION SUMMARY/PROVISIONAL INTERPRETATION				24
-
+**EVALUATION SUMMARY/PROVISIONAL INTERPRETATION**
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
 
 
-REGISTRATION
+**REGISTRATION**
 
 1. When to Register
 
