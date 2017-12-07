@@ -1,69 +1,57 @@
-OVERVIEW OF CURATION ___________________________________________________3
+# Gene Curation Interface
+**Help Documentation - Updated on October 2017**
 
-1.	Quick Reference Guide
-2.	Curator Workflow
+## Table of Contents
 
-REGISTRATION  		    								5
+**[OVERVIEW OF CURATION](#overview-of-curation)**
+1. Quick Reference Guide
+2. Curator Workflow
 
-1.	When to Register
-2.	How to Register
+**REGISTRATION**
+1. When to Register
+2. How to Register
 
-LOGGING IN  		    								6
+**LOGGING IN**
+1. Demo Login
+2. ClinGen Registered User Login
+3. Google Login
+4. Login Troubleshooting
 
-1.	Demo Login
-2.	ClinGen Registered User Login
-3.	Google Login
-4.	Login Troubleshooting
+**GENERAL NAVIGATION**
+1. Dashboard View
 
-GENERAL NAVIGATION									10
+**CREATING A GENE DISEASE RECORD**
+1. Identifying a Gene
+2. Identifying a Disease
+3. Identifying a Mode of Inheritance
+4. Selecting an Adjective (optional)
 
-1.	Dashboard View
+**STARTING CURATION**
+1. Curation Central View
+2. Adding a PubMed article to the Gene-Disease Record 
 
-CREATING A GENE DISEASE RECORD							11
-	
-1.	Identifying a Gene
-2.	Identifying a Disease
-3.	Identifying a Mode of Inheritance
-4.	Selecting an Adjective (optional)
+**ADDING GENETIC EVIDENCE**
+1. Curate Group Information
+2. Curate Family Information
+3. Curate Individual Information 
+4. Curate Case Control Information
+
+**ADDING EXPERIMENTAL EVIDENCE**
+1.Curate Experimental Information 
 
-STARTING CURATION									16
-	
-1.	Curation Central View
-2.	Adding a PubMed article to the Gene-Disease Record 
+**CLASSIFICATION MATRIX**
+1. Viewing the Classification Matrix
+2. Saving a Classification
+3. Saving a Classification as Provisional
+4. Revisiting the Classification Matrix 
 
-ADDING GENETIC EVIDENCE								20
-	
-1.	Curate Group Information
-2.	Curate Family Information
-3.	Curate Individual Information 
-4.	Curate Case Control Information
- 
-ADDING EXPERIMENTAL EVIDENCE  		   	         				40
-	
-1.	Curate Experimental Information 
-
-CLASSIFICATION MATRIX 		   	         			                             45
-	
-1.	Viewing the Classification Matrix
-2.	Saving a Classification
-3.	Saving a Classification as Provisional
-4.	Revisiting the Classification Matrix 
-
-EVIDENCE SUMMARY 		   	         				                             52
-	
-1.	Evidence Summary Header
-2.	Evidence Summary tables
-3.	Printing Evidence Summary & Saving as a PDF
+**EVIDENCE SUMMARY**
 
 
-Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
+## OVERVIEW OF CURATION
 
- 
+### 1. Quick reference guide
 
-OVERVIEW OF CURATION
-
-1. Quick reference guide   
- 
 2. Curator Workflow
 
   
