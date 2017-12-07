@@ -3,14 +3,14 @@
 
 **Allowed ontology (MONDO IDs)**
 
-[MONDO (Monarch Disease Ontology)](https://github.com/monarch-initiative/monarch-disease-ontology) merges several different vocabularies into a single ontology structure, including some non-human disease ontologies.  These include [Orphanet](http://www.orpha.net/consor/cgi-bin/index.php), OMIM, Disease Ontology (DO), NCIt, EFO and others.
+[MONDO (Monarch Disease Ontology)](https://github.com/monarch-initiative/monarch-disease-ontology) merges several different vocabularies into a single ontology structure, including some non-human disease ontologies.  These include [Orphanet](http://www.orpha.net/consor/cgi-bin/index.php), [OMIM](https://www.omim.org/), [Disease Ontology (DO)](http://www.disease-ontology.org/), [NCIt](https://ncit.nci.nih.gov/ncitbrowser/), [EFO](https://www.ebi.ac.uk/efo/) and others.
 
 The interface supports the entry of MONDO IDs, which may be mapped to one or more different ontologies such as those listed above.
 
 
 **Finding a MONDO term**
 
-1. Use the MONDO OLS Search to find the correct disease term (this search is linked from the disease modal in the ClinGen interfaces).  Note: be certain you are only searching MONDO in the OLS as it supports the search of a wide variety of ontologies:
+1. Use the [MONDO OLS Search](https://www.ebi.ac.uk/ols/ontologies/mondo) to find the correct disease term (this search is linked from the disease modal in the ClinGen interfaces).  Note: be certain you are only searching MONDO in the OLS as it supports the search of a wide variety of ontologies:
 
 ![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
 
