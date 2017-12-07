@@ -1,3 +1,5 @@
+# VCI Curation Help Documentation
+
 Table of Contents
 
 REGISTRATION  		    								3
