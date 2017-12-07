@@ -1,4 +1,942 @@
-## OVERVIEW OF CURATION
+OVERVIEW OF CURATION ___________________________________________________3
 
-### 1. Quick reference guide
+1.	Quick Reference Guide
+2.	Curator Workflow
+
+REGISTRATION  		    								5
+
+1.	When to Register
+2.	How to Register
+
+LOGGING IN  		    								6
+
+1.	Demo Login
+2.	ClinGen Registered User Login
+3.	Google Login
+4.	Login Troubleshooting
+
+GENERAL NAVIGATION									10
+
+1.	Dashboard View
+
+CREATING A GENE DISEASE RECORD							11
+	
+1.	Identifying a Gene
+2.	Identifying a Disease
+3.	Identifying a Mode of Inheritance
+4.	Selecting an Adjective (optional)
+
+STARTING CURATION									16
+	
+1.	Curation Central View
+2.	Adding a PubMed article to the Gene-Disease Record 
+
+ADDING GENETIC EVIDENCE								20
+	
+1.	Curate Group Information
+2.	Curate Family Information
+3.	Curate Individual Information 
+4.	Curate Case Control Information
+ 
+ADDING EXPERIMENTAL EVIDENCE  		   	         				40
+	
+1.	Curate Experimental Information 
+
+CLASSIFICATION MATRIX 		   	         			                             45
+	
+1.	Viewing the Classification Matrix
+2.	Saving a Classification
+3.	Saving a Classification as Provisional
+4.	Revisiting the Classification Matrix 
+
+EVIDENCE SUMMARY 		   	         				                             52
+	
+1.	Evidence Summary Header
+2.	Evidence Summary tables
+3.	Printing Evidence Summary & Saving as a PDF
+
+
+Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
+
+ 
+
+OVERVIEW OF CURATION
+
+1. Quick reference guide   
+ 
+2. Curator Workflow
+
+  
+REGISTRATION
+
+1. When to Register
+
+ClinGen curators who would like to access the production version of the ClinGen curation interfaces (https://curation.clinicalgenome.org/) will need to register for production interface (see section 2, below, on how to register).  Data entered into the production interface is permanently saved, so this interface should only be used for “real” curation.
+
+You can explore the ClinGen test/demo curation interfaces (https://curation-test.clinicalgenome.org/) without registering as a ClinGen curator (see ‘Demo Login’ instructions below); however we encourage those who want to explore the interface more thoroughly to register their email with us (see section below for information on how to register).  We recommend curators become familiar with the interface by exploring the test interface before curating “real” evidence into the production interface.
+
+2. How to Register
+
+i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. However, the ClinGen Gene Curation Interface is currently restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
+ii.	When you write to us please let us know the following:
+a.	Your preferred email address (which you will use to log in to the interfaces)
+b.	Your preferred display name (first and last name)
+c.	Any affiliation you have with ClinGen
+iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
+
+
+ 
+LOGGING IN
+
+1. Demo Login
+
+You can try out the test/demo version of the ClinGen interfaces (https://curation-test.clinicalgenome.org/) by simply clicking on the 'Demo Login' button in the header.
+
+
+
+ 
+
+
+You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account. 
+
+
+
+
+ 
+ 
+
+
+2. ClinGen Registered User Login
+
+In both the test (https://curation-test.clinicalgenome.org/) and production (https://curation.clinicalgenome.org/) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “Login” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
+
+a.	If you are a first time user you will need to go to the “Sign Up” tab and enter your registered email address, enter your desired password, and then click “Sign Up.” 
+
+ 
+
+As a first time user, you will also need to be verified by Auth0. When you sign up you will be sent an email in which you need to click the link in order to verify your account. After doing this you should be able to now “log in” using your email and password.
+
+b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “Log In” tab and then click “LOG IN.” 
+
+c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
+
+ 
+
+
+3. Google Login
+
+You will note that one of the options on the login window is “LOG-IN WITH GOOGLE.” 
+
+ 
+
+You can click this button and log in with a Google email account, however this option is only available for Google emails that have been registered as the preferred email address by a ClinGen curator. You would need to contact us if you wish to change your preferred email to a Google email address.
+
+
+4. Login Troubleshooting
+
+i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
+ii.	Have you received confirmation from us that your email address has been registered? 
+ 
+GENERAL NAVIGATION 
+
+1. Dashboard view
+
+a	Dashboard home – available from all pages
+b	Navigating to “Select Variant for Variant Curation” – available from all pages
+c	Navigating to “Create Gene-Disease Record” (described below) – available from all pages
+d	Navigating to the online Help documentation – available from all pages
+e	Navigating to “Select Variant for Variant Curation”
+f	View a list of all Variant Interpretations – This list contains all the Interpretations curated to date, along with their status, creator, date created and date last edited.
+g	Navigating to “Create Gene-Disease Record” (described below)
+h	View a list of all Gene-Disease Records – This list contains all the Gene-Disease Records curated to date, along with their status, creator, date created and date last edited.
+i	View of a curator’s recent history – This section provides a chronological history of all edits made by a curator within both the Gene and Variant Curation Interfaces. A curator only views their own history. Each highlighted text is a direct link to the relevant section of the Gene or Variant Curation Interface a curator was previously curating.
+j	View of a curator’s current Variant Interpretation curation records – This section provides a list of edits made by a curator within the Variant Curation Interface. A curator only views their own Interpretations. Each highlighted text is a direct link to the variant a curator was previously curating.
+k	View of a curator’s current Gene-Disease curation records – This section provides a list of edits made by a curator within the Gene Curation Interface. A curator only views their own Gene-Disease Records. Each highlighted text is a direct link to the Gene-Disease Record a curator was previously curating.
+m.	Logout – available from all pages
+
+   
+CREATING A GENE-DISEASE RECORD
+Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
+
+1.	Identifying the Gene
+
+A curator is required to identify the specific gene by entering an approved HGNC gene symbol.  A link out to HGNC (www.genenames.org) is provided for a curator to look up the correct symbol for their gene.
+
+ 
+
+2.	Identifying the Disease
+
+A curator is required to identify the specific disease by entering an MonDO ID. Click on the “Disease +” button to add a disease For additional help in searching for MonDO IDs, please see the “MonDO Search Help” link (https://curation.clinicalgenome.org/static/help/MonDO-search-help.pdf) for further instructions.
+ 
+
+
+ 
+
+
+
+After entering an ID and selecting “Retrieve from OLS,” the term name and definition (if one exists) will be returned.  Select “Save” if this is the desired term.
+
+
+
+
+
+After entering an ID and saving, the disease term name, ID, and definition (if one exists) will be displayed on the Create GDM page:
+
+ 
+
+3.	Identifying the Mode of Inheritance
+
+A curator is required to identify the specific Mode of Inheritance by choosing from the selection available in the pull-down. 
+
+ 
+
+
+
+
+
+
+
+4.	Free text option for disease
+
+If there is no MonDO term, a free text term may be entered for the disease.  Note: using a disease identifier if highly recommended.  If you cannot find an appropriate one, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
+
+To enter a free text term, verify you click on the checkbox (see arrow below)
+
+ 
+
+This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of HPO terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
+
+ 
+
+5. Selecting an Adjective (optional)
+
+A curator can add an adjective to the Mode of Inheritance by choosing from the selection available in the pull-down. 
+
+ 
+
+
+Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
+
+STARTING GENE-DISEASE CURATION
+
+1.   Curation Central view
+
+This is the landing page/homepage for each Gene-Disease curation.
+
+a.	First line of header shows the Gene Symbol and Disease selected by a curator.
+b.	Second line of header shows the Mode of Inheritance selected by a curator. If a curator selected an adjective then this will appear in parentheses.
+c.	Curation Central home – available from all pages. 
+d.	History of the last saved Summary and any Provisional Classifications for the Gene-Disease record.
+e.	View Classification Matrix – available from all pages. 
+f.	Gene symbol and links to HGNC and NCBI Gene.
+g.	Disease name and links to disease term and OMIM.
+h.	The name of the curator who first created the Gene-Disease record and the timestamp of when they did so. 
+i.	List of all participants who have made edits to the Gene-Disease record.
+j.	Curator name and timestamp for the most recent edit to the Gene-Disease record.
+ 
+ 
+
+
+3.	Adding a PubMed article to the Gene-Disease Record
+
+i.	To add a PubMed article to the Gene-Disease record click the “Add New PMID” button .
+
+ 
+
+
+ii.	Enter the PMID into the modal that appears and click the “Retrieve PubMed Article” button.
+
+
+ 
+
+
+
+iii.	Based on the PMID entered the authors, title, and citation details will be auto-filled. If these details are correct then a curator can add that PMID to the Gene-Disease Record by clicking the “Add Article” button.
+
+ 
+
+
+iv.	The PMID has now been added to the Curation Central view for that Gene-Disease Record.  
+a.	All articles that have been added to the record can be found in a scrollable panel on the left-hand side, with the first author, title, citation details, and PMID shown for each article.  By default a newly added article will be the one selected for curation in the interface, as shown by a blue border. To select an alternative article for curation, a curator simply needs to click on that article in the left-hand panel. 
+b.	The central panel shows more details about the article selected by a curator, including all authors, the title, a link to PubMed, and the full abstract.
+c.	An evidence curation palette on the right-hand side provides now provides access to curation resources for adding Genetic and Experimental Evidence found in the selected article.
+d.	Further articles can be added to the Gene-Disease Record by clicking the “Add New PMID” button.
+
+
+ 
+
+
+3.	Starting Evidence Collection
+
+The gene curation palette on the right-hand side is the starting point for adding evidence for a selected article. To begin curation a curator clicks the ‘+’ sign next to specific type of evidence they wish to curate.
+
+
+
+
+ 
+ADDING GENETIC EVIDENCE
+
+1.   Curate Group Information
+
+ 
+
+The top of the landing page to Curate Group Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Group, if possible using a label described in the paper.
+
+ 
+
+
+The rest of the Curate Group Information page is split into relevant sections based on the type of evidence:
+
+i.	Group – Common Disease(s) & Phenotype(s)
+
+A curator is required to enter at least one of the following to describe disease(s)/phenotype(s) common to the group:
+
+a)	MonDO ID (or free text)
+b)	HPO ID(s)
+c)	Phenotype free text
+
+ 
+
+
+
+ii.	Group – Demographics 
+
+Enter information about the demographics of the group.
+
+ 
+
+
+iii.	Group – Information 
+
+Enter information about the individuals in the group. A curator is required to enter the total number of individuals in the group.
+
+ 
+
+
+iv.	Group – Methods 
+
+Enter information about the methods used to obtain genetic data for the Group.
+
+ 
+
+v. Group – Additional Information 
+
+Enter any additional information about the Group.
+
+ 
+
+vi. Cancel/Save buttons 
+
+- Clicking the “Cancel” button, found at the bottom of the Curate Group Information page, will return a curator to the Record Curation page without saving any entered data.
+
+- Clicking the “Save” button, found at the bottom of the Curate Group Information page, is the only way to save all the Group data added by a curator. Navigating away from this page without saving will result in the loss of any entered data.
+
+- After clicking the “Save” button if any of the required fields (described above) are not filled in, then a red text warning will appear next to the buttons.
+
+ 
+
+- Additionally, a red text warning will appear next to the required fields that need to be curated before the page can be saved. 
+
+ 
+
+
+
+2.   Curate Family Information
+
+If the Family to be entered is part of a Group already curated in this Gene-Disease Record then it can be added when prompted after saving a Group by selecting ‘Yes’ from the pull-down, and then ‘Add New Family for this Group’:
+
+ 
+
+It can also be added directly from that Group in the curation palette on the Record page.
+
+ 
+
+
+To add a new Family that is not associated with a Group, click the Family ‘+’ in the curation palette.
+
+ 
+
+The top of the landing page to Curate Family Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Family, if possible using a label described in the paper.
+
+
+
+ 
+
+
+The rest of the Curate Family Information page is split into relevant sections based on the type of evidence. The first three sections are in a similar format to the same sections in the Curate Group Information:
+
+i.	Family – Disease(s) & Phenotype(s)
+ii.	Family – Demographics
+iii.	Family – Methods 
+
+iv.	Family – Segregation. This section is split into two separate sections for adding information on tested individuals and LOD score respectively.
+
+Fields for entering information on Tested Individuals within a Family:
+
+a)	For a Dominant and Recessive disease/phenotype a curator is required to enter the total number of AFFECTED individuals in the Family WITH the genotype for that disease/phenotype.
+b)	For a Recessive disease/phenotype a curator is required to enter the total number of UNAFFECTED individuals in the Family WITHOUT the biallelic genotype for that disease/phenotype.
+c)	Enter the total number of segregations reported for the Family.
+d)	If there are any inconsistent segregations amongst the TESTED Individuals then ‘Yes’ should be selected from the pull-down. If not, then select ‘No’.
+e)	If ‘Yes’ is selected in the prior field then optional free text can be added here to describe the inconsistent segregations.
+f)	If the Family is consanguineous then ‘Yes’ should be selected from the pull-down.  If not, then select ‘No’. If this is unknown then selected ‘Not Specified’. 
+g)	If a pedigree was provided in the publication, then optional free text can be added here to describe the location of the pedigree within the paper.
+
+
+ 
+
+
+
+For entering information on a LOD Score for the Family, there are two separate scenarios based on whether the LOD score was published in the paper or not.
+
+Published LOD Score
+
+Select ‘Yes’ from the pull-down.
+
+ 
+
+Enter the value of the published LOD score.
+
+ 
+
+If the entered published LOD score should be included in the final aggregate calculation then ‘Yes’ must be selected from the pull-down. 
+If the entered published LOD score should NOT be included in the final aggregate calculation then ‘NO’ should be selected from the pull-down. 
+
+A box is provided to add free text to ‘Explain reasoning’ behind this decision. A further free text box allows ‘Additional Segregation Information’ to be entered.
+
+ 
+
+
+
+
+Estimated LOD Score
+
+If there is no Published LOD Score then Select ‘No’ from the pull-down. If the required Tested Individual fields (above) have been entered then the Estimated LOD score will be calculated automatically within the interface.
+
+ 
+
+If the estimated LOD score should be included in the final aggregate calculation then ‘Yes’ must be selected from the pull-down. 
+
+If the estimated LOD score should NOT be included in the final aggregate calculation then ‘NO’ should be selected from the pull-down. 
+
+A box is provided to add free text to ‘Explain reasoning’ behind this decision. A further free text box allows ‘Additional Segregation Information’ to be entered.
+
+
+
+
+ 
+
+v.	Family – Variant(s) Segregating with Proband 
+
+To score the proband for a Family then, in addition to the LOD score for the segregation, an Individual proband will need to be created including adding their associated variant(s). 
+
+a.	A curator is required to enter a label for the Proband, if possible using a label described in the paper. A real name should not be entered. 
+b.	The disease ID(s) for the disease(s) associated with the Family automatically shown.
+c.	Enter the disease ID(s) for the disease(s) associated with the Individual.
+d.	Click this button to automatically copy the disease ID(s) for the disease(s) associated with the Family to the field above for the Individual.
+e.	Check this box if the Individual is homozygous.
+f.	Check this box if the Individual is hemizygous.
+g.	Click this button to add the first variant associated with the Individual via a ClinVar ID
+h.	Click this button to add the first variant associated with the Individual via a ClinGen Allele Registry CA ID.
+i.	Click this button to add a second variant (where appropriate) associated with the Individual via a ClinVar ID.
+j.	Click this button to add a second variant (where appropriate) associated with the Individual via a ClinGen Allele Registry CA ID.
+
+
+ 
+
+
+Adding Variants
+
+When adding a Variant associated with an Individual via the ‘Add ClinVar ID’ or ‘Add CA ID’ buttons, a pop-up window will appear. Enter the ClinVar ID or CA ID into the window and click the ‘Retrieve from ClinVar’ or ‘Retrieve from ClinGen Allele Registry’ button respectively.
+
+ 
+
+
+
+Check the evidence retrieved for either the ClinVar ID or CA ID you have entered and once you are convinced the ID you have entered represents the correct variant, Select ‘Save’ to add that variant to the Individual.
+
+ 
+
+
+The variants added via the ClinVar and/or CA IDs can now be seen associated with the Proband:
+
+a.	ClinVar Variation ID with linkout to ClinVar.
+b.	ClinVar Preferred Title for the variant.
+c.	Link within the Interface to ‘Curate Variant Information’ so that curator can enter the gene impact for that variant. [Please note: this feature was removed, but will be added back shortly]
+Note: A variant’s gene impact should be specified in order to score the Proband. 
+d.	Link within the Interfaces to the ‘Evidence View’ in the Variant Curation Interface so that curator can view all known evidence (both programmatic and manually entered from papers) for that variant.
+e.	Clear the selected variant.
+f.	ClinGen Allele Registry ID with linkout to the ClinGen Allele Registry.
+g.	HGVS Title for the current genome build. Shown only of for novel variant that cannot be  found in ClinVar.
+
+
+ 
+
+
+Once variants have been saved to a Gene Record they will appear in the Gene Record page under the header in a Gene-Disease Records Variants section. There is an individual blue box for each variant containing the name for each variant. Each box is a link to a page for curating the variant’s gene impact.
+
+ 
+
+
+vi.	Family – Cancel/Save buttons 
+
+- Clicking the “Cancel” button, found at the bottom of the Curate Family Information page, will return a curator to the Record Curation page without saving any entered data.
+
+- Clicking the “Save” button, found at the bottom of the Curate Family Information page, is the only way to save all the Family data added by a curator. Navigating away from this page without saving will result in the loss of any entered data.
+
+- After clicking the “Save” button if any of the required fields (described above) are not filled in, then a red text warning will appear next to the buttons.
+
+ 
+
+-	A red text warning will appear next to the missing required field. 
+
+ 
+
+
+
+3.   Curate Individual Information
+
+A Proband Individual can be associated with a Family during the Curate Family Information process (as shown above).  Upon saving the Family you can:
+
+a.	Score and/or Add information about the Proband entered with the Family (‘Scoring Probands’ discussed later)
+b.	Add a non-proband Individual to this Family.
+c.	Return to Record Curation page.
+
+ 
+
+
+Information about Individuals can also be entered at any time from the Curation palette on the Record Curation page:
+
+a.	If the Individual to be entered is part of a Group already curated in this Gene-Disease Record then it can be added from this link within that Group.
+b.	If the Individual to be entered is part of a Family already curated in this Gene-Disease Record then it can be added from this link within that Family. 
+c.	To add a new Individual that is not associated with an exiting Group or Family, click the Individual ‘+’ in the curation palette.
+d.	To Edit the Information already added for an existing Individual.
+
+
+ 
+
+
+The top of the landing page to Curate Individual Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  
+
+a.	A curator is required to enter a label for the Individual, if possible using a label described in the paper. If Editing a pre-existing Individual then this Label will already be filled in but can be changed here.
+b.	A curator must then select ‘Yes’ if the Individual is a proband and ‘No’ if the Individual is a non-proband.
+c.	Selecting ‘Yes’ will make the disease field a required field.
+
+
+
+
+
+
+
+ 
+
+
+The Curate Individual Information page is split into relevant sections based on the type of evidence:
+
+i.	Individual – Disease & Phenotype(s) 
+
+ii.	Individual – Demographics 
+
+Enter information about the demographics of the group. The ‘Sex’ of an Individual is a required field; extensive options are via a pull-down.
+
+
+ 
+
+
+
+iii.	Individual – Methods
+iv.	 Individual – Associated Variant(s)
+
+See the section ‘Adding Variants’ above, which describes how to add Variants using either a ClinVar Variation ID(s) and/or ClinGen Allele Registry CA ID(s).
+
+v.	Individual – Additional Information
+
+vi.	Individual – Score Proband
+
+
+Scoring Probands
+
+In order to score a proband, a curator must:
+
+a.	Associate the proband with at least one variant in the ‘Individual – Associated Variant(s)’ section above.
+b.	Specify the gene impact for each variant associate with the proband. To do so, the curator should click on the ‘Curate variant’s gene impact’ link under the variant.
+
+ 
+
+
+
+h.	After following the link, a curator is required to select the gene impact for the variant from the pull-down. [Please note: this feature was removed, but will be added back shortly]
+ 
+
+
+c.	Each variant that has had its gene impact assessed is marked with a white box next to its variant name in the Gene-Disease Records Variants section of the Record Curation page.
+
+ 
+
+
+
+d.	 Upon saving the gene impact for all the variants associated with a proband, you can return to the Edit Individual Information page and will now be able to Score the proband via a pull-down selection (Score, Review or Contradicts).
+
+
+ 
+
+
+e.	The case type must then be confirmed from the pull-down. Note: The default score and range of choice if choosing a different score will change depending on this case type choice.  
+
+ 
+
+
+
+f.	If a curator chooses a different score from the default score then they are required to explain their reasoning in the box provided.
+
+
+ 
+
+
+
+
+
+4.   Curate Case Control Information
+	
+To add Case Control data to a record click on the ‘+’ in the curation palette on the Record Curation page.
+
+ 
+
+
+The top of the landing page to Curate Group Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Case-Control, the Case Cohort and the Control Cohort.
+
+ 
+
+
+ Upon saving the gene impact for all the variants associated with a proband, you can return to the Edit Individual Information page and will now be able to Score the proband via a pull
+
+i.	Case Cohort – Disease(s) and Phenotype(s)
+
+A curator is required to enter at least one of the following to describe disease(s)/phenotype(s) common to the Case Cohort:
+
+a)	MonDO ID(s)
+b)	HPO ID(s)
+c)	Phenotype free text
+
+
+
+
+For the following sections, there is a split screen where Case Cohort information can be entered  in the left panel and Control Cohort information can be entered in the right panel.
+
+ii.	Case Cohort/ Control Cohort – Demographics
+iii.	Case Cohort/ Control Cohort – Methods
+iv.	Case Cohort/ Control Cohort – Power
+v.	Case Cohort/ Control Cohort – Additional Information
+
+For instance:
+ 
+
+
+Then the Case Control Evaluation section is for evaluating the evidence on the Case Control group as a whole.
+
+vi.	Case Control Evaluation – Statistics
+vii.	Case Control Evaluation – Bias Category
+viii.	Case Control Evaluation – Comments
+
+ix.	Case Control – Score
+
+Scoring Case Control
+
+In order to score Case Control, a curator must select a Score from the pull-down and the click Save. 
+
+ 
+
+
+
+
+
+
+ADDING EXPERIMENTAL EVIDENCE
+
+To add Experimental data to a record click on the ‘+’ in the curation palette on the Record Curation page.
+
+ 
+
+
+A curator is first required to select the Experiment Type from a pull-down:
+
+ 
+
+
+There are six different curation experiences dependent on the Experiment Type selected by the curator. 
+
+ 	
+i.	Experimental – Biochemical Function (A) and (B)
+
+The ‘Biochemical Function’ option has two separate options, A and B, provided in a pull-down. 
+ 
+
+
+Both have a number of required fields, shown with an asterisk next to the field. One of these required fields is for adding the Gene Ontology (GO) ID that best defines the function of the gene in the Record.
+
+
+ 
+
+Adding GO IDs
+
+In order to aid the curator in searching for the correct GO ID, there are 3 links provided – one to view existing GO annotations for the gene, one that links to the OLS GO Search, and one that links to Quick GO
+
+a)	Only choose either “Molecular Function” or “Biological Process”
+b)	Only choose manual experimental evidence, e.g. codes IDA, IMP, IGI, IPI and IEP. Other codes may be inferred, e.g. IEA which is ‘Inferred by electronic annotation’
+c)	As you go down a GO tree the terms become more specific, only go down the tree as far as you feel secure in your decision.
+d)	If you are not sure which specific GO term to add then go back up the tree until you find a general term that fits your knowledge.
+
+
+Scoring Experimental Evidence
+
+Experimental data can be scored via a pull-down selection (Score, Review or Contradicts) in Experimental Data Score sections found at the foot of every Curate Experimental Data Information page.
+
+ 
+
+ 
+The default score and range of choice if choosing a different score will change depending on the experimental data type.  
+
+If a curator chooses a different score from the default score then they are required to explain their reasoning in the box provided.
+
+ 
+
+
+
+ii.	Experimental – Protein Interactions
+
+Has a number of required fields, shown with an asterisk next to the field.
+
+iii.	Experimental – Expression (A and B)
+
+The ‘Expression’ option has two separate options, A and B, provided in a pull-down. 
+
+ 
+
+Both have a number of required fields, shown with an asterisk next to the field. One of these required fields is for adding an anatomical structure Ontology (UBERON) ID that best defines the organ or tissue relevant to the gene expression evidence. A link out to UBERON has been provided to aid in searching for the correct ID.
+
+ 
+
+
+iv.	Experimental – Functional Alteration
+
+Has a number of required fields, shown with an asterisk next to the field.
+
+Includes section for adding variant(s) associated with this data type. Simply click on “Add variant associated with Experimental data’. A pop-up window will appear whereby variants can be added via either a ClinVar VariationID or a ClinGen Allele Registry CA ID.
+
+ 
+
+Variants can then be added via either a ClinVar Variation ID or a ClinGen Allele Registry CA ID.
+
+ 
+
+
+v.	Experimental – Model Systems
+
+Has a number of required fields, shown with an asterisk next to the field.
+
+Including selecting whether it is a non-human model organism or cell culture model, and the associated ‘Description of gene alteration’.
+
+ 
+
+
+If ‘Cell culture model’ is selected then cell culture model type/line becomes a required field.  This field can accept either an Experimental Factor Ontology (EFO) ID or a Cell Ontology (CL) ID. Links out to EFO and CL ontologies within the ontology lookup service (OLS) have been provided to aid in searching for the correct ID.
+
+ 
+
+
+Also includes section for adding variant(s) associated with this data type.
+
+
+
+vi.	Experimental – Rescue
+
+Has a number of required fields, shown with an asterisk next to the field. For instance: 
+
+ 
+
+Includes section for adding variant(s) associated with this data type.
+
+
+ 
+THE CLASSIFICATION MATRIX
+
+1.   Viewing the Classification Matrix
+
+To view the Classification Matrix click on the ‘View Classification Matrix’ button found in the left upper header on each page.  This will generate the Matrix for the current saved evidence and scores:
+
+ 
+
+The resulting page contains two tables: 
+1.	Automated upper Calculated Classification Matrix (note: this matrix represents the saved evidence and scores at the time you clicked the “View Classification Matrix button) 
+2.	Beneath that is a Save Classification panel where you can save the Classification based on the data in the Matrix, either with the Calculated Classification value or with a Modified value
+
+ 
+
+2.   Classification Matrix Features
+
+For each specific evidence type there are the following columns rows (see graphic on next page to see where each item, below, is found in the matrix): 
+
+a.	Evidence Type – brief description of types of evidence scored upon.
+b.	Count - total number of pieces of evidence scored for the Evidence Type listed
+c.	Total Points – the total number of points for all the pieces of evidence scored for that Evidence Type; if the maximum points allowed is reached, the number of points displayed will be the maximum value
+d.	Points Counted – the total of all the scores added together for each section; if the maximum points allowed is reached, the number of points displayed will be the maximum value (for each specific type of evidence there is a maximum number of points allowable, see the SOP for allowed max scores).
+
+Each specific evidence type is shown in rows (see graphic on next page to see where each item, below, is found in the matrix): 
+
+e.	Variant/proband scores, if curating an autosomal dominant disease or an X-linked disorder
+f.	Variant/proband scores, if curating an autosomal recessive disease.
+g.	Case level segregation scores
+h.	Case Control scores
+i.	Genetic Evidence Total. The total number of allowable points for genetic evidence. Calculated by adding the ‘Points Counted’ for each of the genetic evidence types
+Note: Maximum points allowed for this field is 12
+j.	Experimental (functional) scores
+a.	Biochemical Functions
+b.	Protein Interactions
+c.	Expression
+k.	Experimental (functional alteration) scores
+a.	Patient cells
+b.	Non-patient cells
+l.	Experimental (model) scores
+a.	Non-human model organism
+b.	Cell culture model
+m.	Experimental (rescue) scores
+a.	Rescue in human
+b.	Rescue in non-human model organism
+c.	Rescue in cell culture model
+d.	Rescue in patient cells
+n.	Experimental Evidence Total. The total number of allowable points for experimental evidence. Calculated by adding the ‘Points Counted’ for each of the experimental evidence types
+o.	Total Points. The sum of the Genetic Evidence Total and Experimental Evidence Total.
+
+
+
+
+ 
+
+For Segregation Evidence, the Total Points field additionally contains the LOD score in parentheses. If the LOD score has been generated by summing multiple LOD scores then it will have an asterisk.
+
+ 
+
+
+2.   Modifying a Classification (see graphic on next page to see where each item, below, is found on the Save Classification panel)
+
+a.	Genetic Evidence Total assigned points.
+b.	Experimental Evidence Total assigned points
+c.	Total Points 
+d.	Replication Over Time. Tickbox to identify whether the evidence has been replicated over time. Tick for ‘Yes’, leave blank for ‘No’. (Note: this can change the Calculated Classification; to upgrade a 12-18 Total Points from a Strong to Definitive classification then ‘Yes’ must have been selected for Replication Over Time.
+e.	Calculated Classification is automatically filled in based on the Total Points, including your answer to “Replication Over Time?” The calculated classification is highlighted in blue. 
+f.	Contradictory Evidence. If a Proband or Experimental evidence has been scored as Contradictory by the curator then it will have a red ‘Yes’, if not it will have a black ‘No’.
+g.	Curators can modify the Calculated Clinical Validity Classification by selecting an alternative Classification from the pull-down options.
+h.	If the curator has modified the Classification then they are required to explain their reasoning here.
+i.	Change status to “Provisional Classification” – this tick box allows curators to change the status of their Classification to “Provisional”.
+j.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical validity. 
+k.	Last Saved Summary Classification (i.e. Classification value saved previously, before clicking “Save”)
+l.	Timestamp when current Last Saved Summary Classification was saved.
+
+ 
+
+3.   Saving a Classification
+
+Clicking the “Save” button at the bottom of the Save Classification table will save the Classification. The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
+
+ 
+
+
+Upon saving the bottom of the page will be updated to a View only option to reflect the saved options.  Check that everything looks correct
+
+a.	Classification value just saved (when “Save” was clicked).
+b.	Timestamp for the Classification value (a).
+c.	Link back to the Record Curation page.
+d.	Option to unlock the Save Classification section for re-editing (i.e. to change the modification, update the reason(s) for change text, mark as provisional, and/or update the evidence summary text).
+e.	View the Evidence Summary for this saved Classification for the Gene:Disease record.
+
+ 
+
+4.   Saving a Classification as Provisional
+
+If the “Provisional Classification” checkbox was checked before saving…
+ 
+
+… then upon saving the Classification will be saved as “Provisional”
+ 
+
+
+When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
+
+a.	Name of Curator who saved the Classification.
+b.	Last Saved status for the Classification.
+c.	Calculated Total points (plus Classification, including consideration of “Replication over time), based on current saved Classification.
+d.	Modified Classification, based on a saved modification to classification.
+e.	Timestamp when current Last Saved Summary Classification was saved.
+f.	Click here to View the Classification Matrix for the current evidence and its scores
+
+ 
+
+
+5.   Revisiting the Classification Matrix
+
+Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
+
+ 
+
+
+With every visit the four editable fields in the lower Save Classification table are available to be edited again (i.e. to change the modification based on any new Calculated Classification, update the reason(s) for change text, mark as provisional, and/or update the evidence summary text). Note: The Save button must be clicked to save any edits to the Current Classification value.
+
+ 
+
+If the new calculated Total Points now suggests a calculated Classification that is the same as a Modification saved on the last visit, then that Modification will be reset to “No Modification” and there will be a red warning message to explain this.
+
+ 
+
+
+ 
+EVIDENCE SUMMARY
+
+1. Evidence Summary Header:
+Upon saving a Classification, you have the option of viewing the summary of the evidence for this Classification by clicking on the “Evidence Summary” button at the bottom of the page.
+
+ 
+
+
+The Evidence Summary will pop up as a new tab or window.  Be sure to close it when you are finished.  There is a close button at the top of the page as well as the bottom, just so you do not get confused the next time you generate an Evidence Summary:
+
+ 
+
+The Evidence Summary table header contains a summary of information about the saved Classification:
+ 
+
+2. Evidence Summary tables
+
+The Evidence Summary summarizes and sorts all the evidence for the saved Classification into tables according the evidence types (Case Level, Case Level for segregation evidence when there is no associated proband, Case-Control, and Experimental).  Note that evidence that is has a score status of “Score,” “Review,” or “Contradicts” is shown.  For the total points shown at the bottom of each evidence table, only those rows of evidence where the score status was set as “Score” are included in the calculation.
+
+See next page for the various tables of evidence in the Evidence Summary
+
+ 
+Case Level Data:
+
+ 
+
+
+Case Control Data:
+ 
+
+
+Experimental Data:
+ 
+
+
+
+
+3. Printing Evidence Summary & Saving as PDF.  When printing this view, we recommend the following print settings: 
+
+•	"Landscape" for layout,
+•	50% for Scale,
+•	"Minimum" for Margins
+•	Select "Background graphics"
+
+You can also use your Print dialogue box to save your classification as a PDF.
+
+
+Feedback and Comments?
+Please email us at: clingen-helpdesk@lists.stanford.edu
+
+
 
