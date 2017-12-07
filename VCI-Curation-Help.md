@@ -117,19 +117,18 @@ ii.	Have you received confirmation from us that your email address has been regi
 **GENERAL NAVIGATION** 
 
 1. Dashboard view
-
-a	Dashboard home – available from all pages
-b	Navigating to “Select Variant for Variant Curation” – available from all pages
-c	Navigating to “Create Gene-Disease Record” (described below) – available from all pages
-d	Navigating to the online Help documentation – available from all pages
-e	Navigating to “Select Variant for Variant Curation”
-f	View a list of all Variant Interpretations – This list contains all the Interpretations curated to date, along with their status, creator, date created and date last edited.
-g	Navigating to “Create Gene-Disease Record” (described below)
-h	View a list of all Gene-Disease Records – This list contains all the Gene-Disease Records curated to date, along with their status, creator, date created and date last edited.
-i	View of a curator’s recent history – This section provides a chronological history of all edits made by a curator within both the Gene and Variant Curation Interfaces. A curator only views their own history. Each highlighted text is a direct link to the relevant section of the Gene or Variant Curation Interface a curator was previously curating.
-j	View of a curator’s current Variant Interpretation curation records – This section provides a list of edits made by a curator within the Variant Curation Interface. A curator only views their own Interpretations. Each highlighted text is a direct link to the variant a curator was previously curating.
-k	View of a curator’s current Gene-Disease curation records – This section provides a list of edits made by a curator within the Gene Curation Interface. A curator only views their own Gene-Disease Records. Each highlighted text is a direct link to the Gene-Disease Record a curator was previously curating.
-m.	Logout – available from all pages
+a. Dashboard home – available from all pages
+b. Navigating to “Select Variant for Variant Curation” – available from all pages
+c. Navigating to “Create Gene-Disease Record” (described below) – available from all pages
+d. Navigating to the online Help documentation – available from all pages
+e. Navigating to “Select Variant for Variant Curation”
+f. View a list of all Variant Interpretations – This list contains all the Interpretations curated to date, along with their status, creator, date created and date last edited.
+g. Navigating to “Create Gene-Disease Record” (described below)
+h. View a list of all Gene-Disease Records – This list contains all the Gene-Disease Records curated to date, along with their status, creator, date created and date last edited.
+i. View of a curator’s recent history – This section provides a chronological history of all edits made by a curator within both the Gene and Variant Curation Interfaces. A curator only views their own history. Each highlighted text is a direct link to the relevant section of the Gene or Variant Curation Interface a curator was previously curating.
+j. View of a curator’s current Variant Interpretation curation records – This section provides a list of edits made by a curator within the Variant Curation Interface. A curator only views their own Interpretations. Each highlighted text is a direct link to the variant a curator was previously curating.
+k. View of a curator’s current Gene-Disease curation records – This section provides a list of edits made by a curator within the Gene Curation Interface. A curator only views their own Gene-Disease Records. Each highlighted text is a direct link to the Gene-Disease Record a curator was previously curating.
+m. Logout – available from all pages
 
 
 
