@@ -1,5 +1,5 @@
 # Gene Curation Interface
-**Help Documentation - Updated on October 2017**
+**Help Documentation**
 
 ## Table of Contents
 
