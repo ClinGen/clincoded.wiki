@@ -12,9 +12,9 @@ The interface supports the entry of MONDO IDs, which may be mapped to one or mor
 
 1. Use the MonDO OLS Search to find the correct disease term (this search is linked from the disease modal in the ClinGen interfaces).  Note: be certain you are only searching MONDO in the OLS as it supports the search of a wide variety of ontologies:
 
+![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
+
 2. The MonDO OLS has a type-ahead function – below is an example of what is found after typing “preimplan…”
-
-
 
 
 
