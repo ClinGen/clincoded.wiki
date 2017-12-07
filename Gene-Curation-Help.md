@@ -51,9 +51,10 @@
 ## OVERVIEW OF CURATION
 
 ### 1. Quick reference guide
+![Quick reference guide](https://drive.google.com/uc?id=1bGqwrpI4Z5BvgZzU-G4qJU8rkPI559A8)
 
-2. Curator Workflow
-
+### 2. Curator Workflow
+![Workflow](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
   
 REGISTRATION
 
