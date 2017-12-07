@@ -14,13 +14,16 @@ The interface supports the entry of MONDO IDs, which may be mapped to one or mor
 
 ![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
 
+
 2. The MonDO OLS has a type-ahead function – below is an example of what is found after typing “preimplan…”
 
 ![](https://drive.google.com/uc?id=1NfRqrZkA-rsZINJ-zwiDON-gvMZd7vLV)
 
+
 3. To get information for a term (including its MONDO ID, definition, cross references /mappings to other ontology terms), click on that term’s name (see arrow above) – you will see something similar to the following:
 
 ![](https://drive.google.com/uc?id=1lCizpbrTm2f4jiJzvc5equdbpdyOt5y8)
+
 
 If provided, read the “definition” to make certain it matches the disease to which you are curating.
 
@@ -30,5 +33,6 @@ If provided, read the “definition” to make certain it matches the disease to
 **Add MONDO ID to disease Modal:**
 
 ![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
+
 
 If you have any questions about searching and identifying MonDO terms using the OLS, please reach out to us at clingen-helpdesk@lists.stanford.edu.
