@@ -1,6 +1,4 @@
-# MONDO Search
-## Help Documentation
-
+# MONDO Search -Help Documentation
 
 **Allowed ontology (MONDO IDs)**
 
