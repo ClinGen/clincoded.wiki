@@ -60,15 +60,16 @@ You can explore the ClinGen test/demo curation interfaces (https://curation-test
 2. How to Register
 
 i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. However, the ClinGen Gene Curation Interface is currently restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
+
 ii.	When you write to us please let us know the following:
 a.	Your preferred email address (which you will use to log in to the interfaces)
 b.	Your preferred display name (first and last name)
 c.	Any affiliation you have with ClinGen
+
 iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
 
-
 
-LOGGING IN
+**LOGGING IN**
 
 1. Demo Login
 
@@ -99,8 +100,6 @@ b.	If you are a returning user accessing the interfaces from a different operati
 c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
 
 
-
-
 3. Google Login
 
 You will note that one of the options on the login window is “LOG-IN WITH GOOGLE.” 
@@ -115,7 +114,7 @@ You can click this button and log in with a Google email account, however this o
 i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
 ii.	Have you received confirmation from us that your email address has been registered? 
 
-GENERAL NAVIGATION 
+**GENERAL NAVIGATION** 
 
 1. Dashboard view
 
@@ -156,7 +155,7 @@ Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); c
 
 
 
-GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)
+**GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
 
 1. Evidence View: Overall tab organization
 Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators (see “Overall Workflow” section for more details).
