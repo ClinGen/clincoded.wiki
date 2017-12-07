@@ -1,0 +1,36 @@
+MONDO Search Help 
+November 2017
+
+Allowed ontology (MONDO IDs)
+
+MonDO (Monarch Disease Ontology) merges several different vocabularies into a single ontology structure, including some non-human disease ontologies (for more information, see https://github.com/monarch-initiative/monarch-disease-ontology).  These include Orphanet, OMIM, Disease Ontology (DO), NCIt, EFO and others.
+
+The interface supports the entry of MONDO IDs, which may be mapped to one or more different ontologies such as those listed above.
+
+
+Finding a MonDO term
+
+1. Use the MonDO OLS Search to find the correct disease term (this search is linked from the disease modal in the ClinGen interfaces).  Note: be certain you are only searching MONDO in the OLS as it supports the search of a wide variety of ontologies:
+
+
+
+
+2. The MonDO OLS has a type-ahead function – below is an example of what is found after typing “preimplan…”
+
+
+
+
+
+3. To get information for a term (including its MONDO ID, definition, cross references /mappings to other ontology terms), click on that term’s name (see arrow above) – you will see something similar to the following:
+
+
+
+If provided, read the “definition” to make certain it matches the disease to which you are curating.
+
+4. If the term is correct, copy the “id” in the Term info window (“MONDO:0000218” in this example) and paste it into the interface disease modal that appears in the GCI and VCI when you choose to add a disease:
+
+Add MONDO ID to disease Modal:
+
+
+
+If you have any questions about searching and identifying MonDO terms using the OLS, please reach out to us at clingen-helpdesk@lists.stanford.edu.
