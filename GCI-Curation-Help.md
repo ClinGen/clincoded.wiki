@@ -28,29 +28,32 @@
 
 
 **STARTING CURATION**
-1. [Curation Central View](#1curation-central-view)
-2. [Adding a PubMed article to the Gene-Disease Record](#2adding-a-pubmed-article] 
+1. [Curation Central View](#1-curation-central-view)
+2. [Adding a PubMed article to the Gene-Disease Record](#2-adding-a-pubmed-article-to-the-gene-disease-record] 
 
 
 **ADDING GENETIC EVIDENCE**
-1. Curate Group Information
-2. Curate Family Information
-3. Curate Individual Information 
-4. Curate Case Control Information
+1. [Curate Group Information](#1-curate-group-information)
+2. [Curate Family Information](#2-curate-family-information)
+3. [Curate Individual Information](#3-curate-individual-information)
+4. [Curate Case Control Information](#4-curate-case-control-information)
 
 
 **ADDING EXPERIMENTAL EVIDENCE**
-1. Curate Experimental Information 
+1. [Curate Experimental Information](#1-curate-experimental-information) 
 
 
 **CLASSIFICATION MATRIX**
-1. Viewing the Classification Matrix
-2. Saving a Classification
-3. Saving a Classification as Provisional
-4. Revisiting the Classification Matrix 
+1. [Viewing the Classification Matrix](#1-viewing-the-classification)
+2. [Saving a Classification](#2-saving-a-classification)
+3. [Saving a Classification as Provisional](#3-saving-a-classification)
+4. [Revisiting the Classification Matrix](#4-revisiting-the-classification)
 
 
 **EVIDENCE SUMMARY**
+1. [Evidence Summary Header](#1-evidence-summary-header)
+2. [Evidence Summary Tables](#2-evidence-summary-tables)
+3. [Printing Evidence Summary & Saving as PDF](#3-printing-evidence-summary---saving-as-pdf)
 
 
 ## OVERVIEW OF CURATION
@@ -213,7 +216,7 @@ Note: Currently, once a Gene:Disease Record has been created, the disease can be
 
 ## STARTING GENE-DISEASE CURATION
 
-### 1.   Curation Central view
+### 1. Curation Central view
 
 This is the landing page/homepage for each Gene-Disease curation.
 
@@ -231,7 +234,7 @@ j.	Curator name and timestamp for the most recent edit to the Gene-Disease recor
  
 
 
-### 2.	Adding a PubMed article to the Gene-Disease Record
+### 2. Adding a PubMed article to the Gene-Disease Record
 
 i.	To add a PubMed article to the Gene-Disease record click the “Add New PMID” button .
 
@@ -919,7 +922,8 @@ Experimental Data:
 
 
 
-### 3. Printing Evidence Summary & Saving as PDF.  When printing this view, we recommend the following print settings: 
+### 3. Printing Evidence Summary & Saving as PDF.  
+When printing this view, we recommend the following print settings: 
 
 •	"Landscape" for layout,
 •	50% for Scale,
