@@ -649,6 +649,8 @@ In order to score Case Control, a curator must select a Score from the pull-down
 
 ## ADDING EXPERIMENTAL EVIDENCE
 
+### 1. Curate Experimental Information
+
 To add Experimental data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
  
