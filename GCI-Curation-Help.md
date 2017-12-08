@@ -46,8 +46,8 @@
 **CLASSIFICATION MATRIX**
 1. [Viewing the Classification Matrix](#1-viewing-the-classification)
 2. [Saving a Classification](#2-saving-a-classification)
-3. [Saving a Classification as Provisional](#3-saving-a-classification)
-4. [Revisiting the Classification Matrix](#4-revisiting-the-classification)
+3. [Saving a Classification as Provisional](#3-saving-a-classification-as-provisional)
+4. [Revisiting the Classification Matrix](#4-revisiting-the-classification-matrix)
 
 
 **EVIDENCE SUMMARY**
