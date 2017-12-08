@@ -202,10 +202,10 @@ In this mode, you can view all the evidence associated with a variant, clicking 
 The Evidence View mode displays the following types of evidence:
 
 External evidence
-The curation interface aggregates evidence from external resources such as [ExAC](http://exac.broadinstitute.org/), [1000 Genomes](http://www.internationalgenome.org/), [ESP](), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), [dbNSFP](), etc.  Each curator logged in to the interface can view this evidence when on the Evidence View pages.
+The curation interface aggregates evidence from external resources such as [ExAC](http://exac.broadinstitute.org/), [gnomAD](http://gnomad.broadinstitute.org/), [PAGE](https://www.pagestudy.org/), [1000 Genomes](http://www.internationalgenome.org/), [ESP](http://evs.gs.washington.edu/EVS/), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP), etc.  Each curator logged in to the interface can view this evidence when on the Evidence View pages.
 
 Manually curated evidence
-Any evidence a curator enters for a PubMed ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for more information regarding workflow. 
+Any evidence a curator enters for a [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for more information regarding workflow. 
 
 
 2. Interpretation
@@ -255,8 +255,11 @@ Criteria are grouped according to the evidence required for their evaluation and
 The pull-downs allow the following criteria evaluation choices:
 
 •	Not Evaluated: The default state of an Evaluation is “Not Evaluated”
+
 •	Met: If the evidence supports a positive evaluation of a criterion at its original strength (e.g. PM2 = moderate strength in the pathogenic range), the curator should select “Met”
+
 •	Not Met: If the evidence does not support a positive evaluation of the criterion, the curators should select “Not Met.”
+
 •	_Strong, _Moderate, _Supporting, _Very strong, _Stand-alone: The strength of evaluation for a criterion can be adjusted by selecting one of the above representations of the criterion (e.g. PM2_Supporting would be PM2 evaluated at the “Supporting” level rather than its inherent level, Moderate.  Note: Benign criteria allow _Supporting, _Strong, and _Stand-alone adjustments. Pathogenic criteria allow _Supporting, _Moderate, and  _Strong adjustments (except for PS2, which also allows _Very strong).
 
 Benign pull-down choices – example:
@@ -296,10 +299,15 @@ For instance, if PM2, PVS1 and PM1 were all met, the Progress bar would appear a
 The Calculated Pathogenicity outcomes are as follows:
 
 1.	Benign
+
 2.	Likely benign
+
 3.	Pathogenic
+
 4.	Likely Pathogenic
+
 5.	Uncertain significance – insignificant evidence: there is not enough evidence to meet any of the above (1-4); there can be conflicting evidence
+
 6.	Uncertain significance – conflicting evidence: there is enough evidence to meet the above (1-4), but some of it is conflicting
 
 
