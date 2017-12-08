@@ -4,29 +4,29 @@
 
 **REGISTRATION**
 1.	[When to Register](#1-when-to-register)
-2.	How to Register
+2.	[How to Register](#2-how-to-register)
 
 **LOGGING IN**
-1.	Demo Login
-2.	ClinGen Registered User Login
-3.	Google Login
-4.	Login Troubleshooting
+1.	[Demo Login](#1-demo-login)
+2.	[ClinGen Registered User Login](#2-clingen-registered-user-login)
+3.	[Google Login](#3-google-login)
+4.	[Login Troubleshooting](#4-login-troubleshooting)
 
 **GENERAL NAVIGATION**
-1.	Dashboard View
+1.	[Dashboard View](#1-dashboard-view)
 
 **SELECTING A VARIANT FOR VARIANT CURATION**	
-1.	Begin variant curation
-2.	Select variant ID
-3.	Proceed to Evidence Only View
+1.	[Begin variant curation](#1-begin-variant-curation)
+2.	[Select variant ID](#2-select-variant-id)
+3.	[Proceed to Evidence Only View](#3-proceed-to-evidence-only-view)
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
-1.	Overall tab organization
-2.	Predictors tab: sub-tab organization by variant type
+1.	[Overall tab organization](#1-overall-tab-organization)
+2.	[Predictors tab: subtab organization by variant type](#2-predictors-tab:-subtab-organization-by-variant-type)
 
 **OVERALL WORKFLOW**
 1.	Evidence View 
-2.	Interpretation 
+2.	Interpretation
 3.	Evaluation Summary/Provisional Interpretation
 
 **EVALUATING CRITERIA**	
@@ -179,9 +179,9 @@ Once you are in the “Evidence View,” you will see the information and eviden
 
 
  
-2.  Evidence View Predictors tab: sub-tab organization by variant type
+2.  Evidence View Predictors tab: subtab organization by variant type
 
-The Predictors tab contains sub-tabs such that you can look at the appropriate evidence and evaluate the appropriate criteria according the to the variant type (Missense, Loss of Function, Silent & Intron, and In-frame indel). 
+The Predictors tab contains subtabs such that you can look at the appropriate evidence and evaluate the appropriate criteria according the to the variant type (Missense, Loss of Function, Silent & Intron, and In-frame indel). 
 
 
  
@@ -313,7 +313,7 @@ The Calculated Pathogenicity outcomes are as follows:
 
 **CURATION CHECKBOXES ON TAB PAGES**
 
-If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant sub-tabs to your satisfaction) and a check will appear on the tab for your reference:
+If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
 
 
 
