@@ -195,8 +195,8 @@ Once you have selected a variant, there are currently 3 major modes:
 
 
 
-1. Evidence View (see previous section for tab organization)
-Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators.
+### 1. Evidence View
+(see previous section for tab organization) Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators.
 
 In this mode, you can view all the evidence associated with a variant, clicking between tabs (see above).  The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) do not appear in this mode.
 
@@ -209,7 +209,7 @@ Manually curated evidence
 Any evidence a curator enters for a [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for more information regarding workflow. 
 
 
-2. Interpretation
+### 2. Interpretation
 Note: An Interpretation is specific to the curator who creates it and can only be viewed or edited by that curator. This means that evaluations of the various criteria codes and the value of the interpretation (e.g. pathogenic) are specific to the curator who makes them and cannot be viewed by other curators.
 
 To begin an Interpretation in which you can evaluate the evidence according to the ACMG criteria, select “Interpretation +” (see arrow below).  
@@ -240,18 +240,19 @@ e.	“View Summary” button to view a Summary of all the evaluations
 
 
 
-3. Evaluation Summary/Provisional Interpretation (Please see Evaluation Summary/Provisional Interpretation Section, p. 16) 
+### 3. Evaluation Summary/Provisional Interpretation
+(Please see Evaluation Summary/Provisional Interpretation Section) 
 
 
 ## EVALUATING CRITERIA 
 
-1. Criteria placement & organization
+### 1. Criteria placement & organization
 
 Criteria are grouped according to the evidence required for their evaluation and on the appropriate tab page.  
 
 
 
-2. Criteria evaluation choices:
+### 2. Criteria evaluation choices:
 
 The pull-downs allow the following criteria evaluation choices:
 
@@ -270,7 +271,7 @@ Pathogenic pull-down choices – example:
 
 
 
-3. Steps for evaluating a criterion or criteria:
+### 3. Steps for evaluating a criterion or criteria:
 •	Examine evidence associated with criteria being evaluated
 •	Select an evaluation for all criteria related to the evidence from the pull-down
 •	Select Save
