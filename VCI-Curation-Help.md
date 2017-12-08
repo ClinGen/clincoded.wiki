@@ -21,7 +21,7 @@
 3.	[Evidence View](#3-evidence-view)
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
-1.	[Overall tab organization](#1-overall-tab-organization)
+1.	[Evidence tab organization](#1-evidence-tab-organization)
 2.	[Subtab organization by variant type](#2-subtab-organization-by-variant-type)
 
 **OVERALL WORKFLOW**
@@ -173,7 +173,7 @@ You will now be in the “Evidence View” for the selected variant (see next se
 
 ## GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)
 
-### 1. Overall tab organization
+### 1. Evidence tab organization
 Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators (see “Overall Workflow” section for more details).
 
 Once you are in the “Evidence View,” you will see the information and evidence for the selected variant is organized into various tabs.  These include: Basic Information, Population, Predictors, Experimental, Segregation/Case, and Gene-centric.  Click between the tabs to view different types of information and evidence.  
