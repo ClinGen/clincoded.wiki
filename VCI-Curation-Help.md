@@ -45,7 +45,7 @@
 
 1. [Interpretation with Disease Association](#1-interpretation-with-disease-association)
 
-2. [Free text option for disease](#2-free-text-option)
+2. [Free text option for Disease](#2-free-text-option-for-disease)
 
 3. [Interpretation with Mode of Inheritance](#3-interpretation-with-mode-of-inheritance)
 
@@ -359,7 +359,7 @@ Now you will see the disease term under the variant name in the gray title area 
 
 
 
-### 2. Free text option for disease
+### 2. Free text option for Disease
 
 If there is no MonDO term, a free text term may be entered for the disease.  Note: using a disease identifier if highly recommended.  If you cannot find an appropriate one, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
 
