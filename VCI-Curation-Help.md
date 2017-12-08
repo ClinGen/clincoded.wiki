@@ -340,7 +340,7 @@ This checkbox will remain regardless of which tab you are on in the interface an
 
 ## ADDING DISEASE & MODE OF INHERITANCE
 
-1. Interpretation with Disease Association
+### 1. Interpretation with Disease Association
 
 When you are ready to evaluate disease-specific criteria for your Interpretation, you can click the “Disease +” button to add the Orphanet ID for the disease.  Be sure you’ve saved your evaluations before clicking this button.
 
@@ -359,7 +359,7 @@ Now you will see the disease term under the variant name in the gray title area 
 
 
 
-2. Free text option for disease
+### 2. Free text option for disease
 
 If there is no MonDO term, a free text term may be entered for the disease.  Note: using a disease identifier if highly recommended.  If you cannot find an appropriate one, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
 
@@ -371,7 +371,7 @@ This will take you to a page where you can enter a free text term (up to 100 cha
 
 
 
-3. Interpretation with Mode of Inheritance
+### 3. Interpretation with Mode of Inheritance
 
 You can add the mode of inheritance by clicking the “Inheritance +” button.
 
