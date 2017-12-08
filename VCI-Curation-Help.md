@@ -83,7 +83,7 @@ iii.	We will write back to you to confirm that your email address has been regis
 
 ### 1. Demo Login
 
-You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the 'Demo Login' button in the header.
+You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header.
 
 
 
