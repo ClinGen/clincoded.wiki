@@ -18,11 +18,11 @@
 **SELECTING A VARIANT FOR VARIANT CURATION**	
 1.	[Begin variant curation](#1-begin-variant-curation)
 2.	[Select variant ID](#2-select-variant-id)
-3.	[Evidence Only View](#3-evidence-only-view)
+3.	[Evidence View](#3-evidence-view)
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
-1.	[Overall tab organization](#1-overall-tab-organization)
-2.	[Predictors tab: subtab organization by variant type](#2-predictors-tab-subtab-organization-by-variant-type)
+1.	[Evidence View: overall tab organization](#1-evidence-view:-overall-tab-organization)
+2.	[Evidence View Predictors tab: subtab organization by variant type](#2-evidence-view-predictors-tab-subtab-organization-by-variant-type)
 
 **OVERALL WORKFLOW**
 1.	[Evidence View](#1-evidence-view)
@@ -166,14 +166,14 @@ Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); c
 
 
 
-### 3. Evidence Only View
+### 3. Evidence View
 You will now be in the “Evidence View” for the selected variant (see next section)
 
 
 
 ## GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)
 
-### 1. Evidence View: Overall tab organization
+### 1. Evidence View: overall tab organization
 Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators (see “Overall Workflow” section for more details).
 
 Once you are in the “Evidence View,” you will see the information and evidence for the selected variant is organized into various tabs.  These include: Basic Information, Population, Predictors, Experimental, Segregation/Case, and Gene-centric.  Click between the tabs to view different types of information and evidence.  
