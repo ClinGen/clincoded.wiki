@@ -20,11 +20,11 @@
 1. [Dashboard View](#1-dashboard-view)
 
 **CREATING A GENE DISEASE RECORD**
-1. [Identifying the Gene](#1-identifying-the-gene)
-2. [Identifying the Disease](#2-identifying-the-disease)
-3. [Identifying the Mode of Inheritance](#3-identifying-the-mode-of-inheritance)
-4. [Free text option for disease](#4-free-text-option)
-5. [Selecting an Adjective](#5-selecting-an-adjective) (optional)
+1. [Identifying the Gene](#1identifying-the-gene)
+2. [Identifying the Disease](#2identifying-the-disease)
+3. [Identifying the Mode of Inheritance](#3identifying-the-mode-of-inheritance)
+4. [Free text option for disease](#4free-text-option)
+5. [Selecting an Adjective](#5selecting-an-adjective-optional) (optional)
 
 
 **STARTING CURATION**
