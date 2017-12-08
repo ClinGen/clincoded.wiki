@@ -22,17 +22,17 @@
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
 1.	[Overall tab organization](#1-overall-tab-organization)
-2.	[Predictors tab: subtab organization by variant type](#2-predictors-tab:-subtab-organization-by-variant-type)
+2.	[Predictors tab: subtab organization by variant type](#2-predictors-tab-subtab-organization-by-variant-type)
 
 **OVERALL WORKFLOW**
-1.	Evidence View 
-2.	Interpretation
-3.	Evaluation Summary/Provisional Interpretation
+1.	[Evidence View](#1-evidence-view)
+2.	[Interpretation](#2-interpretation)
+3.	[Evaluation Summary/Provisional Interpretation](#3-evaluation-summaryProvisional-Interpretation)
 
 **EVALUATING CRITERIA**	
-1.	Criteria placement & organization
-2.	Criteria evaluation choices
-3.	Steps for evaluating criterion or criteria
+1.	[Criteria placement & organization](#1-criteria-placement-&-organization)
+2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
+3.	[Steps for evaluating criterion or criteria](#3-steps-for-evaluating-criterion-or-criteria)
 
 **CRITERIA BAR**
 
@@ -56,7 +56,7 @@ ClinGen curators who would like to access the production version of the ClinGen 
 
 You can explore the ClinGen test/demo curation interfaces (https://curation-test.clinicalgenome.org/) without registering as a ClinGen curator (see ‘Demo Login’ instructions below); however we encourage those who want to explore the interface more thoroughly to register their email with us (see section below for information on how to register).  We recommend curators become familiar with the interface by exploring the test interface before curating “real” evidence into the production interface.
 
-2. How to Register
+### 2. How to Register
 
 i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. However, the ClinGen Gene Curation Interface is currently restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
 
@@ -74,7 +74,7 @@ iii.	We will write back to you to confirm that your email address has been regis
 
 **LOGGING IN**
 
-1. Demo Login
+### 1. Demo Login
 
 You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the 'Demo Login' button in the header.
 
@@ -88,7 +88,7 @@ You will be logged in to the test version of the interfaces under a generic “C
 
 
 
-2. ClinGen Registered User Login
+### 2. ClinGen Registered User Login
 
 In both the test ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
 
@@ -103,7 +103,7 @@ b.	If you are a returning user accessing the interfaces from a different operati
 c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
 
 
-3. Google Login
+### 3. Google Login
 
 You will note that one of the options on the login window is “**LOG-IN WITH GOOGLE**.” 
 
@@ -112,7 +112,7 @@ You will note that one of the options on the login window is “**LOG-IN WITH GO
 You can click this button and log in with a Google email account, however this option is only available for Google emails that have been registered as the preferred email address by a ClinGen curator. You would need to contact us if you wish to change your preferred email to a Google email address.
 
 
-4. Login Troubleshooting
+### 4. Login Troubleshooting
 
 i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
 ii.	Have you received confirmation from us that your email address has been registered? 
@@ -120,7 +120,7 @@ ii.	Have you received confirmation from us that your email address has been regi
 
 **GENERAL NAVIGATION** 
 
-1. Dashboard view
+### 1. Dashboard view
 
 a. Dashboard home – available from all pages
 
@@ -150,13 +150,13 @@ m. Logout – available from all pages
 
 **SELECTING A VARIANT FOR VARIANT CURATION**
 
-1. Begin variant curation
+### 1. Begin variant curation
 
 Select “Select Variant for Variant Curation” under the “Tools” Section
 
 
 
-2. Select variant ID
+### 2. Select variant ID
 Read instructions carefully on how to select a variant, and then choose whether you want to enter a [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) variant using a ClinVar Variation ID or a novel variant that you have registered with Baylor’s [ClinGen Allele Registry](http://reg.clinicalgenome.org/). Select “Add ClinVar ID.”
 
  
@@ -166,20 +166,20 @@ Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); c
 
 
 
-3. You will now be in the “Evidence View” for the selected variant (see next section)
+### 3. You will now be in the “Evidence View” for the selected variant (see next section)
 
 
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
 
-1. Evidence View: Overall tab organization
+### 1. Evidence View: Overall tab organization
 Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators (see “Overall Workflow” section for more details).
 
 Once you are in the “Evidence View,” you will see the information and evidence for the selected variant is organized into various tabs.  These include: Basic Information, Population, Predictors, Experimental, Segregation/Case, and Gene-centric.  Click between the tabs to view different types of information and evidence.  
 
 
  
-2.  Evidence View Predictors tab: subtab organization by variant type
+### 2.  Evidence View Predictors tab: subtab organization by variant type
 
 The Predictors tab contains subtabs such that you can look at the appropriate evidence and evaluate the appropriate criteria according the to the variant type (Missense, Loss of Function, Silent & Intron, and In-frame indel). 
 
