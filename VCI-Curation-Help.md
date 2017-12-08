@@ -49,7 +49,7 @@
 3. [Interpretation with Mode of Inheritance](#3-interpretation-with-mode-of-inheritance)
 
 
-[**EVALUATION SUMMARY/PROVISIONAL INTERPRETATION**](#-evaluation-summaryprovisional-interpretation)
+[**EVALUATION SUMMARY/PROVISIONAL INTERPRETATION**](#evaluation-summaryprovisional-interpretation)
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
