@@ -53,7 +53,7 @@
 **EVIDENCE SUMMARY**
 1. [Evidence Summary Header](#1-evidence-summary-header)
 2. [Evidence Summary Tables](#2-evidence-summary-tables)
-3. [Printing Evidence Summary & Saving as PDF](#3-printing-evidence-summary---saving-as-pdf)
+3. [Printing Evidence Summary & Saving as PDF](#3-printing-evidence-summary--saving-as-pdf)
 
 
 ## OVERVIEW OF CURATION
