@@ -38,10 +38,9 @@
 
 [**CALCULATED PATHOGENICITY**](#calculated-pathogenicity)
 
-[**CURATION CHECKBOXES ON TAB PAGES**](curation-checkboxes-on-tab-pages)
+[**CURATION CHECKBOXES ON TAB PAGES**](#curation-checkboxes-on-tab-pages)
 
-[**ADDING DISEASE & MODE OF INHERITANCE**](adding-disease--mode-of-inheritance)
-
+**ADDING DISEASE & MODE OF INHERITANCE**
 
 1. [Interpretation with Disease Association](#1-interpretation-with-disease-association)
 
