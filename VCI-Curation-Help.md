@@ -42,6 +42,14 @@
 
 **ADDING DISEASE & MODE OF INHERITANCE**
 
+
+1. [Interpretation with Disease Association](#1-interpretation-with-disease-association)
+
+2. [Free text option for disease](#2-free-text-option)
+
+3. [Interpretation with Mode of Inheritance](#3-interpretation-with-mode-of-inheritance)
+
+
 **EVALUATION SUMMARY/PROVISIONAL INTERPRETATION**
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
