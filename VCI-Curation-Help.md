@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-**REGISTRATION**
+[**REGISTRATION**](#REGISTRATION)
 1.	When to Register
 2.	How to Register
 
