@@ -4,26 +4,26 @@
 
 **[OVERVIEW OF CURATION](#overview-of-curation)**
 1. [Quick Reference Guide](#1-quick-reference-guide)
-2. Curator Workflow
+2. [Curator Workflow](#2-curator-workflow)
 
 **REGISTRATION**
-1. When to Register
-2. How to Register
+1. [When to Register](#1-when-to-register)
+2. [How to Register](#2-how-to-register)
 
 **LOGGING IN**
-1. Demo Login
-2. ClinGen Registered User Login
-3. Google Login
-4. Login Troubleshooting
+1. [Demo Login](#1-demo-login)
+2. [ClinGen Registered User Login](#2-clingen-registered-user-login)
+3. [Google Login](#3-google-login)
+4. [Login Troubleshooting](#4-login-troubleshooting)
 
 **GENERAL NAVIGATION**
-1. Dashboard View
+1. [Dashboard View](#1-dashboard-view)
 
 **CREATING A GENE DISEASE RECORD**
-1. Identifying a Gene
-2. Identifying a Disease
-3. Identifying a Mode of Inheritance
-4. Selecting an Adjective (optional)
+1. [Identifying a Gene](#1-identifying-a-gene)
+2. [Identifying a Disease](#2-identifying-a-disease)
+3. [Identifying a Mode of Inheritance](#3-identifying-a-mode-of-inheritance)
+4. [Selecting an Adjective](#4-selecting-an-adjective) (optional)
 
 
 **STARTING CURATION**
