@@ -44,12 +44,12 @@
 
 
 **CLASSIFICATION MATRIX**
-1. [Viewing the Classification Matrix](#1---viewing-the-classification)
-2. [Classification Matrix Features](#2---classification-matrix-features)
-3. [Modifying a Classification](#3---modifying-a-classification)
-4. [Saving a Classification](#4---saving-a-classification)
-5. [Saving a Classification as Provisional](#5---saving-a-classification-as-provisional)
-6. [Revisiting the Classification Matrix](#6---revisiting-the-classification-matrix)
+1. [Viewing the Classification Matrix](#1-viewing-the-classification)
+2. [Classification Matrix Features](#2-classification-matrix-features)
+3. [Modifying a Classification](#3-modifying-a-classification)
+4. [Saving a Classification](#4-saving-a-classification)
+5. [Saving a Classification as Provisional](#5-saving-a-classification-as-provisional)
+6. [Revisiting the Classification Matrix](#6-revisiting-the-classification-matrix)
 
 
 **EVIDENCE SUMMARY**
