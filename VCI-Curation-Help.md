@@ -32,7 +32,7 @@
 **EVALUATING CRITERIA**	
 1.	[Criteria placement & organization](#1-criteria-placement--organization)
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
-3.	[Steps for evaluating criterion or criteria](#3-steps-for-evaluating-criterion-or-criteria)
+3.	[Steps for evaluating criterion or criteria](#3-steps-for-evaluating-criterion-or-criteria-)
 
 **CRITERIA BAR**
 
@@ -272,9 +272,13 @@ Pathogenic pull-down choices – example:
 
 
 ### 3. Steps for evaluating a criterion or criteria:
+
 •	Examine evidence associated with criteria being evaluated
+
 •	Select an evaluation for all criteria related to the evidence from the pull-down
+
 •	Select Save
+
 •	Note that the button will now change from “Save” to “Update” – if you would like to change an evaluation, change it and be sure to click “Update” after.  The update button appears as a visual clue that the criterion/criteria for that section have already been evaluated.
 
 
