@@ -33,21 +33,21 @@
 
 
 **ADDING GENETIC EVIDENCE**
-1. [Curate Group Information](#1---curate-group-information)
-2. [Curate Family Information](#2---curate-family-information)
-3. [Curate Individual Information](#3---curate-individual-information)
-4. [Curate Case Control Information](#4---curate-case-control-information)
+1. [Curate Group Information](#1-curate-group-information)
+2. [Curate Family Information](#2-curate-family-information)
+3. [Curate Individual Information](#3-curate-individual-information)
+4. [Curate Case Control Information](#4-curate-case-control-information)
 
 
 **ADDING EXPERIMENTAL EVIDENCE**
-1. [Curate Experimental Information](#1---curate-experimental-information) 
+1. [Curate Experimental Information](#1-curate-experimental-information) 
 
 
 **CLASSIFICATION MATRIX**
-1. [Viewing the Classification Matrix](#1---viewing-the-classification)
-2. [Saving a Classification](#2---saving-a-classification)
-3. [Saving a Classification as Provisional](#3---saving-a-classification)
-4. [Revisiting the Classification Matrix](#4---revisiting-the-classification)
+1. [Viewing the Classification Matrix](#1-viewing-the-classification)
+2. [Saving a Classification](#2-saving-a-classification)
+3. [Saving a Classification as Provisional](#3-saving-a-classification)
+4. [Revisiting the Classification Matrix](#4-revisiting-the-classification)
 
 
 **EVIDENCE SUMMARY**
@@ -273,7 +273,7 @@ The gene curation palette on the right-hand side is the starting point for addin
  
 ## ADDING GENETIC EVIDENCE
 
-### 1.   Curate Group Information
+### 1. Curate Group Information
 
  
 
@@ -338,7 +338,7 @@ vi. Cancel/Save buttons
 
 
 
-### 2.   Curate Family Information
+### 2. Curate Family Information
 
 If the Family to be entered is part of a Group already curated in this Gene-Disease Record then it can be added when prompted after saving a Group by selecting ‘Yes’ from the pull-down, and then ‘Add New Family for this Group’:
 
@@ -490,7 +490,7 @@ vi.	Family – Cancel/Save buttons
 
 
 
-3.   Curate Individual Information
+3. Curate Individual Information
 
 A Proband Individual can be associated with a Family during the Curate Family Information process (as shown above).  Upon saving the Family you can:
 
@@ -592,7 +592,7 @@ f.	If a curator chooses a different score from the default score then they are r
 
 
 
-4.   Curate Case Control Information
+4. Curate Case Control Information
 	
 To add Case Control data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
@@ -756,7 +756,7 @@ Includes section for adding variant(s) associated with this data type.
  
 ## THE CLASSIFICATION MATRIX
 
-### 1.   Viewing the Classification Matrix
+### 1. Viewing the Classification Matrix
 
 To view the Classification Matrix click on the ‘View Classification Matrix’ button found in the left upper header on each page.  This will generate the Matrix for the current saved evidence and scores:
 
@@ -768,7 +768,7 @@ The resulting page contains two tables:
 
  
 
-### 2.   Classification Matrix Features
+### 2. Classification Matrix Features
 
 For each specific evidence type there are the following columns rows (see graphic on next page to see where each item, below, is found in the matrix): 
 
@@ -813,7 +813,8 @@ For Segregation Evidence, the Total Points field additionally contains the LOD s
  
 
 
-### 2.   Modifying a Classification (see graphic on next page to see where each item, below, is found on the Save Classification panel)
+### 2. Modifying a Classification 
+(see graphic on next page to see where each item, below, is found on the Save Classification panel)
 
 a.	Genetic Evidence Total assigned points.
 b.	Experimental Evidence Total assigned points
@@ -830,7 +831,7 @@ l.	Timestamp when current Last Saved Summary Classification was saved.
 
  
 
-### 3.   Saving a Classification
+### 3. Saving a Classification
 
 Clicking the “Save” button at the bottom of the Save Classification table will save the Classification. The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
 
@@ -847,7 +848,7 @@ e.	View the Evidence Summary for this saved Classification for the Gene:Disease 
 
  
 
-### 4.   Saving a Classification as Provisional
+### 4. Saving a Classification as Provisional
 
 If the “Provisional Classification” checkbox was checked before saving…
  
@@ -868,7 +869,7 @@ f.	Click here to View the Classification Matrix for the current evidence and its
  
 
 
-### 5.   Revisiting the Classification Matrix
+### 5. Revisiting the Classification Matrix
 
 Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
 
