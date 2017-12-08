@@ -360,13 +360,13 @@ Now you will see the disease term under the variant name in the gray title area 
 
 ### 2. Free text option for Disease
 
-If there is no MonDO term, a free text term may be entered for the disease.  Note: using a disease identifier if highly recommended.  If you cannot find an appropriate one, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
+If there is no MONDO term, a free text term may be entered for the disease.  Note: using a disease identifier if highly recommended.  If you cannot find an appropriate one, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
 
 To enter a free text term, verify you click on the checkbox (see arrow below)
 
 
 
-This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of HPO terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
+This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of [HPO](http://human-phenotype-ontology.github.io/) terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
 
 
 
