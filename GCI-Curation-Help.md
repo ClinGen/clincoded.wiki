@@ -33,21 +33,21 @@
 
 
 **ADDING GENETIC EVIDENCE**
-1. [Curate Group Information](#1-curate-group-information)
-2. [Curate Family Information](#2-curate-family-information)
-3. [Curate Individual Information](#3-curate-individual-information)
-4. [Curate Case Control Information](#4-curate-case-control-information)
+1. [Curate Group Information](#1---curate-group-information)
+2. [Curate Family Information](#2---curate-family-information)
+3. [Curate Individual Information](#3---curate-individual-information)
+4. [Curate Case Control Information](#4---curate-case-control-information)
 
 
 **ADDING EXPERIMENTAL EVIDENCE**
-1. [Curate Experimental Information](#1-curate-experimental-information) 
+1. [Curate Experimental Information](#1---curate-experimental-information) 
 
 
 **CLASSIFICATION MATRIX**
-1. [Viewing the Classification Matrix](#1-viewing-the-classification)
-2. [Saving a Classification](#2-saving-a-classification)
-3. [Saving a Classification as Provisional](#3-saving-a-classification)
-4. [Revisiting the Classification Matrix](#4-revisiting-the-classification)
+1. [Viewing the Classification Matrix](#1---viewing-the-classification)
+2. [Saving a Classification](#2---saving-a-classification)
+3. [Saving a Classification as Provisional](#3---saving-a-classification)
+4. [Revisiting the Classification Matrix](#4---revisiting-the-classification)
 
 
 **EVIDENCE SUMMARY**
