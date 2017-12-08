@@ -44,10 +44,12 @@
 
 
 **CLASSIFICATION MATRIX**
-1. [Viewing the Classification Matrix](#1-viewing-the-classification)
-2. [Saving a Classification](#2-saving-a-classification)
-3. [Saving a Classification as Provisional](#3-saving-a-classification-as-provisional)
-4. [Revisiting the Classification Matrix](#4-revisiting-the-classification-matrix)
+1. [Viewing the Classification Matrix](#1---viewing-the-classification)
+2. [Classification Matrix Features](#2---classification-matrix-features)
+3. [Modifying a Classification](#3---modifying-a-classification)
+4. [Saving a Classification](#4---saving-a-classification)
+5. [Saving a Classification as Provisional](#5---saving-a-classification-as-provisional)
+6. [Revisiting the Classification Matrix](#6---revisiting-the-classification-matrix)
 
 
 **EVIDENCE SUMMARY**
@@ -815,7 +817,7 @@ For Segregation Evidence, the Total Points field additionally contains the LOD s
  
 
 
-### 2. Modifying a Classification 
+### 3. Modifying a Classification 
 (see graphic on next page to see where each item, below, is found on the Save Classification panel)
 
 a.	Genetic Evidence Total assigned points.
@@ -833,7 +835,7 @@ l.	Timestamp when current Last Saved Summary Classification was saved.
 
  
 
-### 3. Saving a Classification
+### 4. Saving a Classification
 
 Clicking the “Save” button at the bottom of the Save Classification table will save the Classification. The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
 
@@ -850,7 +852,7 @@ e.	View the Evidence Summary for this saved Classification for the Gene:Disease 
 
  
 
-### 4. Saving a Classification as Provisional
+### 5. Saving a Classification as Provisional
 
 If the “Provisional Classification” checkbox was checked before saving…
  
@@ -871,7 +873,7 @@ f.	Click here to View the Classification Matrix for the current evidence and its
  
 
 
-### 5. Revisiting the Classification Matrix
+### 6. Revisiting the Classification Matrix
 
 Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
 
