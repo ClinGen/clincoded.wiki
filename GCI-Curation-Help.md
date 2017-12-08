@@ -490,7 +490,7 @@ vi.	Family – Cancel/Save buttons
 
 
 
-3. Curate Individual Information
+### 3. Curate Individual Information
 
 A Proband Individual can be associated with a Family during the Curate Family Information process (as shown above).  Upon saving the Family you can:
 
@@ -592,7 +592,7 @@ f.	If a curator chooses a different score from the default score then they are r
 
 
 
-4. Curate Case Control Information
+### 4. Curate Case Control Information
 	
 To add Case Control data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
