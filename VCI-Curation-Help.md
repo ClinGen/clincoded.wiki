@@ -72,7 +72,7 @@ c.	Any affiliation you have with [ClinGen](https://www.clinicalgenome.org/)
 iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
 
 
-##LOGGING IN
+## LOGGING IN
 
 ### 1. Demo Login
 
@@ -118,7 +118,7 @@ i.	Have you registered your email address by emailing us at clingen-helpdesk@lis
 ii.	Have you received confirmation from us that your email address has been registered? 
 
 
-##GENERAL NAVIGATION 
+## GENERAL NAVIGATION 
 
 ### 1. Dashboard view
 
@@ -148,7 +148,7 @@ m. Logout – available from all pages
 
 
 
-##SELECTING A VARIANT FOR VARIANT CURATION
+## SELECTING A VARIANT FOR VARIANT CURATION
 
 ### 1. Begin variant curation
 
@@ -171,7 +171,7 @@ You will now be in the “Evidence View” for the selected variant (see next se
 
 
 
-##GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)
+## GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)
 
 ### 1. Evidence View: Overall tab organization
 Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators (see “Overall Workflow” section for more details).
@@ -186,7 +186,7 @@ The Predictors tab contains subtabs such that you can look at the appropriate ev
 
 
  
-##OVERALL WORKFLOW
+## OVERALL WORKFLOW
 
 Once you have selected a variant, there are currently 3 major modes:
 1.	Evidence View (see previous section)
@@ -243,7 +243,7 @@ e.	“View Summary” button to view a Summary of all the evaluations
 3. Evaluation Summary/Provisional Interpretation (Please see Evaluation Summary/Provisional Interpretation Section, p. 16) 
 
 
-##EVALUATING CRITERIA 
+## EVALUATING CRITERIA 
 
 1. Criteria placement & organization
 
@@ -282,14 +282,14 @@ Note: When 2 (or more) criteria are opposites or cannot otherwise be “Met” a
 
 
 
-##CRITERIA BAR
+## CRITERIA BAR
 
 As you Save your evaluations, you will notice that the Criteria bar will indicate which criteria have been “Met” (solid color background with white criteria code), “Not Met” (grey background with colored criteria code), or remain “Not Evaluated” (white background with colored criteria code).
 
 
 
 
-##CALCULATED PATHOGENICITY
+## CALCULATED PATHOGENICITY
 
 As you Save your evaluation, you will notice the Progress bar will indicate the number of criteria met according to the strength of the evaluation and whether they are Benign or Pathogenic.  Additionally, it will automatically calculate the Pathogenicity each time you Save or update an evaluation:
 
@@ -312,7 +312,7 @@ The Calculated Pathogenicity outcomes are as follows:
 6.	Uncertain significance – conflicting evidence: there is enough evidence to meet the above (1-4), but some of it is conflicting
 
 
-##CURATION CHECKBOXES ON TAB PAGES
+## CURATION CHECKBOXES ON TAB PAGES
 
 If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
 
@@ -325,7 +325,7 @@ This checkbox will remain regardless of which tab you are on in the interface an
 
 
 
-##ADDING DISEASE & MODE OF INHERITANCE
+## ADDING DISEASE & MODE OF INHERITANCE
 
 1. Interpretation with Disease Association
 
@@ -380,7 +380,7 @@ Now you will see the mode of inheritance term under the variant name in the gray
 
 
 
-##EVALUATION SUMMARY/PROVISIONAL INTERPRETATION
+## EVALUATION SUMMARY/PROVISIONAL INTERPRETATION
 
 If you have evaluated all the evidence to your satisfaction, you can click the “View Summary” button in the grey header to view a Summary of all your evaluations:
 
