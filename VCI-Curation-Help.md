@@ -48,7 +48,7 @@ Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
 
 
-##REGISTRATION
+## REGISTRATION
 
 ### 1. When to Register
 
