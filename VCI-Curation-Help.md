@@ -34,7 +34,7 @@
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
 3.	[Steps for evaluating a criterion or criteria](#3-steps-for-evaluating-a-criterion-or-criteria)
 
-**CRITERIA BAR**
+[**CRITERIA BAR**](criteria-bar)
 
 **CALCULATED PATHOGENICITY**
 
