@@ -18,7 +18,7 @@
 **SELECTING A VARIANT FOR VARIANT CURATION**	
 1.	[Begin variant curation](#1-begin-variant-curation)
 2.	[Select variant ID](#2-select-variant-id)
-3.	[Proceed to Evidence Only View](#3-proceed-to-evidence-only-view)
+3.	[Evidence Only View](#3-evidence-only-view)
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
 1.	[Overall tab organization](#1-overall-tab-organization)
@@ -166,7 +166,8 @@ Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); c
 
 
 
-### 3. You will now be in the “Evidence View” for the selected variant (see next section)
+### 3. Evidence Only View
+You will now be in the “Evidence View” for the selected variant (see next section)
 
 
 
