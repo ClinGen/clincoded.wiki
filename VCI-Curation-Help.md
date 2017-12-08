@@ -219,7 +219,7 @@ Any evidence a curator enters for a [PubMed](https://www.ncbi.nlm.nih.gov/pubmed
 ### 2. Interpretation
 Note: An Interpretation is specific to the curator who creates it and can only be viewed or edited by that curator. This means that evaluations of the various criteria codes and the value of the interpretation (e.g. pathogenic) are specific to the curator who makes them and cannot be viewed by other curators.
 
-To begin an Interpretation in which you can evaluate the evidence according to the ACMG criteria, select “Interpretation +” (see arrow below).  
+To begin an Interpretation in which you can evaluate the evidence according to the [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf), select “Interpretation +” (see arrow below).  
 
 
 
@@ -238,7 +238,7 @@ a.	Criteria bar – scroll over individual criteria codes to see a description f
 
 b.	Interpretation Progress bar that indicates the strength of criteria met and the calculated pathogenicity
 
-c.	The ACMG criteria evaluations where you can indicate whether an individual criterion is “Met” (see next section, “Evaluating Criteria”)
+c.	The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) evaluations where you can indicate whether an individual criterion is “Met” (see next section, “Evaluating Criteria”)
 
 d.	“Disease +” and “Inheritance +” buttons for associating a Disease and Mode of Inheritance with the variant
 
@@ -406,7 +406,7 @@ Once in the Summary View, the “View Summary” button will change to a “Retu
 
 
 
-At the bottom of the Summary page, all the ACMG criteria are split into three separate tables according their evaluation status: 
+At the bottom of the Summary page, all the [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) are split into three separate tables according their evaluation status: 
 
 1.	Criteria meeting an evaluation strength: for criteria with evidence that supports a positive evaluation of the criteria
 
@@ -427,9 +427,9 @@ These tables summarize the evaluations made for each criterion into the followin
 
 •	B/P: The color of these icons, red for pathogenic and purple for benign, indicates whether each criteria is pathogenic or benign. “Met” criteria have ticks in a circle, “Not met” have crosses in a circle, and “Not evaluated” criteria have an empty circle. 
  
-•	Criteria: All of the criteria are listed using their ACMG criteria codes, and their color indicates their pathogenicity on a scale from ‘purple’ benign to ‘red’ pathogenic.
+•	Criteria: All of the criteria are listed using their [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) codes, and their color indicates their pathogenicity on a scale from ‘purple’ benign to ‘red’ pathogenic.
 
-•	Criteria Descriptions: Short descriptions to explain the ACMG criteria.
+•	Criteria Descriptions: Short descriptions to explain the [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf).
 
 •	Modified: ‘yes’ or ‘no’ indicates whether or not a criterion has been modified. If it has, then ‘purple down arrows’ indicate a benign modification, and ‘red up arrows’ indicate a pathogenic modification.
 
