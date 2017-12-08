@@ -50,7 +50,7 @@ Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
 **REGISTRATION**
 
-1. When to Register
+### 1. When to Register
 
 ClinGen curators who would like to access the production version of the ClinGen curation interfaces (https://curation.clinicalgenome.org/) will need to register for production interface (see section 2, below, on how to register).  Data entered into the production interface is permanently saved, so this interface should only be used for “real” curation.
 
