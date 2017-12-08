@@ -23,8 +23,8 @@
 1. [Identifying the Gene](#1identifying-the-gene)
 2. [Identifying the Disease](#2identifying-the-disease)
 3. [Identifying the Mode of Inheritance](#3identifying-the-mode-of-inheritance)
-4. [Free text option for disease](#4free-text-option)
-5. [Selecting an Adjective](#5selecting-an-adjective-optional) (optional)
+4. [Free text option for disease](#4free-text-option-for-disease)
+5. [Selecting an Adjective](#5-selecting-an-adjective-optional) (optional)
 
 
 **STARTING CURATION**
