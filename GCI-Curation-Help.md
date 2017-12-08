@@ -25,9 +25,11 @@
 3. Identifying a Mode of Inheritance
 4. Selecting an Adjective (optional)
 
+
 **STARTING CURATION**
 1. Curation Central View
 2. Adding a PubMed article to the Gene-Disease Record 
+
 
 **ADDING GENETIC EVIDENCE**
 1. Curate Group Information
@@ -36,13 +38,15 @@
 4. Curate Case Control Information
 
 **ADDING EXPERIMENTAL EVIDENCE**
-1.Curate Experimental Information 
+1. Curate Experimental Information 
+
 
 **CLASSIFICATION MATRIX**
 1. Viewing the Classification Matrix
 2. Saving a Classification
 3. Saving a Classification as Provisional
 4. Revisiting the Classification Matrix 
+
 
 **EVIDENCE SUMMARY**
 
@@ -55,15 +59,15 @@
 ### 2. Curator Workflow
 ![Workflow](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
   
-REGISTRATION
+## REGISTRATION
 
-1. When to Register
+### 1. When to Register
 
 ClinGen curators who would like to access the production version of the ClinGen curation interfaces (https://curation.clinicalgenome.org/) will need to register for production interface (see section 2, below, on how to register).  Data entered into the production interface is permanently saved, so this interface should only be used for “real” curation.
 
 You can explore the ClinGen test/demo curation interfaces (https://curation-test.clinicalgenome.org/) without registering as a ClinGen curator (see ‘Demo Login’ instructions below); however we encourage those who want to explore the interface more thoroughly to register their email with us (see section below for information on how to register).  We recommend curators become familiar with the interface by exploring the test interface before curating “real” evidence into the production interface.
 
-2. How to Register
+### 2. How to Register
 
 i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. However, the ClinGen Gene Curation Interface is currently restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
 ii.	When you write to us please let us know the following:
@@ -74,9 +78,9 @@ iii.	We will write back to you to confirm that your email address has been regis
 
 
  
-LOGGING IN
+## LOGGING IN
 
-1. Demo Login
+### 1. Demo Login
 
 You can try out the test/demo version of the ClinGen interfaces (https://curation-test.clinicalgenome.org/) by simply clicking on the 'Demo Login' button in the header.
 
@@ -94,7 +98,7 @@ You will be logged in to the test version of the interfaces under a generic “C
  
 
 
-2. ClinGen Registered User Login
+### 2. ClinGen Registered User Login
 
 In both the test (https://curation-test.clinicalgenome.org/) and production (https://curation.clinicalgenome.org/) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “Login” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
 
@@ -111,7 +115,7 @@ c.	If you are a returning user accessing the interfaces from your usual operatin
  
 
 
-3. Google Login
+### 3. Google Login
 
 You will note that one of the options on the login window is “LOG-IN WITH GOOGLE.” 
 
@@ -120,14 +124,14 @@ You will note that one of the options on the login window is “LOG-IN WITH GOOG
 You can click this button and log in with a Google email account, however this option is only available for Google emails that have been registered as the preferred email address by a ClinGen curator. You would need to contact us if you wish to change your preferred email to a Google email address.
 
 
-4. Login Troubleshooting
+### 4. Login Troubleshooting
 
 i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
 ii.	Have you received confirmation from us that your email address has been registered? 
  
-GENERAL NAVIGATION 
+## GENERAL NAVIGATION 
 
-1. Dashboard view
+### 1. Dashboard view
 
 a	Dashboard home – available from all pages
 b	Navigating to “Select Variant for Variant Curation” – available from all pages
@@ -143,16 +147,16 @@ k	View of a curator’s current Gene-Disease curation records – This section p
 m.	Logout – available from all pages
 
    
-CREATING A GENE-DISEASE RECORD
+## CREATING A GENE-DISEASE RECORD
 Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
 
-1.	Identifying the Gene
+### 1.	Identifying the Gene
 
 A curator is required to identify the specific gene by entering an approved HGNC gene symbol.  A link out to HGNC (www.genenames.org) is provided for a curator to look up the correct symbol for their gene.
 
  
 
-2.	Identifying the Disease
+### 2.	Identifying the Disease
 
 A curator is required to identify the specific disease by entering an MonDO ID. Click on the “Disease +” button to add a disease For additional help in searching for MonDO IDs, please see the “MonDO Search Help” link (https://curation.clinicalgenome.org/static/help/MonDO-search-help.pdf) for further instructions.
  
@@ -172,7 +176,7 @@ After entering an ID and saving, the disease term name, ID, and definition (if o
 
  
 
-3.	Identifying the Mode of Inheritance
+### 3.	Identifying the Mode of Inheritance
 
 A curator is required to identify the specific Mode of Inheritance by choosing from the selection available in the pull-down. 
 
@@ -184,7 +188,7 @@ A curator is required to identify the specific Mode of Inheritance by choosing f
 
 
 
-4.	Free text option for disease
+### 4.	Free text option for disease
 
 If there is no MonDO term, a free text term may be entered for the disease.  Note: using a disease identifier if highly recommended.  If you cannot find an appropriate one, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
 
@@ -196,7 +200,7 @@ This will take you to a page where you can enter a free text term (up to 100 cha
 
  
 
-5. Selecting an Adjective (optional)
+### 5. Selecting an Adjective (optional)
 
 A curator can add an adjective to the Mode of Inheritance by choosing from the selection available in the pull-down. 
 
@@ -205,9 +209,9 @@ A curator can add an adjective to the Mode of Inheritance by choosing from the s
 
 Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
 
-STARTING GENE-DISEASE CURATION
+## STARTING GENE-DISEASE CURATION
 
-1.   Curation Central view
+### 1.   Curation Central view
 
 This is the landing page/homepage for each Gene-Disease curation.
 
@@ -225,7 +229,7 @@ j.	Curator name and timestamp for the most recent edit to the Gene-Disease recor
  
 
 
-3.	Adding a PubMed article to the Gene-Disease Record
+### 2.	Adding a PubMed article to the Gene-Disease Record
 
 i.	To add a PubMed article to the Gene-Disease record click the “Add New PMID” button .
 
@@ -254,7 +258,7 @@ d.	Further articles can be added to the Gene-Disease Record by clicking the “A
  
 
 
-3.	Starting Evidence Collection
+### 3.	Starting Evidence Collection
 
 The gene curation palette on the right-hand side is the starting point for adding evidence for a selected article. To begin curation a curator clicks the ‘+’ sign next to specific type of evidence they wish to curate.
 
@@ -262,9 +266,9 @@ The gene curation palette on the right-hand side is the starting point for addin
 
 
  
-ADDING GENETIC EVIDENCE
+## ADDING GENETIC EVIDENCE
 
-1.   Curate Group Information
+### 1.   Curate Group Information
 
  
 
@@ -329,7 +333,7 @@ vi. Cancel/Save buttons
 
 
 
-2.   Curate Family Information
+### 2.   Curate Family Information
 
 If the Family to be entered is part of a Group already curated in this Gene-Disease Record then it can be added when prompted after saving a Group by selecting ‘Yes’ from the pull-down, and then ‘Add New Family for this Group’:
 
@@ -638,7 +642,7 @@ In order to score Case Control, a curator must select a Score from the pull-down
 
 
 
-ADDING EXPERIMENTAL EVIDENCE
+## ADDING EXPERIMENTAL EVIDENCE
 
 To add Experimental data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
@@ -745,9 +749,9 @@ Includes section for adding variant(s) associated with this data type.
 
 
  
-THE CLASSIFICATION MATRIX
+## THE CLASSIFICATION MATRIX
 
-1.   Viewing the Classification Matrix
+### 1.   Viewing the Classification Matrix
 
 To view the Classification Matrix click on the ‘View Classification Matrix’ button found in the left upper header on each page.  This will generate the Matrix for the current saved evidence and scores:
 
@@ -759,7 +763,7 @@ The resulting page contains two tables:
 
  
 
-2.   Classification Matrix Features
+### 2.   Classification Matrix Features
 
 For each specific evidence type there are the following columns rows (see graphic on next page to see where each item, below, is found in the matrix): 
 
@@ -804,7 +808,7 @@ For Segregation Evidence, the Total Points field additionally contains the LOD s
  
 
 
-2.   Modifying a Classification (see graphic on next page to see where each item, below, is found on the Save Classification panel)
+### 2.   Modifying a Classification (see graphic on next page to see where each item, below, is found on the Save Classification panel)
 
 a.	Genetic Evidence Total assigned points.
 b.	Experimental Evidence Total assigned points
@@ -821,7 +825,7 @@ l.	Timestamp when current Last Saved Summary Classification was saved.
 
  
 
-3.   Saving a Classification
+### 3.   Saving a Classification
 
 Clicking the “Save” button at the bottom of the Save Classification table will save the Classification. The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
 
@@ -838,7 +842,7 @@ e.	View the Evidence Summary for this saved Classification for the Gene:Disease 
 
  
 
-4.   Saving a Classification as Provisional
+### 4.   Saving a Classification as Provisional
 
 If the “Provisional Classification” checkbox was checked before saving…
  
@@ -859,7 +863,7 @@ f.	Click here to View the Classification Matrix for the current evidence and its
  
 
 
-5.   Revisiting the Classification Matrix
+### 5.   Revisiting the Classification Matrix
 
 Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
 
@@ -876,9 +880,9 @@ If the new calculated Total Points now suggests a calculated Classification that
 
 
  
-EVIDENCE SUMMARY
+## EVIDENCE SUMMARY
 
-1. Evidence Summary Header:
+### 1. Evidence Summary Header:
 Upon saving a Classification, you have the option of viewing the summary of the evidence for this Classification by clicking on the “Evidence Summary” button at the bottom of the page.
 
  
@@ -891,7 +895,7 @@ The Evidence Summary will pop up as a new tab or window.  Be sure to close it wh
 The Evidence Summary table header contains a summary of information about the saved Classification:
  
 
-2. Evidence Summary tables
+### 2. Evidence Summary tables
 
 The Evidence Summary summarizes and sorts all the evidence for the saved Classification into tables according the evidence types (Case Level, Case Level for segregation evidence when there is no associated proband, Case-Control, and Experimental).  Note that evidence that is has a score status of “Score,” “Review,” or “Contradicts” is shown.  For the total points shown at the bottom of each evidence table, only those rows of evidence where the score status was set as “Score” are included in the calculation.
 
@@ -913,7 +917,7 @@ Experimental Data:
 
 
 
-3. Printing Evidence Summary & Saving as PDF.  When printing this view, we recommend the following print settings: 
+### 3. Printing Evidence Summary & Saving as PDF.  When printing this view, we recommend the following print settings: 
 
 •	"Landscape" for layout,
 •	50% for Scale,
