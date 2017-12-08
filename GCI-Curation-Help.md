@@ -23,7 +23,7 @@
 1. [Identifying the Gene](#1-identifying-the-gene)
 2. [Identifying the Disease](#2-identifying-the-disease)
 3. [Identifying the Mode of Inheritance](#3-identifying-the-mode-of-inheritance)
-4. XXXXXXXXXXXXXXXXXX
+4. [Free text option for disease](#4-free-text-option)
 5. [Selecting an Adjective](#5-selecting-an-adjective) (optional)
 
 
@@ -149,7 +149,7 @@ k	View of a curator’s current Gene-Disease curation records – This section p
 m.	Logout – available from all pages
 
    
-## CREATING A GENE-DISEASE RECORD
+## CREATING A GENE DISEASE RECORD
 Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
 
 ### 1.	Identifying the Gene
