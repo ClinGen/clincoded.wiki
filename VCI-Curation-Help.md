@@ -3,7 +3,7 @@
 ## Table of Contents
 
 **REGISTRATION**
-1.	[When to Register](#1-When-to-Register)
+[1.	When to Register](#1-When-to-Register)
 2.	How to Register
 
 **LOGGING IN**
