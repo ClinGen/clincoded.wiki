@@ -97,13 +97,15 @@ In both the test ([https://curation-test.clinicalgenome.org/](https://curation-t
 
 a.	If you are a first time user you will need to go to the “**Sign Up**” tab and enter your registered email address, enter your desired password, and then click “**Sign Up**.” 
 
-
+![](https://drive.google.com/uc?id=1RJDwH2D7arHkhAfrMjYsvsZ2cEfDfd78)
 
 As a first time user, you will also need to be verified by Auth0. When you sign up you will be sent an email in which you need to click the link in order to verify your account. After doing this you should be able to now “log in” using your email and password.
 
 b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “**Log In**” tab and then click “**LOG IN**.” 
 
 c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
+
+![](https://drive.google.com/uc?id=1-nql_d6yj8YMzfsGko5HQWDFjPDRFlLY)
 
 
 ### 3. Google Login
