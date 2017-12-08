@@ -29,7 +29,7 @@
 
 **STARTING CURATION**
 1. [Curation Central View](#1-curation-central-view)
-2. [Adding a PubMed article to the Gene-Disease Record](#2-adding-a-pubmed-article-to-the-gene-disease-record] 
+2. [Adding a PubMed article to the Gene-Disease Record](#2-adding-a-pubmed-article-to-the-gene-disease-record) 
 
 
 **ADDING GENETIC EVIDENCE**
