@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-**[OVERVIEW OF CURATION](#overview-of-curation)**
+**OVERVIEW OF CURATION**
 1. [Quick Reference Guide](#1-quick-reference-guide)
 2. [Curator Workflow](#2-curator-workflow)
 
@@ -20,10 +20,11 @@
 1. [Dashboard View](#1-dashboard-view)
 
 **CREATING A GENE DISEASE RECORD**
-1. [Identifying a Gene](#1-identifying-a-gene)
-2. [Identifying a Disease](#2-identifying-a-disease)
-3. [Identifying a Mode of Inheritance](#3-identifying-a-mode-of-inheritance)
-4. [Selecting an Adjective](#4-selecting-an-adjective) (optional)
+1. [Identifying the Gene](#1-identifying-the-gene)
+2. [Identifying the Disease](#2-identifying-the-disease)
+3. [Identifying the Mode of Inheritance](#3-identifying-the-mode-of-inheritance)
+4. XXXXXXXXXXXXXXXXXX
+5. [Selecting an Adjective](#5-selecting-an-adjective) (optional)
 
 
 **STARTING CURATION**
