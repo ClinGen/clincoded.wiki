@@ -27,7 +27,7 @@
 **OVERALL WORKFLOW**
 1.	[Evidence View](#1-evidence-view)
 2.	[Interpretation](#2-interpretation)
-3.	[Evaluation Summary/Provisional Interpretation](#3-evaluation-summaryProvisional-Interpretation)
+3.	[Evaluation Summary/Provisional Interpretation](#3-evaluation-summary-provisional-interpretation)
 
 **EVALUATING CRITERIA**	
 1.	[Criteria placement & organization](#1-criteria-placement-&-organization)
