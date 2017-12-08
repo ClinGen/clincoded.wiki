@@ -34,13 +34,13 @@
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
 3.	[Steps for evaluating a criterion or criteria](#3-steps-for-evaluating-a-criterion-or-criteria)
 
-[**CRITERIA BAR**](criteria-bar)
+[**CRITERIA BAR**](#criteria-bar)
 
-**CALCULATED PATHOGENICITY**
+[**CALCULATED PATHOGENICITY**](#calculated-pathogenicity)
 
-**CURATION CHECKBOXES ON TAB PAGES**
+[**CURATION CHECKBOXES ON TAB PAGES**](curation-checkboxes-on-tab-pages)
 
-**ADDING DISEASE & MODE OF INHERITANCE**
+[**ADDING DISEASE & MODE OF INHERITANCE**](adding-disease--mode-of-inheritance)
 
 
 1. [Interpretation with Disease Association](#1-interpretation-with-disease-association)
