@@ -112,7 +112,7 @@ c.	If you are a returning user accessing the interfaces from your usual operatin
 
 You will note that one of the options on the login window is “**LOG-IN WITH GOOGLE**.” 
 
-
+![](https://drive.google.com/uc?id=1iwCug9PzYm4yPsbTMj-3bx98Qup-D_ws)
 
 You can click this button and log in with a Google email account, however this option is only available for Google emails that have been registered as the preferred email address by a ClinGen curator. You would need to contact us if you wish to change your preferred email to a Google email address.
 
