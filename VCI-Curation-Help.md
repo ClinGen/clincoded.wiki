@@ -168,7 +168,7 @@ Read instructions carefully on how to select a variant, and then choose whether 
 
 Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); click “Retrieve from ClinVar” (or “Retrieve from ClinGen Allele Registry, if you have entered a CA ID).  Once you are convinced the ID you have entered represents the correct variant, select “Save and View Evidence.” 
 
-
+![](https://drive.google.com/uc?id=1eOiWdsnDAvWoGcb0jZlmpeSbN3VvEw_a)
 
 
 ### 3. Evidence View
