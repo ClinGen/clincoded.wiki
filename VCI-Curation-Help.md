@@ -219,12 +219,11 @@ Note: An Interpretation is specific to the curator who creates it and can only b
 
 To begin an Interpretation in which you can evaluate the evidence according to the [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf), select “Interpretation +” (see arrow below).  
 
-
-
+![](https://drive.google.com/uc?id=1IaNiHTnNma1zf3VnT69QCiiFDnqK1Zs4)
 
 Note: if you had previously begun an Interpretation for the variant, you can continue by selecting the pencil icon (see arrow below) next to your previous Interpretation in the ‘All Existing Interpretations’ table in the header.
 
-
+![](https://drive.google.com/uc?id=1tSgwYYYQ8C7-8BPbWyuyfRzmY---CViL)
 
 Once you click on “Interpretation +” or the pencil icon if you have previously begun an Interpretation, you will be in Interpretation mode (see next page).  
 
@@ -242,8 +241,7 @@ d.	“Disease +” and “Inheritance +” buttons for associating a Disease and
 
 e.	“View Summary” button to view a Summary of all the evaluations
 
-
-
+![](https://drive.google.com/uc?id=1kPyUceB5sbSUSBk1_emH3M1RCIiSWqk9)
 
 ### 3. Evaluation Summary/Provisional Interpretation
 (Please see Evaluation Summary/Provisional Interpretation Section) 
@@ -255,7 +253,7 @@ e.	“View Summary” button to view a Summary of all the evaluations
 
 Criteria are grouped according to the evidence required for their evaluation and on the appropriate tab page.  
 
-
+![](https://drive.google.com/uc?id=1lFIpxaRfNu0L4ghlskQA42qwROYOKsrf)
 
 ### 2. Criteria evaluation choices:
 
@@ -270,10 +268,10 @@ The pull-downs allow the following criteria evaluation choices:
 •	_Strong, _Moderate, _Supporting, _Very strong, _Stand-alone: The strength of evaluation for a criterion can be adjusted by selecting one of the above representations of the criterion (e.g. PM2_Supporting would be PM2 evaluated at the “Supporting” level rather than its inherent level, Moderate.  Note: Benign criteria allow _Supporting, _Strong, and _Stand-alone adjustments. Pathogenic criteria allow _Supporting, _Moderate, and  _Strong adjustments (except for PS2, which also allows _Very strong).
 
 Benign pull-down choices – example:
-
+![](https://drive.google.com/uc?id=18glDRi-KpfTruKAUfIiAGUAgMPYea9z6)
 
 Pathogenic pull-down choices – example:
-
+![](https://drive.google.com/uc?id=1awodUBO0wMr0eGH0dJCQtVHdfFpsSp8e)
 
 
 ### 3. Steps for evaluating a criterion or criteria:
