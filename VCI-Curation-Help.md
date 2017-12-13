@@ -326,13 +326,12 @@ The Calculated Pathogenicity outcomes are as follows:
 
 If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1sghS9nxjyt8gM-V5PsK4LxZgMKIVnM5j)
 
 
 This checkbox will remain regardless of which tab you are on in the interface and can be unchecked as well:
 
-![](https://drive.google.com/uc?id=xx)
-
+![](https://drive.google.com/uc?id=1OtnI8ZX_0SIVLgtpDWJI0-vWIuYXg3As)
 
 
 ## ADDING DISEASE & MODE OF INHERITANCE
@@ -341,21 +340,21 @@ This checkbox will remain regardless of which tab you are on in the interface an
 
 When you are ready to evaluate disease-specific criteria for your Interpretation, you can click the “Disease +” button to add the Orphanet ID for the disease.  Be sure you’ve saved your evaluations before clicking this button.
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=10Q3OezJPJVpG2aQaej_XRMvaNtg_EaKB)
 
 
 After clicking the “Associate with Disease” button, you will see an Add Disease box pop up for entering a disease. Enter the desired ID or, if you are unable to find an appropriate term, free text and click “Save” (note: use of an ontology term is highly recommended). You can find further help on searching MONDO using the MONDO Search Help link in the pop-up that appears - see arrows):
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1VpYDc5RVZpCq4pY52Zmb5X3v3cRumbA-)
 
 After entering an ID and selecting “Retrieve from OLS,” the term name and definition (if one exists) will be returned.  Select “Save” if this is the desired term.
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1Abfw--cwr7piQF_JSR77QI2OAzTzwz-I)
 
 
 Now you will see the disease term under the variant name in the gray title area and in the green “My Interpretation’ section (note: this depicts a different disease than in the example above):
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1OIYMHhgTOIXjkKJKsGVfE3koYnexu97_)
 
 
 ### 2. Free text option for Disease
@@ -364,45 +363,43 @@ If there is no MONDO term, a free text term may be entered for the disease.  Not
 
 To enter a free text term, verify you click on the checkbox (see arrow below)
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1BRNFezTkwm0v8bW2HbF1fJxVm-WJGpxW)
 
 
 This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of [HPO](http://human-phenotype-ontology.github.io/) terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=101UnNF9drYzrISNGs4tX-5uXcRCx52Vz)
 
 ### 3. Interpretation with Mode of Inheritance
 
 You can add the mode of inheritance by clicking the “Inheritance +” button.
 
-![](https://drive.google.com/uc?id=xx)
-
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1I2oniAYmqtIgPpekTlp6M27NTYf-4hFt)
 
 Select a Mode of Inheritance:
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1h6m49eUO-yKK-gctAa7uId0G3WDZ_xQC)
 
 Select an adjective (the list of adjectives displayed will depend on the selected mode of inheritance):
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1qyyfs1BR4s49egATj4xBOllSOghpACWN)
 
 Now you will see the mode of inheritance term under the variant name in the gray title area:
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1OCv82faUBmP6Kqq6rTnDIWMoXUF5c-sn)
 
 
 ## EVALUATION SUMMARY/PROVISIONAL INTERPRETATION
 
 If you have evaluated all the evidence to your satisfaction, you can click the “View Summary” button in the grey header to view a Summary of all your evaluations:
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=11cXIyV-i25dYRidI439t59SYBhzEH1p2)
 
 
 
 Once in the Summary View, the “View Summary” button will change to a “Return to Interpretation” button. This can be used at any time to return to the “Evidence View”.
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1ueyklAqYEqGZZh5XtY42EkDfKTl-hgVq)
 
 
 
@@ -410,17 +407,17 @@ At the bottom of the Summary page, all the [ACMG criteria](https://www.acmg.net/
 
 1.	Criteria meeting an evaluation strength: for criteria with evidence that supports a positive evaluation of the criteria
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1ktUqnvAGdwd6ftHyftlPCSdFlfd78CNy)
 
 
 2.	Criteria evaluated as “Not met”: for criteria with evidence that does not support a positive evaluation of the criterion
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1Sl184Is7iCtdJaFTFNI8fooDbqPRErk9)
 
 
 3.	Criteria “Not yet evaluated”: for criteria which have yet to be evaluated  
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=1QFP4WRFpWMdEvRo5HMl0i9vaa_yA3gH9)
 
 
 These tables summarize the evaluations made for each criterion into the following fields: 
@@ -460,14 +457,13 @@ i.	Evidence Summary – this free text box allows curators to summarize their ev
 
 j.	Save – must be clicked to save a modification to the pathogenicity and/or a change in the status of the Interpretation
 
-![](https://drive.google.com/uc?id=xx)
+![](https://drive.google.com/uc?id=104bap_y1_HBRk6QFsDIL0i4s_5Z7S5in)
 
 If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (f), however they must provide a reason for the change in the free text box (g) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (i) is clicked.  Likewise once a curator feels they have fully evaluated the variant they can select the tick box to change the Interpretation status (c) to “Provisional”, but this will only be saved when the Save’ button (i) is clicked. 
 
 Upon saving a modified pathogenicity and/or change in the status of an interpretation the ‘Save’ button will change to an ‘Update’ button and an adjacent “Provisional changes updated successfully!” text will appear. 
 
-![](https://drive.google.com/uc?id=xx)
-
+![](https://drive.google.com/uc?id=1JEIAhs99Ukha_zYYJNWY4juDlGDQnvJK)
 
 
 Feedback and Comments?
