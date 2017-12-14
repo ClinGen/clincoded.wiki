@@ -1,4 +1,4 @@
-# Welcome to the ClinGen wiki!
+# Welcome to the ClinGen Wiki!
 
 ## Useful URLs
 
