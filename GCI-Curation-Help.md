@@ -57,7 +57,6 @@
 2. [Evidence Summary Tables](#2-evidence-summary-tables)
 3. [Printing Evidence Summary & Saving as PDF](#3-printing-evidence-summary--saving-as-pdf)
 
-
 ## OVERVIEW OF CURATION
 
 ### 1. Quick reference guide
@@ -1059,7 +1058,7 @@ When printing this view, we recommend the following print settings:
 
 You can also use your Print dialogue box to save your classification as a PDF.
 
-
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 Feedback and Comments?
 Please email us at: clingen-helpdesk@lists.stanford.edu
 
