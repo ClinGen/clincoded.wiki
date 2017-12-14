@@ -1058,7 +1058,7 @@ When printing this view, we recommend the following print settings:
 
 You can also use your Print dialogue box to save your classification as a PDF.
 
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 Feedback and Comments?
 Please email us at: clingen-helpdesk@lists.stanford.edu
 
