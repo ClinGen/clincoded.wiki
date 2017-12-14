@@ -1063,5 +1063,7 @@ You can also use your Print dialogue box to save your classification as a PDF.
 Feedback and Comments?
 Please email us at: clingen-helpdesk@lists.stanford.edu
 
+Gene-Disease Clinical Validity SOP: [https://www.clinicalgenome.org/working-groups/gene-curation/projects-initiatives/gene-disease-clinical-validity-sop/](https://www.clinicalgenome.org/working-groups/gene-curation/projects-initiatives/gene-disease-clinical-validity-sop/)
+
 
 
