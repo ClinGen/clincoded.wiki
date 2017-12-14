@@ -466,5 +466,3 @@ Upon saving a modified pathogenicity and/or change in the status of an interpret
 ![](https://drive.google.com/uc?id=1JEIAhs99Ukha_zYYJNWY4juDlGDQnvJK)
 
 
-Feedback and Comments?
-Please email us at: clingen-helpdesk@lists.stanford.edu
