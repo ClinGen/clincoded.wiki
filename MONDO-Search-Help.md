@@ -34,4 +34,3 @@ If provided, read the “definition” to make certain it matches the disease to
 ![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
 
 
-If you have any questions about searching and identifying MONDO terms using the OLS, please reach out to us at clingen-helpdesk@lists.stanford.edu.
