@@ -75,7 +75,7 @@ You can explore the ClinGen test/demo curation interfaces (https://curation-test
 
 ### 2. How to Register
 
-i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. However, the ClinGen Gene Curation Interface is currently restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
+i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. However, the ClinGen Gene Curation Interface is currently restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
 
 ii.	When you write to us please let us know the following:
 
@@ -83,54 +83,46 @@ a.	Your preferred email address (which you will use to log in to the interfaces)
 
 b.	Your preferred display name (first and last name)
 
-c.	Any affiliation you have with ClinGen
+c.	Any affiliation you have with [ClinGen](https://www.clinicalgenome.org/)
+
 
 iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
 
-
- 
+
 ## LOGGING IN
 
 ### 1. Demo Login
 
-You can try out the test/demo version of the ClinGen interfaces (https://curation-test.clinicalgenome.org/) by simply clicking on the 'Demo Login' button in the header.
+You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header.
 
-
-
- 
-
+![](https://drive.google.com/uc?id=18W8fl0SQ8d5qC7a_jV-AMJ6rdDCZUDk0)
 
 You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account. 
 
-
-
-
- 
- 
-
+![](https://drive.google.com/uc?id=1bBGPEW61PnVtP9h1xqTykhfGwLBK6mTq)
 
 ### 2. ClinGen Registered User Login
 
-In both the test (https://curation-test.clinicalgenome.org/) and production (https://curation.clinicalgenome.org/) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “Login” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
+In both the test ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
 
-a.	If you are a first time user you will need to go to the “Sign Up” tab and enter your registered email address, enter your desired password, and then click “Sign Up.” 
+a.	If you are a first time user you will need to go to the “**Sign Up**” tab and enter your registered email address, enter your desired password, and then click “**Sign Up**.” 
 
- 
+![](https://drive.google.com/uc?id=1RJDwH2D7arHkhAfrMjYsvsZ2cEfDfd78)
 
 As a first time user, you will also need to be verified by Auth0. When you sign up you will be sent an email in which you need to click the link in order to verify your account. After doing this you should be able to now “log in” using your email and password.
 
-b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “Log In” tab and then click “LOG IN.” 
+b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “**Log In**” tab and then click “**LOG IN**.” 
 
 c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
 
- 
+![](https://drive.google.com/uc?id=1-nql_d6yj8YMzfsGko5HQWDFjPDRFlLY)
 
 
 ### 3. Google Login
 
-You will note that one of the options on the login window is “LOG-IN WITH GOOGLE.” 
+You will note that one of the options on the login window is “**LOG-IN WITH GOOGLE**.” 
 
- 
+![](https://drive.google.com/uc?id=1iwCug9PzYm4yPsbTMj-3bx98Qup-D_ws)
 
 You can click this button and log in with a Google email account, however this option is only available for Google emails that have been registered as the preferred email address by a ClinGen curator. You would need to contact us if you wish to change your preferred email to a Google email address.
 
@@ -138,8 +130,7 @@ You can click this button and log in with a Google email account, however this o
 ### 4. Login Troubleshooting
 
 i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
-
-ii.	Have you received confirmation from us that your email address has been registered? 
+ii.	Have you received confirmation from us that your email address has been registered?
  
 ## GENERAL NAVIGATION 
 
