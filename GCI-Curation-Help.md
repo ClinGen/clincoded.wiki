@@ -415,13 +415,7 @@ For entering information on a LOD Score for the Family, there are two separate s
 
 Published LOD Score
 
-Select ‘Yes’ from the pull-down.
-
- ![](https://drive.google.com/uc?id=xxx)
-
-Enter the value of the published LOD score.
-
- ![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1XIRhOyLbF9qXkZ9oKTM6YiMBELY2NBeW)
 
 If the entered published LOD score should be included in the final aggregate calculation then ‘Yes’ must be selected from the pull-down. 
 If the entered published LOD score should NOT be included in the final aggregate calculation then ‘NO’ should be selected from the pull-down. 
