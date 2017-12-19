@@ -340,7 +340,7 @@ v. Group – Additional Information
 
 Enter any additional information about the Group.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1jrTiBwJYAOapPi3qkgjSREs9GbZWqLVQ)
 
 vi. Cancel/Save buttons 
 
@@ -350,11 +350,11 @@ vi. Cancel/Save buttons
 
 - After clicking the “Save” button if any of the required fields (described above) are not filled in, then a red text warning will appear next to the buttons.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1jSoyXDm9L7ZXmmtqYMoxBD2P02jEhp3T)
 
 - Additionally, a red text warning will appear next to the required fields that need to be curated before the page can be saved. 
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1cLyOyCkpdIH__eB7mCYO0NuiwhrCzgSm)
 
 
 
@@ -362,22 +362,21 @@ vi. Cancel/Save buttons
 
 If the Family to be entered is part of a Group already curated in this Gene-Disease Record then it can be added when prompted after saving a Group by selecting ‘Yes’ from the pull-down, and then ‘Add New Family for this Group’:
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1PPPQ-_I3_dO5CUbegvcglWS7IdGAKr_Y)
 
 It can also be added directly from that Group in the curation palette on the Record page.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1xt-6EXnpe9824D9Lm8NnS30W_yr_6kFC)
 
 
 To add a new Family that is not associated with a Group, click the Family ‘+’ in the curation palette.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=11i6ubieiJDeD8PQUN-Y6Rxlas6HE6d9V)
 
 The top of the landing page to Curate Family Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Family, if possible using a label described in the paper.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=13hy2r6B6CSVxriI47Me-Ng5Puw4nW1VY)
 
- 
 
 
 The rest of the Curate Family Information page is split into relevant sections based on the type of evidence. The first three sections are in a similar format to the same sections in the Curate Group Information:
@@ -407,7 +406,7 @@ f)	If the Family is consanguineous then ‘Yes’ should be selected from the pu
 g)	If a pedigree was provided in the publication, then optional free text can be added here to describe the location of the pedigree within the paper.
 
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1_1ZtlsnczOoemRsEZO_A_8JM7jtWvN6_)
 
 
 
@@ -422,8 +421,7 @@ If the entered published LOD score should NOT be included in the final aggregate
 
 A box is provided to add free text to ‘Explain reasoning’ behind this decision. A further free text box allows ‘Additional Segregation Information’ to be entered.
 
- ![](https://drive.google.com/uc?id=xxx)
-
+ ![](https://drive.google.com/uc?id=1qYBJwDdtv8oXV1oDaFDfOmETPqQKwRoF)
 
 
 
@@ -431,7 +429,7 @@ Estimated LOD Score
 
 If there is no Published LOD Score then Select ‘No’ from the pull-down. If the required Tested Individual fields (above) have been entered then the Estimated LOD score will be calculated automatically within the interface.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1n0xH_80BVtS94HRYHyaiUJDyOGJNKi2H)
 
 If the estimated LOD score should be included in the final aggregate calculation then ‘Yes’ must be selected from the pull-down. 
 
@@ -439,7 +437,7 @@ If the estimated LOD score should NOT be included in the final aggregate calcula
 
 A box is provided to add free text to ‘Explain reasoning’ behind this decision. A further free text box allows ‘Additional Segregation Information’ to be entered.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1kENUU-GRNvhw8NW0YXckr3gbnWUKdMy_)
 
 
  
@@ -468,7 +466,7 @@ i.	Click this button to add a second variant (where appropriate) associated with
 
 j.	Click this button to add a second variant (where appropriate) associated with the Individual via a ClinGen Allele Registry CA ID.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1536V4a0RAGp9pVLpJYyGbiML6lcmlCwF)
  
 
 
@@ -476,13 +474,13 @@ Adding Variants
 
 When adding a Variant associated with an Individual via the ‘Add ClinVar ID’ or ‘Add CA ID’ buttons, a pop-up window will appear. Enter the ClinVar ID or CA ID into the window and click the ‘Retrieve from ClinVar’ or ‘Retrieve from ClinGen Allele Registry’ button respectively.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=18bfeZsYxS8gSyjc7ureKk-xmW-hNS_9k)
 
 
 
 Check the evidence retrieved for either the ClinVar ID or CA ID you have entered and once you are convinced the ID you have entered represents the correct variant, Select ‘Save’ to add that variant to the Individual.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1X4Fp2MmECQXEEU12GBRkWWKBHiJzSakw)
 
 
 The variants added via the ClinVar and/or CA IDs can now be seen associated with the Proband:
@@ -500,15 +498,15 @@ e.	Clear the selected variant.
 
 f.	ClinGen Allele Registry ID with linkout to the ClinGen Allele Registry.
 
-g.	HGVS Title for the current genome build. Shown only of for novel variant that cannot be  found in ClinVar.
+g.	HGVS Title for the current genome build. Shown only of for novel variant that cannot be found in ClinVar.
 
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=13vRaEurj7Llwg7_UBa9-m4ZcguNtZjpt)
 
 
 Once variants have been saved to a Gene Record they will appear in the Gene Record page under the header in a Gene-Disease Records Variants section. There is an individual blue box for each variant containing the name for each variant. Each box is a link to a page for curating the variant’s gene impact.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1g21AdPiniLvv9tYMZVylsGZb3n0FyRRS)
 
 
 vi.	Family – Cancel/Save buttons 
@@ -519,12 +517,12 @@ vi.	Family – Cancel/Save buttons
 
 - After clicking the “Save” button if any of the required fields (described above) are not filled in, then a red text warning will appear next to the buttons.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1LeJf9r5n1JrSoCkNpMH7rBuiQHiZFhzs)
 
 -	A red text warning will appear next to the missing required field. 
 
  
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1WpSmyeoyA2F5hiQyXl_z7ROZFEkHdvW1)
 
 
 ### 3. Curate Individual Information
