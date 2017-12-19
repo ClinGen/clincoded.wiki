@@ -245,26 +245,26 @@ i.	List of all participants who have made edits to the Gene-Disease record.
 
 j.	Curator name and timestamp for the most recent edit to the Gene-Disease record.
  
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1MZCQVahnyssrSgE3dm9u7RHp2-jwu3-s)
 
 
 ### 2. Adding a PubMed article to the Gene-Disease Record
 
 i.	To add a PubMed article to the Gene-Disease record click the “Add New PMID” button .
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1j0e55sjFagXGyQfSATllZbhUBVkUH4EK)
 
 
 ii.	Enter the PMID into the modal that appears and click the “Retrieve PubMed Article” button.
 
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1_GlRBbWOHOUDxtpK9DgdFqeINFzz-jWk)
 
 
 
 iii.	Based on the PMID entered the authors, title, and citation details will be auto-filled. If these details are correct then a curator can add that PMID to the Gene-Disease Record by clicking the “Add Article” button.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=14nbJqH4UhJthrJEepQwqOejG68aGNZUP)
 
 
 iv.	The PMID has now been added to the Curation Central view for that Gene-Disease Record.
@@ -277,7 +277,7 @@ c.	An evidence curation palette on the right-hand side provides now provides acc
 
 d.	Further articles can be added to the Gene-Disease Record by clicking the “Add New PMID” button.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1kAkblBvrxM2VSrciRH_fHbaVmGzDPpbh)
  
 
 
@@ -285,7 +285,7 @@ d.	Further articles can be added to the Gene-Disease Record by clicking the “A
 
 The gene curation palette on the right-hand side is the starting point for adding evidence for a selected article. To begin curation a curator clicks the ‘+’ sign next to specific type of evidence they wish to curate.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1QML-zoyh3UYM2ZT1cZdD_XVpQkW-Fntc)
 
 
  
@@ -297,7 +297,7 @@ The gene curation palette on the right-hand side is the starting point for addin
 
 The top of the landing page to Curate Group Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Group, if possible using a label described in the paper.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1kYs3K8bJZMR4hvHkmr-TM06B8ZlySiin)
 
 
 The rest of the Curate Group Information page is split into relevant sections based on the type of evidence:
@@ -312,7 +312,7 @@ b)	HPO ID(s)
 
 c)	Phenotype free text
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1y37EOEZoTL5_cG2Qo1WMmcHDAE96hfPX)
 
 
 
@@ -320,21 +320,21 @@ ii.	Group – Demographics
 
 Enter information about the demographics of the group.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1AtLSDDoIBzJhFM-9ycSVGzmlrEZKx_Dv)
 
 
 iii.	Group – Information 
 
 Enter information about the individuals in the group. A curator is required to enter the total number of individuals in the group.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1phuOcUk7HfIXrn7CJWLCI_SzbKfpnjRE)
 
 
 iv.	Group – Methods 
 
 Enter information about the methods used to obtain genetic data for the Group.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1O7cO1T3g9u9dGMn3ZdfHz_XWy_0OOuMT)
 
 v. Group – Additional Information 
 
