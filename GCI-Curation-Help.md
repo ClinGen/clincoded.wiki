@@ -168,16 +168,15 @@ Note: Currently, once a Gene:Disease Record has been created, the disease can be
 
 A curator is required to identify the specific gene by entering an approved HGNC gene symbol.  A [link out to HGNC](https://www.genenames.org/) is provided for a curator to look up the correct symbol for their gene.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1iy2dkngp0bnivqRVSbE3DyT20Dw_Ee13)
 
 ### 2.	Identifying the Disease
 
 A curator is required to identify the specific disease by entering an MonDO ID. Click on the “Disease +” button to add a disease For additional help in searching for MonDO IDs, please see the “MonDO Search Help” link (https://curation.clinicalgenome.org/static/help/MonDO-search-help.pdf) for further instructions.
  
 
-![](https://drive.google.com/uc?id=xxx)
- 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1NwNa5mUZ_pPBXxYz9VtmJPk1GgqegiAm)
+
 
 
 After entering an ID and selecting “Retrieve from OLS,” the term name and definition (if one exists) will be returned.  Select “Save” if this is the desired term.
@@ -188,17 +187,14 @@ After entering an ID and selecting “Retrieve from OLS,” the term name and de
 
 After entering an ID and saving, the disease term name, ID, and definition (if one exists) will be displayed on the Create GDM page:
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=18s-NWol2u8Gi1QpZ1ONoBQbXJBi2AvSk)
+
 
 ### 3.	Identifying the Mode of Inheritance
 
 A curator is required to identify the specific Mode of Inheritance by choosing from the selection available in the pull-down. 
 
- ![](https://drive.google.com/uc?id=xxx)
-
-
-
-
+ ![](https://drive.google.com/uc?id=1xpGmk0bagxpMryDXenOLIbowLVQWln71)
 
 
 
@@ -208,17 +204,17 @@ If there is no MonDO term, a free text term may be entered for the disease.  Not
 
 To enter a free text term, verify you click on the checkbox (see arrow below)
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1wxgiLvxockQzY1awwoAV9jB1T2eqF045)
 
 This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of HPO terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=13dwukSwj-J6Pgw9kZplR63rs82w36Mx1) 
 
 ### 5. Selecting an Adjective (optional)
 
 A curator can add an adjective to the Mode of Inheritance by choosing from the selection available in the pull-down. 
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1_rXoUF8xIA0YCC1JsQQQteTXEaskQc3B)
 
 
 Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
