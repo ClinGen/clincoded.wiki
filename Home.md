@@ -1,4 +1,4 @@
-# Welcome to ClinGen's Variant and Gene Curation Interface Wiki!
+# Welcome to ClinGen's Variant and Gene Curation Interfaces Wiki!
 
 ## Useful URLs
 
