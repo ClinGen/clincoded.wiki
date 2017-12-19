@@ -159,6 +159,7 @@ k	View of a curator’s current Gene-Disease curation records – This section p
 
 m.	Logout – available from all pages
 
+![](https://drive.google.com/uc?id=1h1tc4HmxWR_MDrx0UQ7s2PMAqvu7OAWb)  
    
 ## CREATING A GENE DISEASE RECORD
 Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
@@ -167,16 +168,16 @@ Note: Currently, once a Gene:Disease Record has been created, the disease can be
 
 A curator is required to identify the specific gene by entering an approved HGNC gene symbol.  A [link out to HGNC](https://www.genenames.org/) is provided for a curator to look up the correct symbol for their gene.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 ### 2.	Identifying the Disease
 
 A curator is required to identify the specific disease by entering an MonDO ID. Click on the “Disease +” button to add a disease For additional help in searching for MonDO IDs, please see the “MonDO Search Help” link (https://curation.clinicalgenome.org/static/help/MonDO-search-help.pdf) for further instructions.
  
 
-
+![](https://drive.google.com/uc?id=xxx)
  
-
+![](https://drive.google.com/uc?id=xxx)
 
 
 After entering an ID and selecting “Retrieve from OLS,” the term name and definition (if one exists) will be returned.  Select “Save” if this is the desired term.
@@ -187,13 +188,13 @@ After entering an ID and selecting “Retrieve from OLS,” the term name and de
 
 After entering an ID and saving, the disease term name, ID, and definition (if one exists) will be displayed on the Create GDM page:
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 ### 3.	Identifying the Mode of Inheritance
 
 A curator is required to identify the specific Mode of Inheritance by choosing from the selection available in the pull-down. 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -207,17 +208,17 @@ If there is no MonDO term, a free text term may be entered for the disease.  Not
 
 To enter a free text term, verify you click on the checkbox (see arrow below)
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of HPO terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 ### 5. Selecting an Adjective (optional)
 
 A curator can add an adjective to the Mode of Inheritance by choosing from the selection available in the pull-down. 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
@@ -248,26 +249,26 @@ i.	List of all participants who have made edits to the Gene-Disease record.
 
 j.	Curator name and timestamp for the most recent edit to the Gene-Disease record.
  
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 ### 2. Adding a PubMed article to the Gene-Disease Record
 
 i.	To add a PubMed article to the Gene-Disease record click the “Add New PMID” button .
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 ii.	Enter the PMID into the modal that appears and click the “Retrieve PubMed Article” button.
 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
 iii.	Based on the PMID entered the authors, title, and citation details will be auto-filled. If these details are correct then a curator can add that PMID to the Gene-Disease Record by clicking the “Add Article” button.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 iv.	The PMID has now been added to the Curation Central view for that Gene-Disease Record.
@@ -280,7 +281,7 @@ c.	An evidence curation palette on the right-hand side provides now provides acc
 
 d.	Further articles can be added to the Gene-Disease Record by clicking the “Add New PMID” button.
 
-
+![](https://drive.google.com/uc?id=xxx)
  
 
 
@@ -288,7 +289,7 @@ d.	Further articles can be added to the Gene-Disease Record by clicking the “A
 
 The gene curation palette on the right-hand side is the starting point for adding evidence for a selected article. To begin curation a curator clicks the ‘+’ sign next to specific type of evidence they wish to curate.
 
-
+![](https://drive.google.com/uc?id=xxx)
 
 
  
@@ -300,7 +301,7 @@ The gene curation palette on the right-hand side is the starting point for addin
 
 The top of the landing page to Curate Group Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Group, if possible using a label described in the paper.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 The rest of the Curate Group Information page is split into relevant sections based on the type of evidence:
@@ -315,7 +316,7 @@ b)	HPO ID(s)
 
 c)	Phenotype free text
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -323,27 +324,27 @@ ii.	Group – Demographics
 
 Enter information about the demographics of the group.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 iii.	Group – Information 
 
 Enter information about the individuals in the group. A curator is required to enter the total number of individuals in the group.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 iv.	Group – Methods 
 
 Enter information about the methods used to obtain genetic data for the Group.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 v. Group – Additional Information 
 
 Enter any additional information about the Group.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 vi. Cancel/Save buttons 
 
@@ -353,11 +354,11 @@ vi. Cancel/Save buttons
 
 - After clicking the “Save” button if any of the required fields (described above) are not filled in, then a red text warning will appear next to the buttons.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 - Additionally, a red text warning will appear next to the required fields that need to be curated before the page can be saved. 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -365,20 +366,20 @@ vi. Cancel/Save buttons
 
 If the Family to be entered is part of a Group already curated in this Gene-Disease Record then it can be added when prompted after saving a Group by selecting ‘Yes’ from the pull-down, and then ‘Add New Family for this Group’:
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 It can also be added directly from that Group in the curation palette on the Record page.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 To add a new Family that is not associated with a Group, click the Family ‘+’ in the curation palette.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 The top of the landing page to Curate Family Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Family, if possible using a label described in the paper.
 
-
+![](https://drive.google.com/uc?id=xxx)
 
  
 
@@ -410,7 +411,7 @@ f)	If the Family is consanguineous then ‘Yes’ should be selected from the pu
 g)	If a pedigree was provided in the publication, then optional free text can be added here to describe the location of the pedigree within the paper.
 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -420,18 +421,18 @@ Published LOD Score
 
 Select ‘Yes’ from the pull-down.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 Enter the value of the published LOD score.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 If the entered published LOD score should be included in the final aggregate calculation then ‘Yes’ must be selected from the pull-down. 
 If the entered published LOD score should NOT be included in the final aggregate calculation then ‘NO’ should be selected from the pull-down. 
 
 A box is provided to add free text to ‘Explain reasoning’ behind this decision. A further free text box allows ‘Additional Segregation Information’ to be entered.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -440,7 +441,7 @@ Estimated LOD Score
 
 If there is no Published LOD Score then Select ‘No’ from the pull-down. If the required Tested Individual fields (above) have been entered then the Estimated LOD score will be calculated automatically within the interface.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 If the estimated LOD score should be included in the final aggregate calculation then ‘Yes’ must be selected from the pull-down. 
 
@@ -448,7 +449,7 @@ If the estimated LOD score should NOT be included in the final aggregate calcula
 
 A box is provided to add free text to ‘Explain reasoning’ behind this decision. A further free text box allows ‘Additional Segregation Information’ to be entered.
 
-
+![](https://drive.google.com/uc?id=xxx)
 
 
  
@@ -477,7 +478,7 @@ i.	Click this button to add a second variant (where appropriate) associated with
 
 j.	Click this button to add a second variant (where appropriate) associated with the Individual via a ClinGen Allele Registry CA ID.
 
-
+![](https://drive.google.com/uc?id=xxx)
  
 
 
@@ -485,13 +486,13 @@ Adding Variants
 
 When adding a Variant associated with an Individual via the ‘Add ClinVar ID’ or ‘Add CA ID’ buttons, a pop-up window will appear. Enter the ClinVar ID or CA ID into the window and click the ‘Retrieve from ClinVar’ or ‘Retrieve from ClinGen Allele Registry’ button respectively.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
 Check the evidence retrieved for either the ClinVar ID or CA ID you have entered and once you are convinced the ID you have entered represents the correct variant, Select ‘Save’ to add that variant to the Individual.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 The variants added via the ClinVar and/or CA IDs can now be seen associated with the Proband:
@@ -512,12 +513,12 @@ f.	ClinGen Allele Registry ID with linkout to the ClinGen Allele Registry.
 g.	HGVS Title for the current genome build. Shown only of for novel variant that cannot be  found in ClinVar.
 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 Once variants have been saved to a Gene Record they will appear in the Gene Record page under the header in a Gene-Disease Records Variants section. There is an individual blue box for each variant containing the name for each variant. Each box is a link to a page for curating the variant’s gene impact.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 vi.	Family – Cancel/Save buttons 
@@ -528,12 +529,12 @@ vi.	Family – Cancel/Save buttons
 
 - After clicking the “Save” button if any of the required fields (described above) are not filled in, then a red text warning will appear next to the buttons.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 -	A red text warning will appear next to the missing required field. 
 
  
-
+![](https://drive.google.com/uc?id=xxx)
 
 
 ### 3. Curate Individual Information
@@ -546,7 +547,7 @@ b.	Add a non-proband Individual to this Family.
 
 c.	Return to Record Curation page.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 Information about Individuals can also be entered at any time from the Curation palette on the Record Curation page:
@@ -559,8 +560,7 @@ c.	To add a new Individual that is not associated with an exiting Group or Famil
 
 d.	To Edit the Information already added for an existing Individual.
 
-
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 The top of the landing page to Curate Individual Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  
@@ -571,7 +571,7 @@ b.	A curator must then select ‘Yes’ if the Individual is a proband and ‘No
 
 c.	Selecting ‘Yes’ will make the disease field a required field.
 
-
+![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -588,7 +588,7 @@ ii.	Individual – Demographics
 
 Enter information about the demographics of the group. The ‘Sex’ of an Individual is a required field; extensive options are via a pull-down.
 
-
+![](https://drive.google.com/uc?id=xxx)
  
 
 
@@ -612,35 +612,35 @@ a.	Associate the proband with at least one variant in the ‘Individual – Asso
 
 b.	Specify the gene impact for each variant associate with the proband. To do so, the curator should click on the ‘Curate variant’s gene impact’ link under the variant.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
 c.	After following the link, a curator is required to select the gene impact for the variant from the pull-down. [Please note: this feature was removed, but will be added back shortly]
  
-
+![](https://drive.google.com/uc?id=xxx)
 
 d.	Each variant that has had its gene impact assessed is marked with a white box next to its variant name in the Gene-Disease Records Variants section of the Record Curation page.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
 e.	 Upon saving the gene impact for all the variants associated with a proband, you can return to the Edit Individual Information page and will now be able to Score the proband via a pull-down selection (Score, Review or Contradicts).
 
-
+![](https://drive.google.com/uc?id=xxx)
  
 
 
 f.	The case type must then be confirmed from the pull-down. Note: The default score and range of choice if choosing a different score will change depending on this case type choice.  
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
 g.	If a curator chooses a different score from the default score then they are required to explain their reasoning in the box provided.
 
-
+![](https://drive.google.com/uc?id=xxx)
  
 
 
@@ -651,11 +651,12 @@ g.	If a curator chooses a different score from the default score then they are r
 	
 To add Case Control data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 The top of the landing page to Curate Group Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Case-Control, the Case Cohort and the Control Cohort.
 
+![](https://drive.google.com/uc?id=xxx)
  
 
 
@@ -685,7 +686,7 @@ iv.	Case Cohort/ Control Cohort – Power
 v.	Case Cohort/ Control Cohort – Additional Information
 
 For instance:
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 Then the Case Control Evaluation section is for evaluating the evidence on the Case Control group as a whole.
@@ -702,7 +703,7 @@ Scoring Case Control
 
 In order to score Case Control, a curator must select a Score from the pull-down and the click Save. 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -715,12 +716,12 @@ In order to score Case Control, a curator must select a Score from the pull-down
 
 To add Experimental data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 A curator is first required to select the Experiment Type from a pull-down:
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 There are six different curation experiences dependent on the Experiment Type selected by the curator. 
@@ -730,11 +731,11 @@ i.	Experimental – Biochemical Function (A) and (B)
 
 The ‘Biochemical Function’ option has two separate options, A and B, provided in a pull-down. 
  
-
+![](https://drive.google.com/uc?id=xxx)
 
 Both have a number of required fields, shown with an asterisk next to the field. One of these required fields is for adding the Gene Ontology (GO) ID that best defines the function of the gene in the Record.
 
-
+![](https://drive.google.com/uc?id=xxx)
  
 
 Adding GO IDs
@@ -754,14 +755,14 @@ Scoring Experimental Evidence
 
 Experimental data can be scored via a pull-down selection (Score, Review or Contradicts) in Experimental Data Score sections found at the foot of every Curate Experimental Data Information page.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
  
 The default score and range of choice if choosing a different score will change depending on the experimental data type.  
 
 If a curator chooses a different score from the default score then they are required to explain their reasoning in the box provided.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 
@@ -773,11 +774,12 @@ iii.	Experimental – Expression (A and B)
 
 The ‘Expression’ option has two separate options, A and B, provided in a pull-down. 
 
+![](https://drive.google.com/uc?id=xxx)
  
 
 Both have a number of required fields, shown with an asterisk next to the field. One of these required fields is for adding an anatomical structure Ontology (UBERON) ID that best defines the organ or tissue relevant to the gene expression evidence. A link out to UBERON has been provided to aid in searching for the correct ID.
 
- 
+![](https://drive.google.com/uc?id=xxx)
 
 
 iv.	Experimental – Functional Alteration
@@ -786,11 +788,12 @@ Has a number of required fields, shown with an asterisk next to the field.
 
 Includes section for adding variant(s) associated with this data type. Simply click on “Add variant associated with Experimental data’. A pop-up window will appear whereby variants can be added via either a ClinVar VariationID or a ClinGen Allele Registry CA ID.
 
+![](https://drive.google.com/uc?id=xxx)
  
 
 Variants can then be added via either a ClinVar Variation ID or a ClinGen Allele Registry CA ID.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 v.	Experimental – Model Systems
@@ -799,12 +802,12 @@ Has a number of required fields, shown with an asterisk next to the field.
 
 Including selecting whether it is a non-human model organism or cell culture model, and the associated ‘Description of gene alteration’.
 
- 
+![](https://drive.google.com/uc?id=xxx)
 
 
 If ‘Cell culture model’ is selected then cell culture model type/line becomes a required field.  This field can accept either an Experimental Factor Ontology (EFO) ID or a Cell Ontology (CL) ID. Links out to EFO and CL ontologies within the ontology lookup service (OLS) have been provided to aid in searching for the correct ID.
 
- 
+![](https://drive.google.com/uc?id=xxx)
 
 
 Also includes section for adding variant(s) associated with this data type.
@@ -815,7 +818,7 @@ vi.	Experimental – Rescue
 
 Has a number of required fields, shown with an asterisk next to the field. For instance: 
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 Includes section for adding variant(s) associated with this data type.
 
@@ -827,14 +830,14 @@ Includes section for adding variant(s) associated with this data type.
 
 To view the Classification Matrix click on the ‘View Classification Matrix’ button found in the left upper header on each page.  This will generate the Matrix for the current saved evidence and scores:
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 The resulting page contains two tables: 
 1.	Automated upper Calculated Classification Matrix (note: this matrix represents the saved evidence and scores at the time you clicked the “View Classification Matrix button) 
 
 2.	Beneath that is a Save Classification panel where you can save the Classification based on the data in the Matrix, either with the Calculated Classification value or with a Modified value
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 ### 2. Classification Matrix Features
 
@@ -897,12 +900,13 @@ n.	Experimental Evidence Total. The total number of allowable points for experim
 o.	Total Points. The sum of the Genetic Evidence Total and Experimental Evidence Total.
 
 
-
+![](https://drive.google.com/uc?id=xxx)
 
  
 
 For Segregation Evidence, the Total Points field additionally contains the LOD score in parentheses. If the LOD score has been generated by summing multiple LOD scores then it will have an asterisk.
 
+![](https://drive.google.com/uc?id=xxx)
  
 
 
@@ -933,7 +937,8 @@ k.	Last Saved Summary Classification (i.e. Classification value saved previously
 
 l.	Timestamp when current Last Saved Summary Classification was saved.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
+
 
 ### 4. Saving a Classification
 
@@ -954,15 +959,16 @@ d.	Option to unlock the Save Classification section for re-editing (i.e. to chan
 
 e.	View the Evidence Summary for this saved Classification for the Gene:Disease record.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
+
 
 ### 5. Saving a Classification as Provisional
 
 If the “Provisional Classification” checkbox was checked before saving…
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 … then upon saving the Classification will be saved as “Provisional”
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
@@ -979,23 +985,23 @@ e.	Timestamp when current Last Saved Summary Classification was saved.
 
 f.	Click here to View the Classification Matrix for the current evidence and its scores
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 ### 6. Revisiting the Classification Matrix
 
 Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 With every visit the four editable fields in the lower Save Classification table are available to be edited again (i.e. to change the modification based on any new Calculated Classification, update the reason(s) for change text, mark as provisional, and/or update the evidence summary text). Note: The Save button must be clicked to save any edits to the Current Classification value.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 If the new calculated Total Points now suggests a calculated Classification that is the same as a Modification saved on the last visit, then that Modification will be reset to “No Modification” and there will be a red warning message to explain this.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
  
@@ -1004,15 +1010,17 @@ If the new calculated Total Points now suggests a calculated Classification that
 ### 1. Evidence Summary Header:
 Upon saving a Classification, you have the option of viewing the summary of the evidence for this Classification by clicking on the “Evidence Summary” button at the bottom of the page.
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 The Evidence Summary will pop up as a new tab or window.  Be sure to close it when you are finished.  There is a close button at the top of the page as well as the bottom, just so you do not get confused the next time you generate an Evidence Summary:
 
+![](https://drive.google.com/uc?id=xxx)
  
 
 The Evidence Summary table header contains a summary of information about the saved Classification:
  
+![](https://drive.google.com/uc?id=xxx)
 
 ### 2. Evidence Summary tables
 
@@ -1023,16 +1031,16 @@ See next page for the various tables of evidence in the Evidence Summary
  
 Case Level Data:
 
- 
+ ![](https://drive.google.com/uc?id=xxx)
 
 
 Case Control Data:
  
-
+![](https://drive.google.com/uc?id=xxx)
 
 Experimental Data:
  
-
+![](https://drive.google.com/uc?id=xxx)
 
 
 
