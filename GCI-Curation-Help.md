@@ -932,7 +932,7 @@ l.	Timestamp when current Last Saved Summary Classification was saved.
 
 Clicking the “Save” button at the bottom of the Save Classification table will save the Classification. The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
 
- 
+![](https://drive.google.com/uc?id=1haOgcZYVUO2kESi5vSsdtd4cpBh91OyA)
 
 
 Upon saving the bottom of the page will be updated to a View only option to reflect the saved options.  Check that everything looks correct
@@ -947,16 +947,16 @@ d.	Option to unlock the Save Classification section for re-editing (i.e. to chan
 
 e.	View the Evidence Summary for this saved Classification for the Gene:Disease record.
 
- ![](https://drive.google.com/uc?id=1haOgcZYVUO2kESi5vSsdtd4cpBh91OyA)
+  ![](https://drive.google.com/uc?id=1bjK2a-3g1UD7LAoUsjZbGvyyNYawaG_K)
 
 
 ### 5. Saving a Classification as Provisional
 
 If the “Provisional Classification” checkbox was checked before saving…
- ![](https://drive.google.com/uc?id=1bjK2a-3g1UD7LAoUsjZbGvyyNYawaG_K)
+ ![](https://drive.google.com/uc?id=1NNiIqr3sCXPsmSgXKyxQAZC3E9zX63T_)
 
 … then upon saving the Classification will be saved as “Provisional”
- ![](https://drive.google.com/uc?id=1NNiIqr3sCXPsmSgXKyxQAZC3E9zX63T_)
+ ![](https://drive.google.com/uc?id=1BiFSJ0DA2_idJUCCSpYjA4-S3juUsl-w)
 
 
 When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
@@ -973,25 +973,24 @@ e.	Timestamp when current Last Saved Summary Classification was saved.
 
 f.	Click here to View the Classification Matrix for the current evidence and its scores
 
- ![](https://drive.google.com/uc?id=1BiFSJ0DA2_idJUCCSpYjA4-S3juUsl-w)
+![](https://drive.google.com/uc?id=1iZmurhwUdAX18APtGBD2r1rSdrNli4Pl)
 
 
 ### 6. Revisiting the Classification Matrix
 
 Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
 
- ![](https://drive.google.com/uc?id=1iZmurhwUdAX18APtGBD2r1rSdrNli4Pl)
+ ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
 
 
 
 With every visit the four editable fields in the lower Save Classification table are available to be edited again (i.e. to change the modification based on any new Calculated Classification, update the reason(s) for change text, mark as provisional, and/or update the evidence summary text). Note: The Save button must be clicked to save any edits to the Current Classification value.
 
- ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
+![](https://drive.google.com/uc?id=1EkDmJvN8ejkUS0SxxoRmtujpxaqbH0zf)
 
 If the new calculated Total Points now suggests a calculated Classification that is the same as a Modification saved on the last visit, then that Modification will be reset to “No Modification” and there will be a red warning message to explain this.
 
- ![](https://drive.google.com/uc?id=1EkDmJvN8ejkUS0SxxoRmtujpxaqbH0zf)
-
+ 
 ![](https://drive.google.com/uc?id=1d7sOGEttG84pdG2iSiKC12N-e_HkfZtW)
 
 
