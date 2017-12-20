@@ -179,6 +179,7 @@ On other pages within the interfaces there is a helpful 'home' button link withi
 ### 4. Affiliation Management
 
 i.	To be added to the membership of an existing ClinGen Affiliation, please contact the Coordinator for the relevant Working Group or Expert Panel.
+
 ii.	To request to set up a new Affiliation please email us at clingen-helpdesk@lists.stanford.edu
 
 
