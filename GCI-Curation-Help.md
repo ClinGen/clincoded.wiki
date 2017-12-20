@@ -854,15 +854,14 @@ Note: Maximum points allowed for this field is 12
 
 j.	Experimental (functional) scores
 
-* a. Biochemical Functions
-* b. Protein Interactions
-* c. Expression
+* Biochemical Functions
+* Protein Interactions
+* Expression
 
 k.	Experimental (functional alteration) scores
 
-* a.	Patient cells
-
-* b.	Non-patient cells
+* Patient cells
+* Non-patient cells
 
 l.	Experimental (model) scores
 
@@ -872,13 +871,13 @@ b.	Cell culture model
 
 m.	Experimental (rescue) scores
 
-a.	Rescue in human
+* Rescue in human
 
-b.	Rescue in non-human model organism
+* Rescue in non-human model organism
 
-c.	Rescue in cell culture model
+* Rescue in cell culture model
 
-d.	Rescue in patient cells
+* Rescue in patient cells
 
 n.	Experimental Evidence Total. The total number of allowable points for experimental evidence. Calculated by adding the ‘Points Counted’ for each of the experimental evidence types
 
