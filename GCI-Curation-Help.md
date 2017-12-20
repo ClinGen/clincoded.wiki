@@ -535,7 +535,7 @@ b.	Add a non-proband Individual to this Family.
 
 c.	Return to Record Curation page.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1xJN9WpcF2a8I-jAQ8_qmAJv0TP5_ugN_)
 
 
 Information about Individuals can also be entered at any time from the Curation palette on the Record Curation page:
@@ -548,7 +548,7 @@ c.	To add a new Individual that is not associated with an exiting Group or Famil
 
 d.	To Edit the Information already added for an existing Individual.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1Akh-ylf8KLLNRQ2mrkrNBtD3Ppp9mbOL)
 
 
 The top of the landing page to Curate Individual Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  
@@ -559,7 +559,7 @@ b.	A curator must then select ‘Yes’ if the Individual is a proband and ‘No
 
 c.	Selecting ‘Yes’ will make the disease field a required field.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1LYnfZt4GrG2ov4pqShEV5pcEmOqh-ILz)
 
 
 
@@ -576,7 +576,7 @@ ii.	Individual – Demographics
 
 Enter information about the demographics of the group. The ‘Sex’ of an Individual is a required field; extensive options are via a pull-down.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1Nr1ajMq_nh0-09fmwPoj9ymDRi3K97ho)
  
 
 
@@ -600,23 +600,23 @@ a.	Associate the proband with at least one variant in the ‘Individual – Asso
 
 b.	Specify the gene impact for each variant associate with the proband. To do so, the curator should click on the ‘Curate variant’s gene impact’ link under the variant.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1xrp6kjqtsLDN0vrRiJIt-u4Um4Ccuwgt)
 
 
 
 c.	After following the link, a curator is required to select the gene impact for the variant from the pull-down. [Please note: this feature was removed, but will be added back shortly]
  
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1u7jM6FQ-lB9iEtX0DDO79TscODyTtboR)
 
 d.	Each variant that has had its gene impact assessed is marked with a white box next to its variant name in the Gene-Disease Records Variants section of the Record Curation page.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1sirHHxkZ39Jp3gaOr2E5Bv22QyyftO1I)
 
 
 
 e.	 Upon saving the gene impact for all the variants associated with a proband, you can return to the Edit Individual Information page and will now be able to Score the proband via a pull-down selection (Score, Review or Contradicts).
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=19BeWV_bOkByoEN8vVj3KhbXR6dj6WqG_)
  
 
 
