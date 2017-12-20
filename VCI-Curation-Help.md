@@ -12,6 +12,11 @@
 3.	[Google Login](#3-google-login)
 4.	[Login Troubleshooting](#4-login-troubleshooting)
 
+**AFFILIATIONS**
+1.	[No Affiliations](#1-no-affiliations)
+2.	[Select Affiliation](#2-select-affiliation))
+3.	[Change Affiliation)(#3-change-affiliation)
+
 **GENERAL NAVIGATION**
 1.	[Dashboard View](#1-dashboard-view)
 
@@ -122,6 +127,21 @@ You can click this button and log in with a Google email account, however this o
 i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
 ii.	Have you received confirmation from us that your email address has been registered? 
 
+
+## AFFILIATIONS
+
+### 1. No Affiliations
+
+Text to be added...
+
+### 2. Select Affiliation
+
+Text to be added...
+
+### 3. Change Affiliation
+
+Text to be added...
+
 
 ## GENERAL NAVIGATION 
 
