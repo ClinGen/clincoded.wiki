@@ -16,6 +16,11 @@
 3. [Google Login](#3-google-login)
 4. [Login Troubleshooting](#4-login-troubleshooting)
 
+**AFFILIATIONS**
+1.	[What is an Affiliation?](#1-what-is-an-affiliation)
+2.	[Select Affiliation](#2-select-affiliation)
+3.	[Change Affiliation](#3-change-affiliation)
+
 **GENERAL NAVIGATION**
 1. [Dashboard View](#1-dashboard-view)
 
@@ -131,7 +136,46 @@ You can click this button and log in with a Google email account, however this o
 
 i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
 ii.	Have you received confirmation from us that your email address has been registered?
- 
+
+
+
+## AFFILIATIONS
+
+### 1. What is an Affiliation?
+
+An Affiliation is any set of people collectively represented in ClinGen resources (e.g. ClinGen Working Groups, ClinGen Expert Panels, Research Labs, Clinical Labs, etc.) that are specified to:
+1.	Edit and score/evaluate same piece of evidence
+2.	Work on same classification/interpretation
+3.	Approve the same classification/interpretation
+
+
+### 2. Select Affiliation
+
+If a user is not part of any Affiliations then there will be no difference from their current workflow. All actions they take in the interfaces will be attributed to them alone.
+
+If a user is as a member of at least one Affiliation, then after logging in they will be presented with a modal.
+
+![](https://drive.google.com/uc?id=1vsNKQKwAd7KYgACg4XAS5SbwOv9bl75S)
+
+Within the pulldown the user can choose to select 'No Affiliation (User Name)', in which case they can continue to the interfaces with no difference from their current workflow, or they can select one of the Affiliations they are a member of from the list and all actions taken within the interfaces will be attributed to the selected Affiliation.
+
+![](https://drive.google.com/uc?id=1RQVSXKUWHGKOoS4MFgr0TAN0G-22rh8F)
+
+Once an Affiliation has been selected then a dark blue Affiliation banner will appear beneath the header, which will show the Affiliation name. This Affiliation banner will be present on every page during the session.
+
+![](https://drive.google.com/uc?id=1qtyQ02N_SP5W7QiTs9abOy1wPa9kq1iP)
+
+### 3. Change Affiliation
+
+On the dashboard page a user can change Affiliation at any time by clicking on the 'Change Affiliation' button in the Affiliation banner. The Affiliation pop-up modal will re-appear and a new Affiliation can be selected from the pulldown.
+
+![](https://drive.google.com/uc?id=11ucjFtZ8_PgH-vM6c_qdU612-PaRTBkc)
+
+On other pages within the interfaces there is a helpful 'home' button link within the Affiliation banner that will take you back to the dashboard. Once back on the dashboard page, a user can change Affiliation by clicking on the 'Change Affiliation' button in the Affiliation banner and proceed as above.
+
+![](https://drive.google.com/uc?id=1PkCcwRmHnXJ1W1C0vOf8Zl5tm6HdeRLR)
+
+
 ## GENERAL NAVIGATION 
 
 ### 1. Dashboard view
