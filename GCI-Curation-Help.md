@@ -622,13 +622,13 @@ e.	 Upon saving the gene impact for all the variants associated with a proband, 
 
 f.	The case type must then be confirmed from the pull-down. Note: The default score and range of choice if choosing a different score will change depending on this case type choice.  
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1VfWyx7dDSRcigTt9yVvOj3pAn7x2HT3j)
 
 
 
 g.	If a curator chooses a different score from the default score then they are required to explain their reasoning in the box provided.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=83L7kBc_Uj1Omm1xdZA2SHdL6nVxAa)
  
 
 
