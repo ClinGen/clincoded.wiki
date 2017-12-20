@@ -639,12 +639,12 @@ g.	If a curator chooses a different score from the default score then they are r
 	
 To add Case Control data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1Dxy0r62ri32trFhwd3U11LhnUQzHPs_T)
 
 
 The top of the landing page to Curate Group Information shows the authors, title, and citation details for the selected PubMed article in a yellow box below the header.  A curator is required to enter a label for the Case-Control, the Case Cohort and the Control Cohort.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1KzBKhzaKuK9KQu8lOm9AGX8pb3tSu3mG)
  
 
 
@@ -674,7 +674,7 @@ iv.	Case Cohort/ Control Cohort – Power
 v.	Case Cohort/ Control Cohort – Additional Information
 
 For instance:
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1qsqhGxtayMHKjvI1QZrzayOQsBTPFVD0)
 
 
 Then the Case Control Evaluation section is for evaluating the evidence on the Case Control group as a whole.
@@ -691,7 +691,7 @@ Scoring Case Control
 
 In order to score Case Control, a curator must select a Score from the pull-down and the click Save. 
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1J0wmPTrSuv-bYqDNIC1h-vT-42btovOM)
 
 
 
