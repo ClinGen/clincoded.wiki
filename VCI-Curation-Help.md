@@ -14,7 +14,7 @@
 
 **AFFILIATIONS**
 1.	[No Affiliations](#1-no-affiliations)
-2.	[Select Affiliation](#2-select-affiliation))
+2.	[Select Affiliation](#2-select-affiliation)
 3.	[Change Affiliation](#3-change-affiliation)
 
 **GENERAL NAVIGATION**
