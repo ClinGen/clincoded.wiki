@@ -704,12 +704,12 @@ In order to score Case Control, a curator must select a Score from the pull-down
 
 To add Experimental data to a record click on the ‘+’ in the curation palette on the Record Curation page.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1gqmX42KGeKkh4UpxSiaJ257MVWpm6Fg0)
 
 
 A curator is first required to select the Experiment Type from a pull-down:
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1k9BKKK7VmidUkolxUdjpgn9eB0BDMiJy)
 
 
 There are six different curation experiences dependent on the Experiment Type selected by the curator. 
@@ -719,11 +719,11 @@ i.	Experimental – Biochemical Function (A) and (B)
 
 The ‘Biochemical Function’ option has two separate options, A and B, provided in a pull-down. 
  
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1HTQf2hvVuHv2SxupS6kxVTOwaQmUJ-Fj)
 
 Both have a number of required fields, shown with an asterisk next to the field. One of these required fields is for adding the Gene Ontology (GO) ID that best defines the function of the gene in the Record.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1nvfrjuvIz_xhWhK7oeKWhoFx9KNwb_EX)
  
 
 Adding GO IDs
@@ -743,14 +743,14 @@ Scoring Experimental Evidence
 
 Experimental data can be scored via a pull-down selection (Score, Review or Contradicts) in Experimental Data Score sections found at the foot of every Curate Experimental Data Information page.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1WVP29d8tCj1J899VIGGN4JgX7xa0gQ6L)
 
  
 The default score and range of choice if choosing a different score will change depending on the experimental data type.  
 
 If a curator chooses a different score from the default score then they are required to explain their reasoning in the box provided.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1EN5Z-tDaS91w_sZMDj6yWvdec7b_HwPn)
 
 
 
@@ -762,12 +762,12 @@ iii.	Experimental – Expression (A and B)
 
 The ‘Expression’ option has two separate options, A and B, provided in a pull-down. 
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1rlT3_2swLOHqAo_Pl5Bu_zAZlporUXO4)
  
 
 Both have a number of required fields, shown with an asterisk next to the field. One of these required fields is for adding an anatomical structure Ontology (UBERON) ID that best defines the organ or tissue relevant to the gene expression evidence. A link out to UBERON has been provided to aid in searching for the correct ID.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1jVv6bit5NSgOI8Ghbu_WU9dsH6vdiAKK)
 
 
 iv.	Experimental – Functional Alteration
@@ -776,12 +776,12 @@ Has a number of required fields, shown with an asterisk next to the field.
 
 Includes section for adding variant(s) associated with this data type. Simply click on “Add variant associated with Experimental data’. A pop-up window will appear whereby variants can be added via either a ClinVar VariationID or a ClinGen Allele Registry CA ID.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1OwvZUY9hATeTwn_lFoPg9q3EynYbxftS)
  
 
 Variants can then be added via either a ClinVar Variation ID or a ClinGen Allele Registry CA ID.
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1RHi45B0ZOvHex5qYP4KixSUd7T8ZU_hs)
 
 
 v.	Experimental – Model Systems
@@ -790,12 +790,12 @@ Has a number of required fields, shown with an asterisk next to the field.
 
 Including selecting whether it is a non-human model organism or cell culture model, and the associated ‘Description of gene alteration’.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1NbRFZe2dcHq9MRquuVNlpS-hyl7-Wtop)
 
 
 If ‘Cell culture model’ is selected then cell culture model type/line becomes a required field.  This field can accept either an Experimental Factor Ontology (EFO) ID or a Cell Ontology (CL) ID. Links out to EFO and CL ontologies within the ontology lookup service (OLS) have been provided to aid in searching for the correct ID.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=11cJPUPTAgCcL5l94tjicxEzogW2gd27F)
 
 
 Also includes section for adding variant(s) associated with this data type.
@@ -806,7 +806,7 @@ vi.	Experimental – Rescue
 
 Has a number of required fields, shown with an asterisk next to the field. For instance: 
 
- ![](https://drive.google.com/uc?id=xxx)
+ ![](https://drive.google.com/uc?id=1Cqk8-wH80ty6fG3Jhi8qI026vOtAZdRp)
 
 Includes section for adding variant(s) associated with this data type.
 
