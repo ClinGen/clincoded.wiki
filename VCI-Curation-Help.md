@@ -158,11 +158,11 @@ Once an Affiliation has been selected then a dark blue Affiliation banner will a
 
 On the dashboard page a user can change Affiliation at any time by clicking on the 'Change Affiliation' button in the Affiliation banner. The Affiliation pop-up modal will re-appear and a new Affiliation can be selected from the pulldown.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=11ucjFtZ8_PgH-vM6c_qdU612-PaRTBkc)
 
 On other pages within the interfaces there is a helpful 'home' button link within the Affiliation banner that will take you back to the dashboard. Once back on the dashboard page, a user can change Affiliation by clicking on the 'Change Affiliation' button in the Affiliation banner and proceed as above.
 
-![](https://drive.google.com/uc?id=xxx)
+![](https://drive.google.com/uc?id=1PkCcwRmHnXJ1W1C0vOf8Zl5tm6HdeRLR)
 
 
 ## GENERAL NAVIGATION 
