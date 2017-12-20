@@ -854,18 +854,15 @@ Note: Maximum points allowed for this field is 12
 
 j.	Experimental (functional) scores
 
-
-a.	Biochemical Functions
-
-b.	Protein Interactions
-
-c.	Expression
+* a. Biochemical Functions
+* b. Protein Interactions
+* c. Expression
 
 k.	Experimental (functional alteration) scores
 
-a.	Patient cells
+* a.	Patient cells
 
-b.	Non-patient cells
+* b.	Non-patient cells
 
 l.	Experimental (model) scores
 
