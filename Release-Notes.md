@@ -1,3 +1,19 @@
+# Release 15 (2017-12-22)
+## Added functionality and features
+
+### Sitewide
+* Affiliations
+
+### Gene Curation Interface (GCI)
+* Copy buttons
+
+### Variant Curation Interface (VCI)
+* PAGE Study data added to population tab in test site (previously only added to production site)
+
+### Bug fixes
+* Fixed bug...
+
+
 # Release 14 (2017-11-10)
 ## Added functionality and features
 
