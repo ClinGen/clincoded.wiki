@@ -2,16 +2,19 @@
 ## Added functionality and features
 
 ### Sitewide
-* Affiliations
+* Affiliations...
+* Help docs migrated from PDF to Wiki format to enable edits between releases
 
 ### Gene Curation Interface (GCI)
-* Copy buttons
+* Copy buttons added to enable copying of Demographic and Methods information from Group to Family, from Family to Individual, and from Group to Individual
+* Red banner and watermark added to the Evidence Summary to visually distinguish between the demo and production versions
+* 
 
 ### Variant Curation Interface (VCI)
 * PAGE Study data added to population tab in test site (previously only added to production site)
 
 ### Bug fixes
-* In progress...
+* Fixed bug where date was displayed incorrectly for some PubMed articles
 
 
 # Release 14 (2017-11-10)
