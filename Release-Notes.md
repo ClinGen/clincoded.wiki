@@ -11,7 +11,7 @@
 * PAGE Study data added to population tab in test site (previously only added to production site)
 
 ### Bug fixes
-* Fixed bug...
+* In progress...
 
 
 # Release 14 (2017-11-10)
