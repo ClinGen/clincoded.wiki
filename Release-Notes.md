@@ -2,13 +2,20 @@
 ## Added functionality and features
 
 ### Sitewide
-* Affiliations...
+* Users associated with an Affiliation can now:
+1. Edit and score/evaluate same piece of evidence
+2. Work on same classification/interpretation
+3. Approve the same classification/interpretation
 * Help docs migrated from PDF to Wiki format to enable edits between releases
 
 ### Gene Curation Interface (GCI)
 * Copy buttons added to enable copying of Demographic and Methods information from Group to Family, from Family to Individual, and from Group to Individual
 * Red banner and watermark added to the Evidence Summary to visually distinguish between the demo and production versions
-* 
+* Added text to make it more clear that "Unknown" is a choice for the "Sex" pull-down
+* Removed three pulldowns that were not being used from the Methods sections in Group, Family, and Individual
+* Changed four fields in the Power Section of Case Control to make then required
+* Interface now automatically calculates the frequency fields for Case and Control under Power section
+* Updated text for Individual _de novo_ question
 
 ### Variant Curation Interface (VCI)
 * PAGE Study data added to population tab in test site (previously only added to production site)
