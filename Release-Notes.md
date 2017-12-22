@@ -16,7 +16,7 @@
 * "Preview" of Evidence Summary now available from header, allowing curator to view a summary of their evidence before saving a Classification
 * Watermark added to "Preview" of Evidence Summary to distinguish it from Evidence Summary supporting a saved Classification
 * Red banner added to the Evidence Summary in the demo version of the interface to visually distinguish it from production
-* Added instructive text to make it clear "Unknown" is a choice for the "Sex" pull-down field
+* Added instructive text to make it clear "Unknown" is a choice for the "Sex" pulldown field
 * Removed three pulldowns that were not being used from the Methods sections in Group, Family, Individual, and Case-Control
 * Changed four fields in the Power Section of Case Control to make then required
 * Interface now automatically calculates the frequency fields for Case and Control in the Case-Control Power section
@@ -123,7 +123,7 @@
 * A second curator currently can’t choose to count a LOD score added by another curator
 ## Bug fixes
 * User reported issue with ExAC data for multi-allelic variants (due to changes in ExAC's file format) was fixed in collaboration with MyVariant.info
-* Fix to "Score" pull-down that affected a second curator's permission to score the evidence when changed back to "No Selection" 
+* Fix to "Score" pulldown that affected a second curator's permission to score the evidence when changed back to "No Selection" 
 ## Major Software Updates
 * Update to React 15
 
@@ -132,8 +132,8 @@
 ### Gene Curation Interface (GCI)
 * HPO fields: the HPO entry fields have now been increased in size to allow the display of many HPO IDs; additionally, this entry box can now be expanded even further if more room is needed (user request)
 * Model Systems HPO fields: per the request of curators, the HPO fields in this experimental evidence category allow more than one HPO term to be entered
-* Modify Classification pull-down: the calculated classification value (e.g. "Limited") for a Summary has been removed from the Modify classification pull-down to eliminate confusion
-* Modify Classification pull-down: the term "No Reported Evidence" has been added to the Modify Classification pull-down so curators can choose this when they save a Classification that has only Experimental evidence comprising its score
+* Modify Classification pulldown: the calculated classification value (e.g. "Limited") for a Summary has been removed from the Modify classification pulldown to eliminate confusion
+* Modify Classification pulldown: the term "No Reported Evidence" has been added to the Modify Classification pulldown so curators can choose this when they save a Classification that has only Experimental evidence comprising its score
 * The phrase "No reported evidence," initially used to indicate a Summary had not been saved, has been removed from the header and replaced with the word "None" to eliminate confusion (user request)
 * Orphanet colons: Orphanet terms can now be entered with or without a colon separating ORPHA from the id number (e.g. a user can now enter ORPHA15 or ORPHA:15) to make it easier to copy/paste terms directly from the Orphanet (user request)
 
