@@ -412,7 +412,7 @@ If there is no MONDO term, a free text term may be entered for the disease.  Not
 
 To enter a free text term, verify you click on the checkbox (see arrow below)
 
-![](https://drive.google.com/uc?id=1BRNFezTkwm0v8bW2HbF1fJxVm-WJGpxW)
+![](https://drive.google.com/uc?id=1wvpTVrrordl4YCkXc90q0FZXCHrGmQn6)
 
 
 This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of [HPO](http://human-phenotype-ontology.github.io/) terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
