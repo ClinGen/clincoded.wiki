@@ -398,7 +398,7 @@ After clicking the “Associate with Disease” button, you will see an Add Dise
 
 After entering an ID and selecting “Retrieve from OLS,” the term name and definition (if one exists) will be returned.  Select “Save” if this is the desired term.
 
-![](https://drive.google.com/uc?id=1Abfw--cwr7piQF_JSR77QI2OAzTzwz-I)
+![](https://drive.google.com/uc?id=1WmwrRKx9vwnVEJf1TzKot8wEFx4eGrYq)
 
 
 Now you will see the disease term under the variant name in the gray title area and in the green “My Interpretation’ section (note: this depicts a different disease than in the example above):
