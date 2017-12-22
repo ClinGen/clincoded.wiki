@@ -208,7 +208,7 @@ m. Logout – available from all pages
 
 Select “Select Variant for Variant Curation” under the “Tools” Section
 
-![](https://drive.google.com/uc?id=1MbFZK7wY2kth6sr0xS3QMDbZ6-VHSzaY)
+![](https://drive.google.com/uc?id=11hfgwI11M9-fUC4zzG6WnWlYjw9LllHK)
 
 ### 2. Select variant ID
 Read instructions carefully on how to select a variant, and then choose whether you want to enter a [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) variant using a ClinVar Variation ID or a novel variant that you have registered with Baylor’s [ClinGen Allele Registry](http://reg.clinicalgenome.org/). Select “Add ClinVar ID.”
