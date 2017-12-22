@@ -9,7 +9,7 @@
   3. Approve the same classification/interpretation
 
 * Help docs migrated from PDF to Wiki format to enable edits between releases
-* PubMed articles can now be added in multiple formats (e.g. #####, PMID:#####)
+* PubMed articles can now be added in multiple formats (e.g. nnnnnn, PMID:nnnnn, pmid: nnnnn)
 
 ### Gene Curation Interface (GCI)
 * Copy buttons added to enable copying of "Demographics" and "Methods" information from Group to Family, Family to Individual, and Group to Individual
