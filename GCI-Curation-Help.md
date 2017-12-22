@@ -105,7 +105,7 @@ You can try out the test/demo version of the ClinGen interfaces ([https://curati
 
 You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account. 
 
-![](https://drive.google.com/uc?id=1bBGPEW61PnVtP9h1xqTykhfGwLBK6mTq)
+![](https://drive.google.com/uc?id=1N9dAmvJarv54jlraixN21yyxCWYOScn8)
 
 ### 2. ClinGen Registered User Login
 
