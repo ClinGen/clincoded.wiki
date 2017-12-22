@@ -210,8 +210,8 @@ k	View of a curator’s current Gene-Disease curation records – This section p
 
 m.	Logout – available from all pages
 
-![](https://drive.google.com/uc?id=1h1tc4HmxWR_MDrx0UQ7s2PMAqvu7OAWb)  
-   
+![](https://drive.google.com/uc?id=1KVEuBVSCVgElGaFOpHzjX8IC_foajxS2)
+     
 ## CREATING A GENE DISEASE RECORD
 Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
 
