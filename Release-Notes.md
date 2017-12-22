@@ -2,20 +2,24 @@
 ## Added functionality and features
 
 ### Sitewide
-* Users associated with an Affiliation can now:
-1. Edit and score/evaluate same piece of evidence
-2. Work on same classification/interpretation
-3. Approve the same classification/interpretation
+* Affiliations implemented; users associated with an Affiliation can now:
+
+  1. Edit and score/evaluate same piece of evidence
+  2. Work on same classification/interpretation
+  3. Approve the same classification/interpretation
+
 * Help docs migrated from PDF to Wiki format to enable edits between releases
 * PubMed articles can now be added in multiple formats (e.g. #####, PMID:#####)
 
 ### Gene Curation Interface (GCI)
-* Copy buttons added to enable copying of Demographic and Methods information from Group to Family, from Family to Individual, and from Group to Individual
-* Red banner and watermark added to the Evidence Summary to visually distinguish between the demo and production versions
-* Added text to make it more clear that "Unknown" is a choice for the "Sex" pull-down
-* Removed three pulldowns that were not being used from the Methods sections in Group, Family, and Individual
+* Copy buttons added to enable copying of "Demographics" and "Methods" information from Group to Family, Family to Individual, and Group to Individual
+* "Preview" of Evidence Summary now available from header, allowing curator to view a summary of their evidence before saving a Classification
+* Watermark added to "Preview" of Evidence Summary to distinguish it from Evidence Summary supporting a saved Classification
+* Red banner added to the Evidence Summary in the demo version of the interface to visually distinguish it from production
+* Added instructive text to make it clear "Unknown" is a choice for the "Sex" pull-down field
+* Removed three pulldowns that were not being used from the Methods sections in Group, Family, Individual, and Case-Control
 * Changed four fields in the Power Section of Case Control to make then required
-* Interface now automatically calculates the frequency fields for Case and Control under Power section
+* Interface now automatically calculates the frequency fields for Case and Control in the Case-Control Power section
 * Updated text for Individual _de novo_ question
 
 ### Variant Curation Interface (VCI)
