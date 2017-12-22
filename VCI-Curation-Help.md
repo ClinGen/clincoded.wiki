@@ -200,7 +200,7 @@ k. View of a curator’s current Gene-Disease curation records – This section 
 
 m. Logout – available from all pages
 
-![](https://drive.google.com/uc?id=1h1tc4HmxWR_MDrx0UQ7s2PMAqvu7OAWb)   
+![](https://drive.google.com/uc?id=1KVEuBVSCVgElGaFOpHzjX8IC_foajxS2)   
 
 ## SELECTING A VARIANT FOR VARIANT CURATION
 
