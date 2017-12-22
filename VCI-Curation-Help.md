@@ -417,7 +417,7 @@ To enter a free text term, verify you click on the checkbox (see arrow below)
 
 This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of [HPO](http://human-phenotype-ontology.github.io/) terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
 
-![](https://drive.google.com/uc?id=101UnNF9drYzrISNGs4tX-5uXcRCx52Vz)
+![](https://drive.google.com/uc?id=14fzTRkAU_l0kNy4qgK5cMvcYdtUT-tvZ)
 
 ### 3. Interpretation with Mode of Inheritance
 
