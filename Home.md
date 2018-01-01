@@ -8,5 +8,10 @@ Demo Website: [https://curation-test.clinicalgenome.org](https://curation-test.c
 
 Gene-Disease Clinical Validity SOP: [https://www.clinicalgenome.org/working-groups/gene-curation/projects-initiatives/gene-disease-clinical-validity-sop/](https://www.clinicalgenome.org/working-groups/gene-curation/projects-initiatives/gene-disease-clinical-validity-sop/)
 
+ClinGen Allele Registry: [http://reg.clinicalgenome.org/](http://reg.clinicalgenome.org/)
+
+ClinGen Pathogenicity Calculator: [http://calculator.clinicalgenome.org/](http://calculator.clinicalgenome.org/)
+
+
 ## Contact us
 Helpdesk: clingen-helpdesk@lists.stanford.edu
