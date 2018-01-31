@@ -27,7 +27,12 @@ The interface supports the entry of MONDO IDs, which may be mapped to one or mor
 If provided, read the “definition” to make certain it matches the disease to which you are curating.
 
 
-4. If the term is correct, copy the “id” in the Term info window (“MONDO:0000218” in this example) and paste it into the interface disease modal that appears in the GCI and VCI when you choose to add a disease:
+4. If the term is correct, copy the “id” in the Term info window (“MONDO:0000218” in this example) and paste it into the interface disease modal that appears in the GCI and VCI when you choose to add a disease.
+
+Note: You can click the copy button in the OLS header to save the MONDO ID for that entry to your clipboard
+
+![](https://drive.google.com/uc?id=1LMDgM2B2cSF5Ctie8mmajXs9zWt_hgsp)
+
 
 **Add MONDO ID to disease Modal:**
 
