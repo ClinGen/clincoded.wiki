@@ -34,6 +34,7 @@ Note: You can click the copy button in the OLS header to save the MONDO ID for t
 ![](https://drive.google.com/uc?id=1LMDgM2B2cSF5Ctie8mmajXs9zWt_hgsp)
 
 
+
 **Add MONDO ID to disease Modal:**
 
 ![](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
