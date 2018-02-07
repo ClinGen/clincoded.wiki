@@ -8,7 +8,7 @@
 * TBD
 
 ### Variant Curation Interface (VCI)
-* PAGE Study data added to population tab in test site (previously only added to production site)
+* TBD
 
 ### Bug fixes
 * TBD
