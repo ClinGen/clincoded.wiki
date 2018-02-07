@@ -2,16 +2,27 @@
 ## Added functionality and features
 
 ### Sitewide
-* TBD
+* 5 new Affiliations added (20 total)
 
 ### Gene Curation Interface (GCI)
-* TBD
+* The LIMITED score range in the GCI has been updated 0.1 to 6 (previously it was 1 to 6). This reflects the recent introduction of 0.1 incremental scoring for probands
+* Link to 'curate variant' added to proband Score section
+* Curator now allowed to enter text in the "Explain reason(s) for change" free text field of Score section, even if they do not change the score from the default
+* A 'replication over time' mouseover message in the Classification Matrix now provides a definition of what this means
+* Multiple enhancements to the Evidence Summary:
+1. Proband's Description of Genotyping Method free text info is now included in the Methods column
+2. Author reference information shortened to first author's last name, year, and PMID
+3. Labels entered by curator as a new column
 
 ### Variant Curation Interface (VCI)
-* TBD
+* gnomAD data is now available in the population tab
+* Filter Pass statuses are now shown for both the ExAC and gnomAD data
+* Very_strong is now a modifier choice in the PM3 criterion pulldown
 
 ### Bug fixes
-* TBD
+* Bug fixed whereby the Evidence Summary table was not correctly rendered when phenotype only evidence (HPO terms or HPO text) was added with no disease
+* Bug fixed whereby if a LOD score was counted and a proband was made from that Family, but the proband itself was not scored, then LOD score did not appear on the Evidence Summary page
+* Bug fixed where HPO terms were not rendering correctly in the evidence tables
 
 # Release 15 (2017-12-22)
 ## Added functionality and features
