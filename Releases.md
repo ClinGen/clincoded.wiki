@@ -13,7 +13,7 @@
 
   1. Proband's Description of Genotyping Method free text info is now included in the Methods column
   2. Author reference information shortened to first author's last name, year, and PMID
-  3. Labels entered by curator as a new column
+  3. Labels entered by curator is a new column
 
 ### Variant Curation Interface (VCI)
 * gnomAD data is now available in the population tab
