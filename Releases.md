@@ -1,3 +1,18 @@
+# Release 16 (2018-02-07)
+## Added functionality and features
+
+### Sitewide
+* TBD
+
+### Gene Curation Interface (GCI)
+* TBD
+
+### Variant Curation Interface (VCI)
+* PAGE Study data added to population tab in test site (previously only added to production site)
+
+### Bug fixes
+* TBD
+
 # Release 15 (2017-12-22)
 ## Added functionality and features
 
