@@ -6,7 +6,7 @@
 
 ### Gene Curation Interface (GCI)
 * The LIMITED score range in the GCI has been updated 0.1 to 6 (previously it was 1 to 6). This reflects the recent introduction of 0.1 incremental scoring for probands
-* Link to 'curate variant' added to proband Score section
+* Linkout added to proband Score section to enable curation of a variant's gene impact  
 * Curator now allowed to enter text in the "Explain reason(s) for change" free text field of Score section, even if they do not change the score from the default
 * A 'replication over time' mouseover message in the Classification Matrix now provides a definition of what this means
 * Multiple enhancements to the Evidence Summary:
