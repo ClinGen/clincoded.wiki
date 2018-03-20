@@ -2,9 +2,9 @@
 
 ## Useful URLs
 
-Curation Interfaces Website: [https://curation.clinicalgenome.org](https://curation.clinicalgenome.org)
+Variant and Gene Curation Interfaces (VCI/GCI): [https://curation.clinicalgenome.org](https://curation.clinicalgenome.org)
 
-Demo Curation Interfaces Website: [https://curation-test.clinicalgenome.org](https://curation-test.clinicalgenome.org)
+VCI/GCI Demo Site: [https://curation-test.clinicalgenome.org](https://curation-test.clinicalgenome.org)
 
 Gene-Disease Clinical Validity SOP: [https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/)
 
