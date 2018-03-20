@@ -6,7 +6,7 @@ Curation Interfaces Website: [https://curation.clinicalgenome.org](https://curat
 
 Demo Website: [https://curation-test.clinicalgenome.org](https://curation-test.clinicalgenome.org)
 
-Gene-Disease Clinical Validity SOP: [https://www.clinicalgenome.org/working-groups/gene-curation/projects-initiatives/gene-disease-clinical-validity-sop/](https://www.clinicalgenome.org/working-groups/gene-curation/projects-initiatives/gene-disease-clinical-validity-sop/)
+Gene-Disease Clinical Validity SOP: [https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/)
 
 ClinGen Allele Registry: [http://reg.clinicalgenome.org/](http://reg.clinicalgenome.org/)
 
