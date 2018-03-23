@@ -1,3 +1,12 @@
+# Release 17 (2018-03-##)
+## Added functionality and features
+
+### Sitewide
+* 4 new Affiliations added (24 total)
+
+### Bug fixes
+* ##
+
 # Release 16 (2018-02-07)
 ## Added functionality and features
 
