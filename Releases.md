@@ -5,7 +5,10 @@
 * 4 new Affiliations added (24 total)
 
 ### Bug fixes
-* ##
+* Bug fixed where the same gene impact data was displayed for all variants being edited by a curator
+* Bug fixed where 0.1 increment points were displaying incorrectly in the Classification Matrix table
+* Page rendering error fixed which was appearing when a curator scored an evidence in a given gene-disease record and then later removed the score
+
 
 # Release 16 (2018-02-07)
 ## Added functionality and features
