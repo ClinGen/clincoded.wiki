@@ -7,7 +7,7 @@
 ### Bug fixes
 * Bug fixed where the same gene impact data was displayed for all variants being edited by a curator
 * Bug fixed where 0.1 increment points were displaying incorrectly in the Classification Matrix table
-* Page rendering error fixed which was appearing when a curator scored an evidence in a given Gene:Disease record and then later removed the score
+* Page rendering error fixed which was appearing when a curator scored an evidence in a given Gene-Disease record and then later removed the score
 
 
 # Release 16 (2018-02-07)
