@@ -196,7 +196,7 @@ All management of the Affiliation should be done by the Coordinator. Including:
 * Making sure all information about the Affiliation is up-to-date
 
 #### iii.	Updating an Affiliation
-NOTE: All communication about updating an Affiliation must come via the Coordinator. 
+NOTE: All communication about updating an Affiliation must come via the Coordinator (e.g. new members, removing members, changing the name of the Affiliation, etc.)
 
 
 ## GENERAL NAVIGATION 
