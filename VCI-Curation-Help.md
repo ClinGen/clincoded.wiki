@@ -178,8 +178,13 @@ To request to set up a new Affiliation the Coordinator should email the help-des
 * Email addresses of the Approver(s) 
 * Whether they will need to submit their Interpretations/Classifications to the ClinGen website (clinicalgenome.org)
 
-#### ii.	Updating up an Affiliation
-Once an Affiliation has been set up then new members can be added at any time. 
+#### ii.	Managing an Affiliation
+All management of the Affiliation should be done by the Coordinator. Including:
+* Making sure all members are registered to use the interfaces
+* Making sure all members are trained in the demo interface before entering data into the production database
+* Making sure all information about the Affiliation is up-to-date
+
+#### iii.	Updating an Affiliation
 NOTE: All communication about updating an Affiliation must come via the Coordinator. 
 
 ## GENERAL NAVIGATION 
