@@ -175,8 +175,8 @@ To request to set up a new Affiliation the Coordinator should email the help-des
 * Names of all members of the Affiliation
 * Email addresses of all members of the Affiliation (these should be the email addresses used in their interface registration)
 * Names of the Approver(s) for the Affiliation (if no Approver(s) are selected then by default all Approvals will be by the Affiliation with no Approver shown)
-* Email addresses of the Approver(s) 
-* Whether they will need to submit their Interpretations/Classifications to the ClinGen website (clinicalgenome.org)
+* Email addresses of the Approver(s)
+* Whether the Affiliation will need to submit Interpretations/Classifications to the ClinGen website (clinicalgenome.org)
 
 #### ii.	Managing an Affiliation
 All management of the Affiliation should be done by the Coordinator. Including:
