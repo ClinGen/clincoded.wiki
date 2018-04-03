@@ -167,7 +167,7 @@ On other pages within the interfaces there is a helpful 'home' button link withi
 
 ### 4. Affiliation Management
 
-i.	Setting up an Affiliation
+## i.	Setting up an Affiliation
 To request to set up a new Affiliation the Coordinator should email the help-desk at clingen-helpdesk@lists.stanford.edu, and provide the following information:
 * Name of the Affiliation
 * Name of the Coordinator
@@ -178,7 +178,7 @@ To request to set up a new Affiliation the Coordinator should email the help-des
 * Email addresses of the Approver(s) 
 * Whether they will need to submit their Interpretations/Classifications to the ClinGen website (clinicalgenome.org)
 
-ii.	Updating up an Affiliation
+## ii.	Updating up an Affiliation
 Once an Affiliation has been set up then new members can be added at any time. 
 NOTE: All communication about updating an Affiliation must come via the Coordinator. 
 
