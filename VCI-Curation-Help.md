@@ -167,9 +167,20 @@ On other pages within the interfaces there is a helpful 'home' button link withi
 
 ### 4. Affiliation Management
 
-i.	To be added to the membership of an existing ClinGen Affiliation, please contact the Coordinator for the relevant Working Group or Expert Panel.
+i.	Setting up an Affiliation
+To request to set up a new Affiliation the Coordinator should email the help-desk at clingen-helpdesk@lists.stanford.edu, and provide the following information:
+# Name of the Affiliation
+# Name of the Coordinator
+# Email address of the Coordinator
+# Names of all members of the Affiliation
+# Email addresses of all members of the Affiliation (these should be the email addresses used in their interface registration)
+# Names of the Approver(s) for the Affiliation (if no Approver(s) are selected then by default all Approvals will be by the Affiliation with no Approver shown)
+# Email addresses of the Approver(s) 
+# Whether they will need to submit their Interpretations/Classifications to the ClinGen website (clinicalgenome.org)
 
-ii.	To request to set up a new Affiliation please email us at clingen-helpdesk@lists.stanford.edu
+ii.	Updating up an Affiliation
+Once an Affiliation has been set up then new members can be added at any time. 
+NOTE: All communication about updating an Affiliation must come via the Coordinator. 
 
 
 ## GENERAL NAVIGATION 
