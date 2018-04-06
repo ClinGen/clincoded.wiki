@@ -55,7 +55,11 @@
 3. [Interpretation with Mode of Inheritance](#3-interpretation-with-mode-of-inheritance)
 
 
-[**EVALUATION SUMMARY/PROVISIONAL INTERPRETATION**](#evaluation-summaryprovisional-interpretation)
+[**EVALUATION SUMMARY**](#evaluation-summary)
+
+[**SAVING A PROVISIONAL INTERPRETATION**](#saving-a-provisional-interpretation)
+
+[**SAVING AN APPROVED INTERPRETATION**](#saving-an-approved-interpretation)
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
@@ -453,7 +457,7 @@ Now you will see the mode of inheritance term under the variant name in the gray
 ![](https://drive.google.com/uc?id=1OCv82faUBmP6Kqq6rTnDIWMoXUF5c-sn)
 
 
-## EVALUATION SUMMARY/PROVISIONAL INTERPRETATION
+## EVALUATION SUMMARY
 
 If you have evaluated all the evidence to your satisfaction, you can click the “View Summary” button in the grey header to view a Summary of all your evaluations:
 
@@ -523,10 +527,15 @@ j.	Save – must be clicked to save a modification to the pathogenicity and/or a
 
 ![](https://drive.google.com/uc?id=104bap_y1_HBRk6QFsDIL0i4s_5Z7S5in)
 
-If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (f), however they must provide a reason for the change in the free text box (g) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (i) is clicked.  Likewise once a curator feels they have fully evaluated the variant they can select the tick box to change the Interpretation status (c) to “Provisional”, but this will only be saved when the Save’ button (i) is clicked. 
-
-Upon saving a modified pathogenicity and/or change in the status of an interpretation the ‘Save’ button will change to an ‘Update’ button and an adjacent “Provisional changes updated successfully!” text will appear. 
+If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (f), however they must provide a reason for the change in the free text box (g) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (i) is clicked.  Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an adjacent “Changes updated successfully!” text will appear. 
 
 ![](https://drive.google.com/uc?id=1JEIAhs99Ukha_zYYJNWY4juDlGDQnvJK)
 
 
+## SAVING A PROVISIONAL INTERPRETATION
+
+Once a curator feels they have fully evaluated the variant they can select the tick box to change the Interpretation status to “Provisional”, but this will only be saved when the Save’ button (i) is clicked. 
+
+## SAVING AN APPROVED INTERPRETATION
+
+TBD
