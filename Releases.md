@@ -1,3 +1,9 @@
+# Release 18 (2018-04-##)
+## Added functionality and features
+
+Coming soon...
+
+
 # Release 17 (2018-03-23)
 ## Added functionality and features
 
