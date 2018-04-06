@@ -534,7 +534,7 @@ If the curator decides to select an alternative pathogenicity to the one calcula
 
 ## SAVING A PROVISIONAL INTERPRETATION
 
-Once a curator feels they have fully evaluated the variant they can select the tick box to change the Interpretation status to “Provisional”, but this will only be saved when the Save’ button (i) is clicked. 
+Once a curator feels they have fully evaluated the variant they can select the tick box to change the Interpretation status to “Provisional”.
 
 ## SAVING AN APPROVED INTERPRETATION
 
