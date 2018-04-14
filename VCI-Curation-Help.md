@@ -523,15 +523,18 @@ h.	Save – must be clicked to save a modification to the pathogenicity and/or a
 
 ![](https://drive.google.com/uc?id=1utMYT1Atdn6EqQWMcg6cfWRTWkV6K-nC)
 
-If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (e), however they must provide a reason for the change in the free text box (f) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (h) is clicked.  Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an adjacent “Changes updated successfully!” text will appear. 
-
-
+If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (e), however they must provide a reason for the change in the free text box (f) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (h) is clicked.
 
 
 ## SAVING A PROVISIONAL INTERPRETATION
 
-Coming soon...
+Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an adjacent “Changes updated successfully!” text will appear. 
+
 
 ## SAVING AN APPROVED INTERPRETATION
+
+Coming soon...
+
+## UPDATING AN INTERPRETATION
 
 Coming soon...
