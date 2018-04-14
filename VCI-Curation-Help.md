@@ -528,7 +528,7 @@ If the curator decides to select an alternative pathogenicity to the one calcula
 
 ## SAVING A PROVISIONAL INTERPRETATION
 
-Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an adjacent “Changes updated successfully!” text will appear. 
+Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an orange “Save Interpretation as Provisional” text will appear. If the 'Update' button is clicked then 
 
 
 ## SAVING AN APPROVED INTERPRETATION
