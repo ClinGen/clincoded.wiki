@@ -509,27 +509,23 @@ a.	Calculated Pathogenicity – the pathogenicity calculated based on all the ev
 
 b.	Modified Pathogenicity – the pathogenicity selected by the curator 
 
-c.	Provisional Interpretation Status – indicates the current status of the Interpretation
+c.	Disease – shows a disease where one has been associated with the variant
 
-d.	Disease – shows a disease where one has been associated with the variant
+d.	Mode of inheritance – shows inheritance type where one has been associated with the variant
 
-e.	Mode of inheritance – shows inheritance type where one has been associated with the variant
+e.	Modify Pathogenicity – pull-down which allows curator to select the pathogenicity
 
-f.	Modify Pathogenicity – pull-down which allows curator to select the pathogenicity
+f.	Explain reason(s) for change – allows curators to add free text to explain why they have selected an alternative pathogenicity to the one calculated
 
-g.	Explain reason(s) for change – allows curators to add free text to explain why they have selected an alternative pathogenicity to the one calculated
+g.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical significance 
 
-h.	Change status to “Provisional Interpretation” – this tick box allows curators to change the status of their Interpretation to “Provisional”
+h.	Save – must be clicked to save a modification to the pathogenicity and/or a change in the status of the Interpretation
 
-i.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical significance 
+![](https://drive.google.com/uc?id=1utMYT1Atdn6EqQWMcg6cfWRTWkV6K-nC)
 
-j.	Save – must be clicked to save a modification to the pathogenicity and/or a change in the status of the Interpretation
+If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (e), however they must provide a reason for the change in the free text box (f) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (h) is clicked.  Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an adjacent “Changes updated successfully!” text will appear. 
 
-![](https://drive.google.com/uc?id=104bap_y1_HBRk6QFsDIL0i4s_5Z7S5in)
 
-If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (f), however they must provide a reason for the change in the free text box (g) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (i) is clicked.  Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an adjacent “Changes updated successfully!” text will appear. 
-
-![](https://drive.google.com/uc?id=1JEIAhs99Ukha_zYYJNWY4juDlGDQnvJK)
 
 
 ## SAVING A PROVISIONAL INTERPRETATION
