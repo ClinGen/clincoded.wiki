@@ -61,6 +61,13 @@
 
 [**SAVING AN APPROVED INTERPRETATION**](#saving-an-approved-interpretation)
 
+[**UPDATING A PROVISIONAL OR APPROVED INTERPRETATION**](#updating-a-provisional-or-approved-interpretation)
+
+[**PROVISIONAL AND APPROVED INTERPRETATION HISTORY**](#provisional-and-approved-interpretation-history)
+
+[**INTERPRETATION STATUSES**](#interpretation-statuses)
+
+
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
 
@@ -597,8 +604,10 @@ Upon Saving a new Approved Interpretation it will appear at the top of the "Save
 
 ![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
 
+## UPDATING A PROVISIONAL OR APPROVED INTERPRETATION
+Coming soon...
 
-## UPDATING AN INTERPRETATION
+## PROVISIONAL AND APPROVED INTERPRETATION HISTORY
 
 Coming soon...
 
