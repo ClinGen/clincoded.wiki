@@ -528,7 +528,7 @@ If the curator decides to select an alternative pathogenicity to the one calcula
 
 ## SAVING A PROVISIONAL INTERPRETATION
 
-NOTE: Likely Pathogenic and Pathogenic Interpretations must have a disease associated with them in order to Save them as Provisional. If you Save an Evaluation Summary for a Likely Pathogenic or Pathogenic Interpretation with no associated disease then the interface will provide you with a warning message to advise you go back to your Interpretation to add a disease.
+NOTE: Likely Pathogenic and Pathogenic Interpretations must have a disease associated with them in order to Save them as Provisional. If you Save an Evaluation Summary for a Likely Pathogenic or Pathogenic Interpretation with no associated disease then the interface will provide you with a warning message to advise you to go back to your Interpretation to add a disease.
 
 ![](https://drive.google.com/uc?id=1CQFyAYqyw2s_e-waK83AD9Ix3AvQ7AzQ)
 
@@ -549,6 +549,12 @@ f.	Preview Provisional – must be clicked in order to initiate the process for 
 
 ![](https://drive.google.com/uc?id=1ddVXZ7oEqVCND04_IK3ikmfhhdHp6HH-)
 
+NOTE: Once an Interpretation has been Saved as Provisional this action cannot be undone, so when the Preview Provisional is clicked the Provisional panel enters a Preview mode and offers the curator three options:
+i) Cancel Provisional - this cancels the Saving as Provisional process
+ii) Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
+iii) Submit Provisional - this will permanently Save the current Interpretation as a Provisional Interpretation
+
+![](https://drive.google.com/uc?id=1ZNGjvxD3QZLbgD-frxhUVxDn9BBPxZsX)
 
 ## SAVING AN APPROVED INTERPRETATION
 
