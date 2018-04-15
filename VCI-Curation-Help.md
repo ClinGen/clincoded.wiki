@@ -61,7 +61,7 @@
 
 [**SAVING AN APPROVED INTERPRETATION**](#saving-an-approved-interpretation)
 
-[**UPDATING A PROVISIONAL OR APPROVED INTERPRETATION**](#updating-a-provisional-or-approved-interpretation)
+[**SAVING A NEW PROVISIONAL INTERPRETATION**](#saving-a-new-provisional-interpretation)
 
 [**PROVISIONAL AND APPROVED INTERPRETATION HISTORY**](#provisional-and-approved-interpretation-history)
 
@@ -604,12 +604,14 @@ Upon Saving a new Approved Interpretation it will appear at the top of the "Save
 
 ![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
 
-## UPDATING A PROVISIONAL OR APPROVED INTERPRETATION
-Coming soon...
+## SAVING A NEW PROVISIONAL INTERPRETATION
+Every time a curator updates an Interpretation (e.g. new evidence, new evaluations, etc.) they can choose to Save the updates by clicking the Save button in the Evaluation Summary. They will then be invited to Save that new Interpretation as Provisional. Upon Saving a New Provisional Interpretation then that will now be the new current Saved Provisional and will appear at the top of the "Saved Provisional and Approved Interpretation(s)" panel and be marked with a green flag.
 
-## PROVISIONAL AND APPROVED INTERPRETATION HISTORY
+XXXXXXXXX
 
-Coming soon...
+If there is already an Approved Interpretation when the New Provisional is Saved then it will appear above the Approved Interpretation in the "Saved Provisional and Approved Interpretation(s)" panel, and the interface will provide the option of Approving the New Provisional Interpretation by displaying the Approve Interpretation panel. 
+
+XXXXXXX
 
 ## INTERPRETATION STATUSES
 
