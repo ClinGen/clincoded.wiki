@@ -67,7 +67,7 @@
 
 [**INTERPRETATION SUMMARIES**](#interpretation-summaries)
 
-[**INTERPRETATION STATUSES**](#interpretation-statuses)
+[**PROVISIONAL/APPROVED STATUS**](#provisional-approved-status)
 
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
