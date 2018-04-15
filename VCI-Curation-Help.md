@@ -528,6 +528,10 @@ If the curator decides to select an alternative pathogenicity to the one calcula
 
 ## SAVING A PROVISIONAL INTERPRETATION
 
+NOTE: Likely Pathogenic and Pathogenic Interpretations must have a disease associated with them in order to Save them as Provisional. If you Save an Evaluation Summary for a Likely Pathogenic or Pathogenic Interpretation with no associated disease then the interface will provide you with a warning message to advise you go back to your Interpretation to add a disease.
+
+![](https://drive.google.com/uc?id=1CQFyAYqyw2s_e-waK83AD9Ix3AvQ7AzQ)
+
 Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Edit’ button and an orange “Save Interpretation as Provisional” text will appear. 
 
 a.	Edit button – clicking this will allow a curator to make further edits the Evaluation Summmary
