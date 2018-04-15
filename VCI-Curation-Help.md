@@ -543,7 +543,7 @@ e.	Additional Comments – optional field for capturing additional notes about t
 f.	Preview Provisional – must be clicked in order to initiate the process for Provisionally Saving the Interpretation
 
 
-![](https://drive.google.com/uc?id=1VeSjLrn-mhSFdUo58A3JsLMYuQru6n8v)
+![](https://drive.google.com/uc?id=1ddVXZ7oEqVCND04_IK3ikmfhhdHp6HH-)
 
 
 ## SAVING AN APPROVED INTERPRETATION
