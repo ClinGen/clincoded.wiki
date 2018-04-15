@@ -528,7 +528,22 @@ If the curator decides to select an alternative pathogenicity to the one calcula
 
 ## SAVING A PROVISIONAL INTERPRETATION
 
-Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Update’ button and an orange “Save Interpretation as Provisional” text will appear. If the 'Update' button is clicked then 
+Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Edit’ button and an orange “Save Interpretation as Provisional” text will appear. 
+
+a.	Edit button – clicking this will allow a curator to make further edits the Evaluation Summmary
+
+b.	ClinGen Affiliation – if the curator is curating as part of an Affiliation then this field will be auto-filled  
+
+c.	Provisional Classification entered by – upon Saving the Provisional Interpretation this field will auto-fill with the name of the curator
+
+d.	Date Reviewed – a curator can optionally enter a review date from the calendar. Note: Dates in the future should never be selected!
+
+e.	Additional Comments – optional field for capturing additional notes about the review process
+
+f.	Preview Provisional – must be clicked in order to initiate the process for Provisionally Saving the Interpretation
+
+
+![](https://drive.google.com/uc?id=1VeSjLrn-mhSFdUo58A3JsLMYuQru6n8v)
 
 
 ## SAVING AN APPROVED INTERPRETATION
