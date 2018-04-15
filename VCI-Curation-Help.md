@@ -556,7 +556,18 @@ iii) Submit Provisional - this will permanently Save the current Interpretation 
 
 ![](https://drive.google.com/uc?id=1ZNGjvxD3QZLbgD-frxhUVxDn9BBPxZsX)
 
+Upon Saving a new Provisional Interpretation it will appear at the top of the "Saved Provisional and Approved Interpretation(s)". The current Saved Provisional Interpretation will always be marked with a green flag.
+
+![](https://drive.google.com/uc?id=1yTbD7-rlcSom_43mRV6sjNYQkoNttXq5)
+
 ## SAVING AN APPROVED INTERPRETATION
+A current Saved Provisional Interpretation can be Approved by either:
+
+1) 
+![](https://drive.google.com/uc?id=186dAZ1iIunwVKDZe3eC0SqOsRJVeDW1m)
+
+2)
+![](https://drive.google.com/uc?id=1rU-vBBgVtkbeZaa8Iv6p60WfWfaygf5W)
 
 Coming soon...
 
