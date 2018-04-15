@@ -561,12 +561,10 @@ Upon Saving a new Provisional Interpretation it will appear at the top of the "S
 ![](https://drive.google.com/uc?id=1yTbD7-rlcSom_43mRV6sjNYQkoNttXq5)
 
 ## SAVING AN APPROVED INTERPRETATION
-A current Saved Provisional Interpretation can be Approved by either:
-
-1) 
+When a Provisional Interpretation is Saved then an orange "Approve Interpretation" panel will appear above the "Saved Provisional and Approved Interpretation(s)". This panel enables a curator to begin the process of Approving the current Saved Provisional Interpretation, i.e. the one marked with a green flag
 ![](https://drive.google.com/uc?id=186dAZ1iIunwVKDZe3eC0SqOsRJVeDW1m)
 
-2)
+If a curator navigates away from the Evaluation Summary page, then when they return they will still have the option of starting the Approval process for the current Saved Provisional Interpretation. To do so they should simply click on the orange "Approve this Provisional Interpretation" button found within the current Saved Provisional Interpretation.
 ![](https://drive.google.com/uc?id=1rU-vBBgVtkbeZaa8Iv6p60WfWfaygf5W)
 
 Coming soon...
