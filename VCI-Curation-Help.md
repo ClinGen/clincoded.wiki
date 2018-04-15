@@ -567,7 +567,40 @@ When a Provisional Interpretation is Saved then an orange "Approve Interpretatio
 If a curator navigates away from the Evaluation Summary page, then when they return they will still have the option of starting the Approval process for the current Saved Provisional Interpretation. To do so they should simply click on the orange "Approve this Provisional Interpretation" button found within the current Saved Provisional Interpretation.
 ![](https://drive.google.com/uc?id=1rU-vBBgVtkbeZaa8Iv6p60WfWfaygf5W)
 
-Coming soon...
+All Approvals are processed via the orange Approve Interpretation panel:
+
+![](https://drive.google.com/uc?id=1C1ARct6ZcRLMgoRf-bCeySO7zPNCzY_E)
+
+a.	ClinGen Affiliation – if the curator is curating as part of an Affiliation then this field will be auto-filled  
+
+b.	Entered by – upon Saving the Provisional Interpretation this field will auto-fill with the name of the curator
+
+c.	Approver - if no Approver(s) have been identified by an Affiliation then by default this field will contain the name of the Affiliation, however if Approver(s) have been identified then the name of an Approver who has agreed the Approval must be selected from a pull-down
+
+d.      Date Approved – a curator can optionally enter an approval date from the calendar. Note: Dates in the future should never be selected!
+
+e.	Additional Comments – optional field for capturing additional notes about the approval process
+
+f.	Preview Approval – must be clicked in order to initiate the process for Approving the Interpretation
+
+g.	Green flag – indicates the current Provisional Interpretation can that be Approved
+
+
+![](https://drive.google.com/uc?id=1ddVXZ7oEqVCND04_IK3ikmfhhdHp6HH-)
+
+NOTE: Once an Interpretation has been Saved as Approved this action cannot be undone, so when the Preview Approved button is clicked the Approval panel enters a Preview mode and offers the curator three options:
+i) Cancel Approval - this cancels the Saving as Provisional process
+ii) Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
+iii) Submit Provisional - this will permanently Save the current Interpretation as a Provisional Interpretation
+
+XXXXXXXXXX
+
+Upon Saving a new Approved Interpretation it will appear at the top of the "Saved Provisional and Approved Interpretation(s)". The current Saved Approved Interpretation will always be marked with a green flag.
+
+XXXXXXXXX
+
+
+
 
 ## UPDATING AN INTERPRETATION
 
