@@ -65,6 +65,8 @@
 
 [**PROVISIONAL AND APPROVED INTERPRETATION HISTORY**](#provisional-and-approved-interpretation-history)
 
+[**INTERPRETATION SUMMARIES**](#interpretation-summaries)
+
 [**INTERPRETATION STATUSES**](#interpretation-statuses)
 
 
@@ -616,6 +618,11 @@ Upon Saving a New Provisional Interpretation then that will now be the new curre
 If there is already an Approved Interpretation when the New Provisional is Saved then it will appear above the Approved Interpretation in the "Saved Provisional and Approved Interpretation(s)" panel, and the interface will provide the option of Approving the New Provisional Interpretation by displaying the Approve Interpretation panel. 
 
 ![](https://drive.google.com/uc?id=1nWa3Sdyqr9A8OwW1T1dZwURINok-ObuT)
+
+## INTERPRETATION SUMMARIES
+Upon saving all Provisional and Approved Interpretations a snapshot of their Evaluation Summary is also saved. A Summary is viewable for each Interpretation from the "Saved Provisional and Approved Interpretation(s)" on the Evaluation Summary page by clicking on the "View Provisional Summary" and "view Approved Summary" buttons. For archived Interpretations these buttons appear gray but they still link to the Summaries.
+
+![](https://drive.google.com/uc?id=)
 
 ## INTERPRETATION STATUSES
 
