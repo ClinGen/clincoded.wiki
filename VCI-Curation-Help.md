@@ -67,7 +67,7 @@
 
 [**INTERPRETATION SUMMARIES**](#interpretation-summaries)
 
-[**PROVISIONAL/APPROVED STATUS**](#provisional-approved-status)
+[**PROVISIONAL/APPROVED STATUSES**](#provisional-approved-statuses)
 
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
@@ -624,6 +624,6 @@ Upon saving all Provisional and Approved Interpretations a snapshot of their Eva
 
 ![](https://drive.google.com/uc?id=)
 
-## INTERPRETATION STATUSES
+## PROVISIONAL/APPROVED STATUSES
 
 Coming soon...
