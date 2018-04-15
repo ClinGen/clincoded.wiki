@@ -609,7 +609,7 @@ Every time a curator updates an Interpretation (e.g. new evidence, new evaluatio
 
 ![](https://drive.google.com/uc?id=1NZGJR1HELWh1W2R2nhJ83Dr2NBD8dpTj)
 
-Upon Saving a New Provisional Interpretation then that will now be the new current Saved Provisional and will appear at the top of the "Saved Provisional and Approved Interpretation(s)" panel and be marked with a green flag.
+Upon Saving a New Provisional Interpretation then that will now be the new current Saved Provisional and will appear at the top of the "Saved Provisional and Approved Interpretation(s)" panel and be marked with a green flag. The previous current saved Provisional Interpretation will now become archived, and its green flag will be replaced with a grey archive box.
 
 ![](https://drive.google.com/uc?id=1mKfzDLe61RHewBo1Ecyrn6UpcRl1c7pH)
 
