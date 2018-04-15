@@ -569,8 +569,6 @@ If a curator navigates away from the Evaluation Summary page, then when they ret
 
 All Approvals are processed via the orange Approve Interpretation panel:
 
-![](https://drive.google.com/uc?id=1C1ARct6ZcRLMgoRf-bCeySO7zPNCzY_E)
-
 a.	ClinGen Affiliation – if the curator is curating as part of an Affiliation then this field will be auto-filled  
 
 b.	Entered by – upon Saving the Provisional Interpretation this field will auto-fill with the name of the curator
@@ -586,20 +584,18 @@ f.	Preview Approval – must be clicked in order to initiate the process for App
 g.	Green flag – indicates the current Provisional Interpretation can that be Approved
 
 
-![](https://drive.google.com/uc?id=1ddVXZ7oEqVCND04_IK3ikmfhhdHp6HH-)
+![](https://drive.google.com/uc?id=1C1ARct6ZcRLMgoRf-bCeySO7zPNCzY_E)
 
 NOTE: Once an Interpretation has been Saved as Approved this action cannot be undone, so when the Preview Approved button is clicked the Approval panel enters a Preview mode and offers the curator three options:
-i) Cancel Approval - this cancels the Saving as Provisional process
+i) Cancel Approval - this cancels the Saving as Approved process
 ii) Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
-iii) Submit Provisional - this will permanently Save the current Interpretation as a Provisional Interpretation
+iii) Submit Approval - this will permanently Save the current Interpretation as an Approved Interpretation
 
-XXXXXXXXXX
+![](https://drive.google.com/uc?id=1GQw6Qj-mQoFcIXdPr_au_-aPibQz1mDj)
 
 Upon Saving a new Approved Interpretation it will appear at the top of the "Saved Provisional and Approved Interpretation(s)". The current Saved Approved Interpretation will always be marked with a green flag.
 
-XXXXXXXXX
-
-
+![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
 
 
 ## UPDATING AN INTERPRETATION
