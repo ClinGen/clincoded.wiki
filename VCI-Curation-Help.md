@@ -40,7 +40,7 @@
 1.	[Criteria placement & organization](#1-criteria-placement--organization)
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
 3.	[Steps for evaluating a criterion or criteria](#3-steps-for-evaluating-a-criterion-or-criteria)
-4.      [Criteria bar](#4-criteria-bar)
+4. [Criteria bar](#4-criteria-bar)
 
 
 [**CALCULATED PATHOGENICITY**](#calculated-pathogenicity)
