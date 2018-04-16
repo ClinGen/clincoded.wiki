@@ -889,12 +889,10 @@ To view the Classification Matrix click on the ‘View Classification Matrix’ 
 
  ![](https://drive.google.com/uc?id=1qD-FjhFMIAo_zuv7G98iU7iyWh3H_tyz)
 
-The resulting page contains two tables: 
+The top of the resulting page contains the Classification Matrix
 1.	Automated upper Calculated Classification Matrix (note: this matrix represents the saved evidence and scores at the time you clicked the “View Classification Matrix button) 
 
-2.	Beneath that is a Save Classification panel where you can save the Classification based on the data in the Matrix, either with the Calculated Classification value or with a Modified value
-
- ![](https://drive.google.com/uc?id=1NfSv4yXxzc8NYRioa8ZG8-O_B68qsn3O)
+ ![](https://drive.google.com/uc?id=1t502VA_3SNaDouAiPoOmJ4P5O_3aVqy9)
 
 ### 2. Classification Matrix Features
 
