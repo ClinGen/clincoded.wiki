@@ -54,6 +54,8 @@
 
 1. [Viewing an Evaluation Summary](#1-viewing-an-evaluation-summary)
 2. [Saving an Evaluation Summary](#2-saving-an-evaluation-summary)
+3. [In Progress/Provisional/Approved Labels](#3-in-progressprovisionalapproved-labels)
+4. [New Summary Label](#4-new-summary-label)
 
 **SAVING AS PROVISIONAL OR APPROVED**
 
@@ -61,11 +63,6 @@
 2. [Saving an Approved Interpretation](#2-saving-an-approved-interpretation)
 3. [Saving a New Provisional Interpretation](#3-saving-a-new-provisional-interpretation)
 4. [Interpretation Summaries](#4-interpretation-summaries)
-
-**KEY TO INTERPRETATION LABELS**
-
-1. [In Progress/Provisional/Approved Statuses](#1-In-progressprovisionalapproved-statuses)
-2. [New Summary Label](#2-new-summary-label)
 
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
@@ -533,7 +530,17 @@ h.	Save – must be clicked to save a modification to the pathogenicity and/or a
 
 ### 2. Saving an Evaluation Summary
 
-If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (e), however they must provide a reason for the change in the free text box (f) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (h) is clicked.
+If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (e), however they must provide a reason for the change in the free text box (f) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (h) is clicked. 
+
+Upon Saving the Evaluation Summary the status of the Interpretation will change to "In Progress". Interpretations labels are explained below.
+
+### 3. In Progress/Provisional/Approved Labels
+![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
+
+![](https://drive.google.com/uc?id=1wYAEa00-BHNB64KOE3FpQpxItatzIGjK)
+
+### 4. New Summary Label
+![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
 
 
 ## SAVING AS PROVISIONAL OR APPROVED
@@ -646,16 +653,6 @@ When printing an Interpretation Summary we recommend the following print setting
 
 You can also use your Print dialogue box to save your Interpretation as a PDF.
 
-
-## KEY TO INTERPRETATION LABELS
-
-### 1. In Progress/Provisional/Approved Statuses
-![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
-
-![](https://drive.google.com/uc?id=1wYAEa00-BHNB64KOE3FpQpxItatzIGjK)
-
-### 2. New Summary Label
-![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
 
 
 
