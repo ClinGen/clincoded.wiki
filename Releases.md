@@ -1,7 +1,11 @@
 # Release 18 (2018-04-##)
 ## Added functionality and features
 
-Coming soon...
+### Gene Curation Interface (GCI)
+* Expert Review and Approval
+
+### Variant Curation Interface (VCI)
+* Expert Review and Approval
 
 
 # Release 17 (2018-03-23)
