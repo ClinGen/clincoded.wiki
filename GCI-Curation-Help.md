@@ -960,8 +960,9 @@ For Segregation Evidence, the Total Points field additionally contains the LOD s
 ![](https://drive.google.com/uc?id=1cCaMrEat19QHdDuyxwI-KlZvi82Q4Q16)
  
 
+## SAVING & MODIFYING A CLASSIFICATION
 
-### 3. Modifying a Classification 
+### 1. Modifying a Classification 
 (see graphic below to visualize where each item listed below is found on the Save Classification panel)
 
 a.	Genetic Evidence Total assigned points.
@@ -980,16 +981,15 @@ g.	Curators can modify the Calculated Clinical Validity Classification by select
 
 h.	If the curator has modified the Classification then they are required to explain their reasoning here.
 
-j.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical validity. 
+i.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical validity. 
 
-k.	Last Saved Summary Classification (i.e. Classification value saved previously, before clicking “Save”)
+j.	Last Saved Summary Classification (i.e. Classification value saved previously, before clicking “Save”)
 
-l.	Timestamp when current Last Saved Summary Classification was saved.
+k.	Timestamp when current Last Saved Summary Classification was saved, if previously saved
 
- ![](https://drive.google.com/uc?id=15_2QMP3MM79o5EJ16K9OSW_tQxzPgNLf)
+ ![](https://drive.google.com/uc?id=1PvKQSRjkV2WrCBFbEqXT-pr_5NRhtH6f)
 
-
-### 4. Saving a Classification
+### 2. Saving a Classification
 
 Clicking the “Save” button at the bottom of the Save Classification table will save the Classification. The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
 
@@ -1042,8 +1042,6 @@ f.	Click here to View the Classification Matrix for the current evidence and its
 Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
 
  ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
-
-
 
 With every visit the four editable fields in the lower Save Classification table are available to be edited again (i.e. to change the modification based on any new Calculated Classification, update the reason(s) for change text, mark as provisional, and/or update the evidence summary text). Note: The Save button must be clicked to save any edits to the Current Classification value.
 
