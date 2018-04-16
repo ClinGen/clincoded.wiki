@@ -50,10 +50,6 @@
 2. [Free text option for Disease](#2-free-text-option-for-disease)
 3. [Interpretation with Mode of Inheritance](#3-interpretation-with-mode-of-inheritance)
 
-**KEY TO INTERPRETATION LABELS**
-
-1. [In Progress/Provisional/Approved Statuses](#1-In-progressprovisionalapproved-statuses)
-2. [New Summary Label](#2-new-summary-label)
 
 [**EVALUATION SUMMARY**](#evaluation-summary)
 
@@ -66,6 +62,11 @@
 [**PROVISIONAL AND APPROVED INTERPRETATION HISTORY**](#provisional-and-approved-interpretation-history)
 
 [**INTERPRETATION SUMMARIES**](#interpretation-summaries)
+
+**KEY TO INTERPRETATION LABELS**
+
+1. [In Progress/Provisional/Approved Statuses](#1-In-progressprovisionalapproved-statuses)
+2. [New Summary Label](#2-new-summary-label)
 
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
@@ -462,16 +463,6 @@ Now you will see the mode of inheritance term under the variant name in the gray
 
 ![](https://drive.google.com/uc?id=1OCv82faUBmP6Kqq6rTnDIWMoXUF5c-sn)
 
-## KEY TO INTERPRETATION LABELS
-
-### 1. In Progress/Provisional/Approved Statuses
-![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
-
-![](https://drive.google.com/uc?id=1wYAEa00-BHNB64KOE3FpQpxItatzIGjK)
-
-### 2. New Summary Label
-![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
-
 
 ## EVALUATION SUMMARY
 
@@ -651,6 +642,15 @@ You can also use your Print dialogue box to save your Interpretation as a PDF.
 
 
 
+## KEY TO INTERPRETATION LABELS
+
+### 1. In Progress/Provisional/Approved Statuses
+![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
+
+![](https://drive.google.com/uc?id=1wYAEa00-BHNB64KOE3FpQpxItatzIGjK)
+
+### 2. New Summary Label
+![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
 
 
 
