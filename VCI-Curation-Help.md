@@ -46,7 +46,6 @@
 
 [**CALCULATED PATHOGENICITY**](#calculated-pathogenicity)
 
-[**CURATION CHECKBOXES ON TAB PAGES**](#curation-checkboxes-on-tab-pages)
 
 **ADDING DISEASE & MODE OF INHERITANCE**
 
