@@ -34,11 +34,13 @@
 1.	[Evidence View](#1-evidence-view)
 2.	[Interpretation](#2-interpretation)
 3.	[Evaluation Summary/Provisional Interpretation](#3-evaluation-summaryprovisional-interpretation)
+4.      [Curation Checkboxes on Tab pages](#4-curation-checkboxes-on-tab-pages)
 
 **EVALUATING CRITERIA**	
 1.	[Criteria placement & organization](#1-criteria-placement--organization)
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
 3.	[Steps for evaluating a criterion or criteria](#3-steps-for-evaluating-a-criterion-or-criteria)
+
 
 [**CRITERIA BAR**](#criteria-bar)
 
@@ -274,6 +276,7 @@ Once you have selected a variant, there are currently 3 major modes:
 1.	Evidence View (see previous section)
 2.	Interpretation
 3.	Interpretation with Disease Association
+4.      Curation 
 
 
 
@@ -322,6 +325,17 @@ e.	“View Summary” button to view a Summary of all the evaluations
 
 ### 3. Evaluation Summary/Provisional Interpretation
 (Please see Evaluation Summary/Provisional Interpretation Section) 
+
+### 4. Curation Checkboxes on Tab Pages
+If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
+
+![](https://drive.google.com/uc?id=1sghS9nxjyt8gM-V5PsK4LxZgMKIVnM5j)
+
+
+This checkbox will remain regardless of which tab you are on in the interface and can be unchecked as well:
+
+![](https://drive.google.com/uc?id=1OtnI8ZX_0SIVLgtpDWJI0-vWIuYXg3As)
+
 
 
 ## EVALUATING CRITERIA 
@@ -399,18 +413,6 @@ The Calculated Pathogenicity outcomes are as follows:
 6.	Uncertain significance – conflicting evidence: there is enough evidence to meet the above (1-4), but some of it is conflicting
 
 
-## CURATION CHECKBOXES ON TAB PAGES
-
-If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
-
-![](https://drive.google.com/uc?id=1sghS9nxjyt8gM-V5PsK4LxZgMKIVnM5j)
-
-
-This checkbox will remain regardless of which tab you are on in the interface and can be unchecked as well:
-
-![](https://drive.google.com/uc?id=1OtnI8ZX_0SIVLgtpDWJI0-vWIuYXg3As)
-
-
 ## ADDING DISEASE & MODE OF INHERITANCE
 
 ### 1. Interpretation with Disease Association
