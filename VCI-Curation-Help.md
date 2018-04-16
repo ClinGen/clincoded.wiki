@@ -626,6 +626,10 @@ A Summary snapshot will contain a Summary table at the top with information abou
 
 ![](https://drive.google.com/uc?id=1bOFAedOoiQxxEnR4dpnL_KuAgI74AdEK)
 
+You can print an Interpretation Summary by using the Print PDF button in the footer.
+
+![](https://drive.google.com/uc?id=1Eg1PeMfokMienlrfBlYlLdGA_DlBk0TC)
+
 When printing an Interpretation Summary we recommend the following print settings: 
 
 •	"Landscape" for layout
@@ -638,7 +642,6 @@ When printing an Interpretation Summary we recommend the following print setting
 
 You can also use your Print dialogue box to save your Interpretation as a PDF.
 
-![](https://drive.google.com/uc?id=1Eg1PeMfokMienlrfBlYlLdGA_DlBk0TC)
 
 
 ## PROVISIONAL/APPROVED STATUSES
