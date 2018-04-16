@@ -622,7 +622,24 @@ If there is already an Approved Interpretation when the New Provisional is Saved
 ## INTERPRETATION SUMMARIES
 Upon saving all Provisional and Approved Interpretations a snapshot of their Evaluation Summary is also saved. A Summary is viewable for each Interpretation from the "Saved Provisional and Approved Interpretation(s)" on the Evaluation Summary page by clicking on the "View Provisional Summary" and "view Approved Summary" buttons. For archived Interpretations these buttons appear gray but they still link to the Summaries.
 
-![](https://drive.google.com/uc?id=)
+A Summary snapshot will contain a Summary table at the top with information about the Interpretation, followed below by the Evidence Summary, and finally the criteria tables underneath.
+
+![](https://drive.google.com/uc?id=1bOFAedOoiQxxEnR4dpnL_KuAgI74AdEK)
+
+When printing an Interpretation Summary we recommend the following print settings: 
+
+•	"Landscape" for layout
+
+•	50% for Scale
+
+•	"Minimum" for Margins
+
+•	Select "Background graphics"
+
+You can also use your Print dialogue box to save your Interpretation as a PDF.
+
+![](https://drive.google.com/uc?id=1Eg1PeMfokMienlrfBlYlLdGA_DlBk0TC)
+
 
 ## PROVISIONAL/APPROVED STATUSES
 
