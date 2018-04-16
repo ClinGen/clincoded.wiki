@@ -962,7 +962,7 @@ For Segregation Evidence, the Total Points field additionally contains the LOD s
 
 
 ### 3. Modifying a Classification 
-(see graphic on next page to see where each item, below, is found on the Save Classification panel)
+(see graphic below to visualize where each item listed below is found on the Save Classification panel)
 
 a.	Genetic Evidence Total assigned points.
 
@@ -979,8 +979,6 @@ f.	Contradictory Evidence. If a Proband or Experimental evidence has been scored
 g.	Curators can modify the Calculated Clinical Validity Classification by selecting an alternative Classification from the pull-down options.
 
 h.	If the curator has modified the Classification then they are required to explain their reasoning here.
-
-i.	Change status to “Provisional Classification” – this tick box allows curators to change the status of their Classification to “Provisional”.
 
 j.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical validity. 
 
