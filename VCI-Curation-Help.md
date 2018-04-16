@@ -33,7 +33,7 @@
 **OVERALL WORKFLOW**
 1.	[Evidence View](#1-evidence-view)
 2.	[Interpretation](#2-interpretation)
-3.	[Evaluation Summary/Provisional Interpretation](#3-evaluation-summaryprovisional-interpretation)
+3.      [Evaluation Summary/Provisional Interpretation](#3-evaluation-summaryprovisional-interpretation)
 4.      [Curation Checkboxes on Tab pages](#4-curation-checkboxes-on-tab-pages)
 
 **EVALUATING CRITERIA**	
