@@ -40,9 +40,8 @@
 1.	[Criteria placement & organization](#1-criteria-placement--organization)
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
 3.	[Steps for evaluating a criterion or criteria](#3-steps-for-evaluating-a-criterion-or-criteria)
+4.      [Criteria bar](#4-criteria-bar)
 
-
-[**CRITERIA BAR**](#criteria-bar)
 
 [**CALCULATED PATHOGENICITY**](#calculated-pathogenicity)
 
@@ -380,7 +379,7 @@ Note: When 2 (or more) criteria are opposites or cannot otherwise be “Met” a
 
 ![](https://drive.google.com/uc?id=1lf3Tuv79AbiQ6WKrXi2jf8kl7yqEE7it)
 
-## CRITERIA BAR
+### 4. Criteria Bar:
 
 As you Save your evaluations, you will notice that the Criteria bar will indicate which criteria have been “Met” (solid color background with white criteria code), “Not Met” (grey background with colored criteria code), or remain “Not Evaluated” (white background with colored criteria code).
 
