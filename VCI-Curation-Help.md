@@ -41,9 +41,7 @@
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
 3.	[Steps for evaluating a criterion or criteria](#3-steps-for-evaluating-a-criterion-or-criteria)
 4. [Criteria bar](#4-criteria-bar)
-
-
-[**CALCULATED PATHOGENICITY**](#calculated-pathogenicity)
+5. [Calculated Pathogenicity](#5-calculated-pathogenicity)
 
 
 **ADDING DISEASE & MODE OF INHERITANCE**
@@ -385,8 +383,7 @@ As you Save your evaluations, you will notice that the Criteria bar will indicat
 
 ![](https://drive.google.com/uc?id=1_lZzdIxqf9dQxpc1fg0II5USdRvgg0M7)
 
-
-## CALCULATED PATHOGENICITY
+### 5. Calculated Pathogenicity:
 
 As you Save your evaluation, you will notice the Progress bar will indicate the number of criteria met according to the strength of the evaluation and whether they are Benign or Pathogenic.  Additionally, it will automatically calculate the Pathogenicity each time you Save or update an evaluation:
 
