@@ -627,3 +627,7 @@ Upon saving all Provisional and Approved Interpretations a snapshot of their Eva
 ## PROVISIONAL/APPROVED STATUSES
 
 ![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
+
+![](https://drive.google.com/uc?id=1wYAEa00-BHNB64KOE3FpQpxItatzIGjK)
+
+![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
