@@ -1102,6 +1102,11 @@ The option to save as Provisional appears after saving a Summary Classification.
 * **Provisional**: Curator has marked the Classification as ready for review
 * **Approved**: Provisional Classification has been reviewed and approved by a previously designated Approver
 
+This diagram, for reference in reviewing the sections below, illustrates the possible approval process workflows:
+   
+   ![](https://drive.google.com/uc?id=17iTUR0BwN3_4txrBIZDj9CtSAT2fQSsT)
+
+https://drive.google.com/a/stanford.edu/file/d/17iTUR0BwN3_4txrBIZDj9CtSAT2fQSsT/view?usp=sharing
 
 ### 2. Saving as Provisional
 
