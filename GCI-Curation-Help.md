@@ -17,10 +17,10 @@
 4. [Login Troubleshooting](#4-login-troubleshooting)
 
 **AFFILIATIONS**
-1.	[What is an Affiliation?](#1-what-is-an-affiliation)
-2.	[Select Affiliation](#2-select-affiliation)
-3.	[Change Affiliation](#3-change-affiliation)
-4.	[Affiliation Management](#4-affiliation-management)
+1. [What is an Affiliation?](#1-what-is-an-affiliation)
+2. [Select Affiliation](#2-select-affiliation)
+3. [Change Affiliation](#3-change-affiliation)
+4. [Affiliation Management](#4-affiliation-management)
 
 **GENERAL NAVIGATION**
 1. [Dashboard View](#1-dashboard-view)
