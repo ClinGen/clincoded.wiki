@@ -1099,7 +1099,7 @@ You can also use your Print dialogue box to save your classification as a PDF.
 
 The option to save as Provisional appears after saving a Summary Classification.  The option to save as Approved appears after saving a Classification as Provisional.
 
-* **Provisional**: Curator has marked the Classification as ready for review
+* **Provisional**: Curator has marked the Classification as complete and ready for review
 * **Approved**: Provisional Classification has been reviewed and approved by a previously designated Approver
 
 This diagram, for reference in reviewing the sections below, illustrates the possible approval process workflows:
