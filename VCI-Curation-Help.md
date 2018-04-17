@@ -54,7 +54,7 @@
 1. [Viewing an Evaluation Summary](#1-viewing-an-evaluation-summary)
 
 **SAVING AN EVALUATION SUMMARY**
-1. [What is a Saved Summary?](#1-what-is-a-saved-summary)
+1. [When to Save a Summary](#1-when-to-save-a-summary)
 2. [Saving a Summary](#2-saving-a-summary)
 
 **SAVING AS PROVISIONAL AND APPROVED**
@@ -528,14 +528,14 @@ h.	Save – must be clicked to save a modification to the pathogenicity and/or a
 
 ![](https://drive.google.com/uc?id=1utMYT1Atdn6EqQWMcg6cfWRTWkV6K-nC)
 
-## SAVING AN EVALUATION SUMMARY
-### 1. What is a Saved Summary?
-
 If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (e), however they must provide a reason for the change in the free text box (f) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (h) is clicked. 
 
-Upon Saving the Evaluation Summary the status of the Interpretation will change to "In Progress". Interpretations labels are explained below.
+## SAVING AN EVALUATION SUMMARY
+### 1. When to Save a Summary
+Every time a curator clicks the Save button in an Evaluation Summary then they have the option of making a Provisional Interpretation based on the evidence/evaluations at that time. If a curator updates evidence and/or evaluations then they will need to re-click the Save button if they wish to make a Provisional based on their new edits. 
 
 ### 2. Saving a Summary
+The first time an Evaluation Summary is Saved the status of the Interpretation will change to "In Progress". Interpretations labels are explained below.
 
 ### 3. In Progress/Provisional/Approved Labels
 ![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
