@@ -1039,10 +1039,11 @@ Every time a curator visits the Classification Matrix (regardless as to whether 
 
 **Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
+
 ## EVIDENCE SUMMARY
 
 ### 1. Evidence Summary Header:
-Upon saving a Classification, you have the option of viewing the summary of the evidence for this Classification by clicking on the “Evidence Summary” button at the bottom of the page.
+Upon saving a Classification, you have the option of viewing the summary of the evidence for this Classification by clicking on the “Evidence Summary” button at the bottom of the page.  This represents the evidence and any modifications that were just saved.
 
  ![](https://drive.google.com/uc?id=13RJXhl_c_tK-D0JygxaEBMAwG3h3K8wA)
 
@@ -1100,19 +1101,22 @@ The option to save as Provisional appears after saving a Summary Classification.
 * **Provisional**: Curator has marked the Classification as ready for review
 * **Approved**: Provisional Classification has been reviewed and approved by the appropriate Approver
 
+
 ### 2. Saving as Provisional
 
 After saving a Classification, the option to Save it as a Provisional will appear (see bottom panel of figure below):
 
    ![](https://drive.google.com/uc?id=12W_JA-y5PJGpgPIHh0gqiOTkf9tgQOJI)
 
-If the curator is curating as part of an Affiliation, this will automatically show.  The curator who is saving the Classification as Provisional will be printed out upon submitting the form.  The curator can add the date reviewed for Provisional Classification as well as additional comments pertaining to this review process.
+If the curator is curating as part of an Affiliation, this will be printed out "automatically."  The curator who is saving the Classification as Provisional will be printed out upon submitting the form.  The curator can add the date reviewed for Provisional Classification as well as additional comments pertaining to this review process.  The timestamp of the submission will be saved and equivalent to the time at which the Provisional Classification is saved (note: this could be different from the Date of Review).
 
 Upon clicking "Preview Provisional" (a Preview step is required as Provisional Classifications cannot be edited -- new Provisional Classifications can be made), 3 options will appear:
+
 
 1. Cancel Provisional: resets all Provisional fields
 2. Edit Provisional: allows you to edit the information entered (date, additional comments)
 3. Submit Provisional: saves Provisional Classification -- once saved, no edits can be made, but the Evidence Summary for the Provisional Classification can always be viewed.  If a second Provisional Classification is made, the first one will be archived, and its Evidence Summary will remain viewable (see below)
+
 
    ![](https://drive.google.com/uc?id=1bcuaoGjErrxN9HqvGhDA9itT8ZZfyhMH)
 
