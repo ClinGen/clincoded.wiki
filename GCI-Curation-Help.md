@@ -1024,7 +1024,7 @@ e.	View the Evidence Summary for this saved Classification for the Gene:Disease 
 
    ![](https://drive.google.com/uc?id=1bjK2a-3g1UD7LAoUsjZbGvyyNYawaG_K)
 
-Once you have saved a Summary Classification, you will see it highlighted in the header:
+Once you have saved a Summary Classification, you will see it highlighted in the header; the Classification becomes "In Progress" and a "New Saved Summary" tag appears:
 
    ![](https://drive.google.com/uc?id=1xKl7F9i2zT-md4HHgTc0iwJvStLiOYOH)
 
@@ -1110,9 +1110,9 @@ If the curator is curating as part of an Affiliation, this will automatically sh
 
 Upon clicking "Preview Provisional" (a Preview step is required as Provisional Classifications cannot be edited -- new Provisional Classifications can be made), 3 options will appear:
 
-* Cancel Provisional: resets all Provisional fields
-* Edit Provisional: allows you to edit the information entered (date, additional comments)
-* Submit Provisional: saves Provisional Classification -- once saved, no edits can be made, but the Evidence Summary for the Provisional Classification can always be viewed.  If a second Provisional Classification is made, the first one will be archived, and its Evidence Summary will remain viewable (see below)
+1. Cancel Provisional: resets all Provisional fields
+2. Edit Provisional: allows you to edit the information entered (date, additional comments)
+3. Submit Provisional: saves Provisional Classification -- once saved, no edits can be made, but the Evidence Summary for the Provisional Classification can always be viewed.  If a second Provisional Classification is made, the first one will be archived, and its Evidence Summary will remain viewable (see below)
 
    ![](https://drive.google.com/uc?id=1bcuaoGjErrxN9HqvGhDA9itT8ZZfyhMH)
 
