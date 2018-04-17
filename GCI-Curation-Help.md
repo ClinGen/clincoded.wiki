@@ -1097,14 +1097,24 @@ You can also use your Print dialogue box to save your classification as a PDF.
 
 The option to save as Provisional appears after saving a Summary Classification.  The option to save as Approved appears after saving a Classification as Provisional.
 
-* Provisional: Curator has marked the Classification as ready for review
-* Approved: Provisional Classification has been reviewed and approved by the appropriate Approver
+* **Provisional**: Curator has marked the Classification as ready for review
+* **Approved**: Provisional Classification has been reviewed and approved by the appropriate Approver
 
 ### 2. Saving as Provisional
 
-After saving a Classification, the option to Save it as a Provisional will appear:
+After saving a Classification, the option to Save it as a Provisional will appear (see bottom panel of figure below):
 
-![](https://drive.google.com/uc?id=12W_JA-y5PJGpgPIHh0gqiOTkf9tgQOJI)
+   ![](https://drive.google.com/uc?id=12W_JA-y5PJGpgPIHh0gqiOTkf9tgQOJI)
+
+If the curator is curating as part of an Affiliation, this will automatically show.  The curator who is saving the Classification as Provisional will be printed out upon submitting the form.  The curator can add the date reviewed for Provisional Classification as well as additional comments pertaining to this review process.
+
+Upon clicking "Preview Provisional" (a Preview step is required as Provisional Classifications cannot be edited -- new Provisional Classifications can be made), 3 options will appear:
+
+* Cancel Provisional: resets all Provisional fields
+* Edit Provisional: allows you to edit the information entered (date, additional comments)
+* Submit Provisional: saves Provisional Classification -- once saved, no edits can be made, but the Evidence Summary for the Provisional Classification can always be viewed.  If a second Provisional Classification is made, the first one will be archived, and its Evidence Summary will remain viewable (see below)
+
+   ![](https://drive.google.com/uc?id=1bcuaoGjErrxN9HqvGhDA9itT8ZZfyhMH)
 
 When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
 
