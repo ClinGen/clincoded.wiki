@@ -56,9 +56,8 @@
 
 **SAVING & MODIFYING A CLASSIFICATION**
 1. [Modifying a Classification](#1-modifying-a-classification)
-2. [Saving a Classification](#2-saving-a-classification)
-3. [Revisiting the Classification Matrix](#3-revisiting-the-classification-matrix)
-
+2. [Revisiting the Classification Matrix](#3-revisiting-the-classification-matrix)
+3. [Saving a Classification](#2-saving-a-classification)
 
 **EVIDENCE SUMMARY**
 1. [Evidence Summary Header](#1-evidence-summary-header)
@@ -996,7 +995,13 @@ k.	Timestamp when current Last Saved Summary Classification was saved, if previo
 
  ![](https://drive.google.com/uc?id=1nQs8MPJmUEy4D_0A83RdkBTwa5PaVSDG)
 
-### 2. Saving a Classification
+### 2. Revisiting the Classification Matrix
+
+Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
+
+ ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
+
+### 3. Saving a Classification
 
 Clicking the “Save” button at the bottom of the Save Classification table will save the Classification (see above figure). The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
 
@@ -1014,22 +1019,13 @@ e.	View the Evidence Summary for this saved Classification for the Gene:Disease 
 
   ![](https://drive.google.com/uc?id=1bjK2a-3g1UD7LAoUsjZbGvyyNYawaG_K)
 
-**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
-
-### 3. Revisiting the Classification Matrix
-
-Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
-
- ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
-
-With every visit the four editable fields in the lower Save Classification table are available to be edited again (i.e. to change the modification based on any new Calculated Classification, update the reason(s) for change text, mark as provisional, and/or update the evidence summary text). Note: The Save button must be clicked to save any edits to the Current Classification value.
-
-![](https://drive.google.com/uc?id=1EkDmJvN8ejkUS0SxxoRmtujpxaqbH0zf)
+With every visit to the "View Classification Matrix" page, the four editable fields in the Modify/Save Classification table are available to be edited again (i.e. you may update the modification based on any new Calculated Classification, update the reason(s) for change text, and/or update the evidence summary text). **Note: The Save button must be clicked to save any edits to the Current Classification value.**
 
 If the new calculated Total Points now suggests a calculated Classification that is the same as a Modification saved on the last visit, then that Modification will be reset to “No Modification” and there will be a red warning message to explain this.
 
- 
-![](https://drive.google.com/uc?id=1d7sOGEttG84pdG2iSiKC12N-e_HkfZtW)
+**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
+
+
 
 **Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
