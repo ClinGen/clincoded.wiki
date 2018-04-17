@@ -1120,7 +1120,13 @@ Upon clicking "Preview Provisional" (a Preview step is required as Provisional C
 
    ![](https://drive.google.com/uc?id=1bcuaoGjErrxN9HqvGhDA9itT8ZZfyhMH)
 
-When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
+When a curator saves a new Provisional Classification, they will see an entry for it, with the ability to "View Saved Provisional" as well as an Approval box appear.  
+
+   ![](https://drive.google.com/uc?id=1thAOXeOCa46MJZI5QsRg3SZUN5PIH85n)
+
+On the banner underneath the header of each page in the GCI, you will also see the Provisional tag appear; if you are on the Record Curation Central page, you will also see "[View/Approve Current Provisional]" -- you can click on this to get back to the Approval form shown above.
+
+   ![](https://drive.google.com/uc?id=1nXVQ2v7QrzwwyLn22KHGrE2inguEwfed)
 
 a.	Name of Curator who saved the Classification.
 
