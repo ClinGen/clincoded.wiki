@@ -534,8 +534,8 @@ If the curator decides to select an alternative pathogenicity to the one calcula
 ## SAVING AN EVALUATION SUMMARY
 ### 1. When to Save a Summary
 You will need to Save the Evaluation Summary:
-i. if you want to Save any any edits made to the "Modify Pathogenicity", "Explain reason(s) for change", and/or "Evidence Summary" fields
-ii. if you want the option of making a Provisional Interpretation based on the current evidence/evaluations
+1. if you want to Save any any edits made to the "Modify Pathogenicity", "Explain reason(s) for change", and/or "Evidence Summary" fields
+2. if you want the option of making a Provisional Interpretation based on the current evidence/evaluations
 
 Every time a curator updates evidence and/or evaluations they will need to re-click the Save button if they wish to make a Provisional based on their new Interpretation. 
 
@@ -577,9 +577,9 @@ f.	Preview Provisional – must be clicked in order to initiate the process for 
 ![](https://drive.google.com/uc?id=1ddVXZ7oEqVCND04_IK3ikmfhhdHp6HH-)
 
 NOTE: Once an Interpretation has been Saved as Provisional this action cannot be undone, so when the Preview Provisional is clicked the Provisional panel enters a Preview mode and offers the curator three options:
-i) Cancel Provisional - this cancels the Saving as Provisional process
-ii) Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
-iii) Submit Provisional - this will permanently Save the current Interpretation as a Provisional Interpretation
+1. Cancel Provisional - this cancels the Saving as Provisional process
+2. Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
+3. Submit Provisional - this will permanently Save the current Interpretation as a Provisional Interpretation
 
 ![](https://drive.google.com/uc?id=1ZNGjvxD3QZLbgD-frxhUVxDn9BBPxZsX)
 
@@ -623,9 +623,9 @@ g.	Green flag – indicates the current Provisional Interpretation can that be A
 ![](https://drive.google.com/uc?id=1C1ARct6ZcRLMgoRf-bCeySO7zPNCzY_E)
 
 NOTE: Once an Interpretation has been Saved as Approved this action cannot be undone, so when the Preview Approved button is clicked the Approval panel enters a Preview mode and offers the curator three options:
-i) Cancel Approval - this cancels the Saving as Approved process
-ii) Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
-iii) Submit Approval - this will permanently Save the current Interpretation as an Approved Interpretation
+1. Cancel Approval - this cancels the Saving as Approved process
+2. Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
+3. Submit Approval - this will permanently Save the current Interpretation as an Approved Interpretation
 
 ![](https://drive.google.com/uc?id=1GQw6Qj-mQoFcIXdPr_au_-aPibQz1mDj)
 
