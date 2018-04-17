@@ -54,10 +54,10 @@
 2. [Classification Matrix Features](#2-classification-matrix-features)
 
 
-**SAVING & MODIFYING A CLASSIFICATION**
+**SAVING & MODIFYING A SUMMARY CLASSIFICATION**
 1. [Modifying a Classification](#1-modifying-a-classification)
 2. [Revisiting the Classification Matrix](#2-revisiting-the-classification-matrix)
-3. [Saving a Classification](#3-saving-a-classification)
+3. [Saving a Summary Classification](#3-saving-a-summary-classification)
 
 **EVIDENCE SUMMARY**
 1. [Evidence Summary Header](#1-evidence-summary-header)
@@ -966,7 +966,9 @@ For Segregation Evidence, the Total Points field additionally contains the LOD s
 ![](https://drive.google.com/uc?id=1cCaMrEat19QHdDuyxwI-KlZvi82Q4Q16)
  
 
-## SAVING & MODIFYING A CLASSIFICATION
+## SAVING & MODIFYING A SUMMARY CLASSIFICATION
+
+_Note: Modifying and then saving a Classification in the panel just below the Classification Matrix will NOT mark it as Provisional or Approved, but will bring up the option to save it as Provisional_.
 
 ### 1. Modifying a Classification 
 (see graphic below to visualize where each item listed below is found on the Save Classification panel)
@@ -1003,9 +1005,9 @@ Every time a curator visits the Classification Matrix (regardless as to whether 
 
 **Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
-### 3. Saving a Classification
+### 3. Saving a Summary Classification
 
-Clicking the “Save” button at the bottom of the Save Classification table will save the Classification (see above figure). The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
+Clicking the “Save” button at the bottom of the Save Classification table will save the Classification (see above figure). The Calculated Classification will be saved by default as the Classification, unless a modification has been selected. _Note: Saving a Classification at this step is NOT marking it as Provisional or Approved, but will bring up the option to save it as Provisional (see section below on saving as Provisional and Approved)_.
 
 Upon saving the bottom of the page will be updated to a View only option to reflect the saved options.  Check that everything looks correct
 
@@ -1019,13 +1021,22 @@ d.	Option to unlock the Save Classification section for re-editing (i.e. to chan
 
 e.	View the Evidence Summary for this saved Classification for the Gene:Disease record.
 
-  ![](https://drive.google.com/uc?id=1bjK2a-3g1UD7LAoUsjZbGvyyNYawaG_K)
+   ![](https://drive.google.com/uc?id=1bjK2a-3g1UD7LAoUsjZbGvyyNYawaG_K)
 
-With every visit to the "View Classification Matrix" page, the four editable fields in the Modify/Save Classification table are available to be edited again (i.e. you may update the modification based on any new Calculated Classification, update the reason(s) for change text, and/or update the evidence summary text). **Note: The Save button must be clicked to save any edits to the Current Classification value.**
+Once you have saved a Summary Classification, you will see it highlighted in the header:
+
+   ![](https://drive.google.com/uc?id=1xKl7F9i2zT-md4HHgTc0iwJvStLiOYOH)
+
+With every visit to the "View Classification Matrix" page, the three editable fields in the Modify/Save Classification table are available to be edited again (i.e. you may update the modification based on any new Calculated Classification, update the reason(s) for change text, and/or update the evidence summary text). **Note: The Save button must be clicked to save any edits to the current Summary Classification value.**
 
 If the new calculated Total Points now suggests a calculated Classification that is the same as a Modification saved on the last visit, then that Modification will be reset to “No Modification” and there will be a red warning message to explain this.
 
+After saving a Classification, the option to Save it as a Provisional will appear:
+
+   ![](https://drive.google.com/uc?id=12W_JA-y5PJGpgPIHh0gqiOTkf9tgQOJI)
+
 **Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
+
 
 ## EVIDENCE SUMMARY
 
@@ -1037,12 +1048,12 @@ Upon saving a Classification, you have the option of viewing the summary of the 
 
 The Evidence Summary will pop up as a new tab or window.  Be sure to close it when you are finished.  There is a close button at the top of the page as well as the bottom, just so you do not get confused the next time you generate an Evidence Summary:
 
-![](https://drive.google.com/uc?id=1O5pDipKsXnPXGg1wgvrPhOn7CWOODLDf)
+   ![](https://drive.google.com/uc?id=1O5pDipKsXnPXGg1wgvrPhOn7CWOODLDf)
  
 
 The Evidence Summary table header contains a summary of information about the saved Classification:
  
-![](https://drive.google.com/uc?id=1Dmu3YhhcU042mzPN66UzWBOKDBdhR8Re)
+   ![](https://drive.google.com/uc?id=1Dmu3YhhcU042mzPN66UzWBOKDBdhR8Re)
 
 ### 2. Evidence Summary tables
 
@@ -1080,9 +1091,19 @@ When printing this view, we recommend the following print settings:
 You can also use your Print dialogue box to save your classification as a PDF.
 
 ## SAVING AS PROVISIONAL AND APPROVED
+
 ### 1. What do Provisional and Approved Mean?
 
+The option to save as Provisional appears after saving a Summary Classification.  The option to save as Approved appears after saving a Classification as Provisional.
+
+* Provisional: Curator has marked the Classification as ready for review
+* Approved: Provisional Classification has been reviewed and approved by the appropriate Approver
+
 ### 2. Saving as Provisional
+
+After saving a Classification, the option to Save it as a Provisional will appear:
+
+![](https://drive.google.com/uc?id=12W_JA-y5PJGpgPIHh0gqiOTkf9tgQOJI)
 
 When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
 
