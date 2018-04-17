@@ -1182,8 +1182,9 @@ If this new saved Summary Classification (with or without modification) is saved
 
 The New provisional button will appear in the header alongside the Approved button to indicate a new Provisional Classification has been made since the Approved one:
 
-   ![](https://drive.google.com/uc?id=1xeZGohaUEh8e31MwRhH5wjONF1GBnWKm)
+   ![](https://drive.google.com/uc?id=1ezM6PnhQTw_RY-UzuVUjea3REy6wsMr8)
 
+If on the Record Curation Central page, you will also see the ability to view the Evidence Summary for your current Approved Classification or to View or Approve the Current Provisional (New Provisional).
 
  
 
