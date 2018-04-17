@@ -542,7 +542,9 @@ The first time an Evaluation Summary is Saved the status of the Interpretation w
 ![](https://drive.google.com/uc?id=1WYyG6gWB5AQQY8c9bsY7w58fiHFoWWX_)
 
 ### 3. New Saved Summary Label
-![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
+Every time the Save button is clicked in the Evaluation Summary the ‘Interpretation Last Edited’ is appended with a "New Saved Summary" label
+ 
+![](https://drive.google.com/uc?id=1677ub8BzfSjH4vNsdIzebScfOzlKhJYD)
 
 
 ## SAVING AS PROVISIONAL AND APPROVED
