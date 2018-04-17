@@ -1136,7 +1136,6 @@ Note: If changes are required following review of a Provisional Classification p
 3. Save new Summary Classification
 4. Create new Provisional -- this new one will become the current Provisional and the previous Provisional will become archived
 
-![](https://drive.google.com/uc?id=1iZmurhwUdAX18APtGBD2r1rSdrNli4Pl)
 
 ### 3. Saving as Approved
 
@@ -1147,22 +1146,25 @@ When your Saved Provisional is ready to be Approved, you can Approve the Current
 Note that, if certain people have been designated to be an "Approver," their names will appear in the pull-down and this will be a required field.
 
 Approved Preview GCI
-https://drive.google.com/a/stanford.edu/file/d/1dvQJUtq2x9vujmQ9i-01JD8NQY-JJV9L/view?usp=sharing
+   ![](https://drive.google.com/uc?id=1dvQJUtq2x9vujmQ9i-01JD8NQY-JJV9L)
 
 Prov and Approved
-https://drive.google.com/a/stanford.edu/file/d/1c_nanDHefD9bjMldWo7ekZlLONh89v9r/view?usp=sharing
+   ![](https://drive.google.com/uc?id=1c_nanDHefD9bjMldWo7ekZlLONh89v9r)
+
 
 Approved in header
-https://drive.google.com/a/stanford.edu/file/d/1fMiHapoVbMxn3IZ7lM2pNFI8KLbRUFvg/view?usp=sharing
+   ![](https://drive.google.com/uc?id=1fMiHapoVbMxn3IZ7lM2pNFI8KLbRUFvg)
 
 Approved saved summary
-https://drive.google.com/a/stanford.edu/file/d/1hhj9UtiGmnWkZ0NGErYvGWZcZEPv5olB/view?usp=sharing
+   ![](https://drive.google.com/uc?id=1hhj9UtiGmnWkZ0NGErYvGWZcZEPv5olB)
 
 New provisional saved
-https://drive.google.com/a/stanford.edu/file/d/1ynM9Zv1WdtBVkg7TKHSG73Wipodu1h1n/view?usp=sharing
+   ![](https://drive.google.com/uc?id=1ynM9Zv1WdtBVkg7TKHSG73Wipodu1h1n)
+
 
 New provisional header
-https://drive.google.com/a/stanford.edu/file/d/1xeZGohaUEh8e31MwRhH5wjONF1GBnWKm/view?usp=sharing
+   ![](https://drive.google.com/uc?id=1xeZGohaUEh8e31MwRhH5wjONF1GBnWKm)
+
 ### 4. Creating New Provisional and Approved Classification
 
 
