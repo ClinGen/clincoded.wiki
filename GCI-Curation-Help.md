@@ -56,7 +56,7 @@
 
 **SAVING & MODIFYING A CLASSIFICATION**
 1. [Modifying a Classification](#1-modifying-a-classification)
-5. [Saving a Classification as Provisional](#5-saving-a-classification-as-provisional)
+2. [Saving a Classification](#2-saving-a-classification)
 6. [Revisiting the Classification Matrix](#6-revisiting-the-classification-matrix)
 
 
@@ -987,14 +987,11 @@ j.	Last Saved Summary Classification (i.e. Classification value saved previously
 
 k.	Timestamp when current Last Saved Summary Classification was saved, if previously saved
 
- ![](https://drive.google.com/uc?id=1PvKQSRjkV2WrCBFbEqXT-pr_5NRhtH6f)
+ ![](https://drive.google.com/uc?id=1nQs8MPJmUEy4D_0A83RdkBTwa5PaVSDG)
 
 ### 2. Saving a Classification
 
-Clicking the “Save” button at the bottom of the Save Classification table will save the Classification. The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
-
-![](https://drive.google.com/uc?id=1haOgcZYVUO2kESi5vSsdtd4cpBh91OyA)
-
+Clicking the “Save” button at the bottom of the Save Classification table will save the Classification (see above figure). The Calculated Classification will be saved by default as the Classification, unless a modification has been selected.
 
 Upon saving the bottom of the page will be updated to a View only option to reflect the saved options.  Check that everything looks correct
 
