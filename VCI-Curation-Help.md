@@ -553,6 +553,11 @@ Every time the Save button is clicked in the Evaluation Summary the ‘Interpret
 
 ### 1. What do Provisional and Approved mean?
 
+#### Provisional - An Interpretation can be Saved as Provisional when all the desired evidence has been added and evaluated and it is considered to be complete. Provisional Interpretations created by Affiliations are ready for their expert review. In future, it is intended that when an Interpretation is Saved as Provisional that it will be viewable by all other users (there will be an opt out) but this feature is not yet in place.
+
+#### Approved - A Provisional Interpretation can be Saved as Approved. Curators working as part of an Affiliation should ensure that the Provisional Interpretation has passed their expert review process before opting to Approve it. Some Affiliations may also require that an Approver must sign off on a Provisional Interpretation before it can be Approved, and if this is the case then the Approver must be selected from the pull-down during the Approval process. Users working independently can choose to Approve their Interpretations whenever they wish. Coming soon, when an Interpretation has been Approved then users will be able to submit it to ClinVar, but this feature is not yet available.
+
+
 ### 2. Saving a Provisional Interpretation
 
 NOTE: Likely Pathogenic and Pathogenic Interpretations must have a disease associated with them in order to Save them as Provisional. If you Save an Evaluation Summary for a Likely Pathogenic or Pathogenic Interpretation with no associated disease then the interface will provide you with a warning message to advise you to go back to your Interpretation to add a disease.
