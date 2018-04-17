@@ -1120,7 +1120,7 @@ Upon clicking "Preview Provisional" (a Preview step is required as Provisional C
 
    ![](https://drive.google.com/uc?id=1bcuaoGjErrxN9HqvGhDA9itT8ZZfyhMH)
 
-When a curator saves a new Provisional Classification, they will see an entry for it, with the ability to "View Saved Provisional" as well as an Approval box appear.  
+When a curator saves a new Provisional Classification, they will see an entry for it, with the ability to "View Provisional Summary" as well as an Approval box appear above.  Clicking on the "View Provisional Summary" button will show you the Evidence Summary for your saved Provisional Classification.  Note: This Provisional Classification cannot be edited, but it can always be viewed, even if a new Provisional Classification is saved.
 
    ![](https://drive.google.com/uc?id=1thAOXeOCa46MJZI5QsRg3SZUN5PIH85n)
 
@@ -1128,21 +1128,21 @@ On the banner underneath the header of each page in the GCI, you will also see t
 
    ![](https://drive.google.com/uc?id=14XTxJHSPvVPAcIFj630-TqlKnQi8gi0q)
 
-a.	Name of Curator who saved the Classification.
+Note: If changes are required following review of a Provisional Classification prior to approval, please follow the following steps:
 
-b.	Last Saved status for the Classification.
-
-c.	Calculated Total points (plus Classification, including consideration of “Replication over time), based on current saved Classification.
-
-d.	Modified Classification, based on a saved modification to classification.
-
-e.	Timestamp when current Last Saved Summary Classification was saved.
-
-f.	Click here to View the Classification Matrix for the current evidence and its scores
+1. Add evidence
+2. View Classification Matrix
+3. Save new Summary Classification
+4. Create new Provisional -- this new one will become the current Provisional and the previous Provisional will become archived
 
 ![](https://drive.google.com/uc?id=1iZmurhwUdAX18APtGBD2r1rSdrNli4Pl)
 
 ### 3. Saving as Approved
+
+When your Saved Provisional is ready to be Approved, you can Approve the Current Saved Provisional by clicking on the "[View/Approve Current Provisional]" link from the Record Curation Central page (or Approve it directly after saving the Provisional.  Fill in the forms, much as was done when saving the Provisional:
+
+   ![](https://drive.google.com/uc?id=1Vf58z_z_LiNfE_nqISoPRhHhqNY9wukf)
+
 
 ### 4. Creating New Provisional and Approved Classification
 
