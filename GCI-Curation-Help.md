@@ -1164,7 +1164,7 @@ Once a Classification has been Approved, this tag will appear in the header
    ![](https://drive.google.com/uc?id=1fMiHapoVbMxn3IZ7lM2pNFI8KLbRUFvg)
 
 
-### 4. Creating New Provisional and Approved Classification
+### 4. Creating New Provisional and Approved Classifications
 
 Once either a Provisional or Approved Classification has been saved, a curator can still adjust evaluations or add new evidence and evaluate that evidence to create a New Saved Summary and then a new Provisional and Approved, if desired.  
 
