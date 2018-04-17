@@ -57,13 +57,20 @@
 **SAVING & MODIFYING A CLASSIFICATION**
 1. [Modifying a Classification](#1-modifying-a-classification)
 2. [Saving a Classification](#2-saving-a-classification)
-6. [Revisiting the Classification Matrix](#6-revisiting-the-classification-matrix)
+3. [Revisiting the Classification Matrix](#3-revisiting-the classification-matrix)
 
 
 **EVIDENCE SUMMARY**
 1. [Evidence Summary Header](#1-evidence-summary-header)
 2. [Evidence Summary Tables](#2-evidence-summary-tables)
 3. [Printing Evidence Summary & Saving as PDF](#3-printing-evidence-summary--saving-as-pdf)
+
+
+**SAVING AS PROVISIONAL AND APPROVED**
+1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean?)
+2. [Saving as Provisional](#2-saving-as-provisional)
+3. [Saving as Approved](#3-saving-as-approved)
+4. [Creating New Provisional and Approved Classifications](#4-creating-new-provisional-and-approved-classifications)
 
 ## OVERVIEW OF CURATION
 
@@ -1007,34 +1014,9 @@ e.	View the Evidence Summary for this saved Classification for the Gene:Disease 
 
   ![](https://drive.google.com/uc?id=1bjK2a-3g1UD7LAoUsjZbGvyyNYawaG_K)
 
+**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
-### 5. Saving a Classification as Provisional
-
-If the “Provisional Classification” checkbox was checked before saving…
- ![](https://drive.google.com/uc?id=1NNiIqr3sCXPsmSgXKyxQAZC3E9zX63T_)
-
-… then upon saving the Classification will be saved as “Provisional”
- ![](https://drive.google.com/uc?id=1BiFSJ0DA2_idJUCCSpYjA4-S3juUsl-w)
-
-
-When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
-
-a.	Name of Curator who saved the Classification.
-
-b.	Last Saved status for the Classification.
-
-c.	Calculated Total points (plus Classification, including consideration of “Replication over time), based on current saved Classification.
-
-d.	Modified Classification, based on a saved modification to classification.
-
-e.	Timestamp when current Last Saved Summary Classification was saved.
-
-f.	Click here to View the Classification Matrix for the current evidence and its scores
-
-![](https://drive.google.com/uc?id=1iZmurhwUdAX18APtGBD2r1rSdrNli4Pl)
-
-
-### 6. Revisiting the Classification Matrix
+### 3. Revisiting the Classification Matrix
 
 Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
 
@@ -1049,8 +1031,9 @@ If the new calculated Total Points now suggests a calculated Classification that
  
 ![](https://drive.google.com/uc?id=1d7sOGEttG84pdG2iSiKC12N-e_HkfZtW)
 
+**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
- 
+
 ## EVIDENCE SUMMARY
 
 ### 1. Evidence Summary Header:
@@ -1102,6 +1085,36 @@ When printing this view, we recommend the following print settings:
 •	Select "Background graphics"
 
 You can also use your Print dialogue box to save your classification as a PDF.
+
+## SAVING AS PROVISIONAL AND APPROVED
+### 1. What do Provisional and Approved Mean?
+
+### 2. Saving as Provisional
+
+When a curator saves a new Provisional Classification it will now appear in the banner under the header on each page (see b below).
+
+a.	Name of Curator who saved the Classification.
+
+b.	Last Saved status for the Classification.
+
+c.	Calculated Total points (plus Classification, including consideration of “Replication over time), based on current saved Classification.
+
+d.	Modified Classification, based on a saved modification to classification.
+
+e.	Timestamp when current Last Saved Summary Classification was saved.
+
+f.	Click here to View the Classification Matrix for the current evidence and its scores
+
+![](https://drive.google.com/uc?id=1iZmurhwUdAX18APtGBD2r1rSdrNli4Pl)
+
+### 3. Saving as Approved
+
+### 4. Creating New Provisional and Approved Classification
+
+
+
+
+ 
 
 
 
