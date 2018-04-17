@@ -59,6 +59,7 @@
 2. [Revisiting the Classification Matrix](#2-revisiting-the-classification-matrix)
 3. [Saving a Summary Classification](#3-saving-a-summary-classification)
 
+
 **EVIDENCE SUMMARY**
 1. [Evidence Summary Header](#1-evidence-summary-header)
 2. [Evidence Summary Tables](#2-evidence-summary-tables)
@@ -66,7 +67,7 @@
 
 
 **SAVING AS PROVISIONAL AND APPROVED**
-1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean?)
+1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean)
 2. [Saving as Provisional](#2-saving-as-provisional)
 3. [Saving as Approved](#3-saving-as-approved)
 4. [Creating New Provisional and Approved Classifications](#4-creating-new-provisional-and-approved-classifications)
