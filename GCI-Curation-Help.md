@@ -1126,7 +1126,7 @@ When a curator saves a new Provisional Classification, they will see an entry fo
 
 On the banner underneath the header of each page in the GCI, you will also see the Provisional tag appear; if you are on the Record Curation Central page, you will also see "[View/Approve Current Provisional]" -- you can click on this to get back to the Approval form shown above.
 
-   ![](https://drive.google.com/uc?id=1nXVQ2v7QrzwwyLn22KHGrE2inguEwfed)
+   ![](https://drive.google.com/uc?id=14XTxJHSPvVPAcIFj630-TqlKnQi8gi0q)
 
 a.	Name of Curator who saved the Classification.
 
