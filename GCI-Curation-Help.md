@@ -56,8 +56,8 @@
 
 **SAVING & MODIFYING A SUMMARY CLASSIFICATION**
 1. [Modifying a Classification](#1-modifying-a-classification)
-2. [Revisiting the Classification Matrix](#2-revisiting-the-classification-matrix)
-3. [Saving a Summary Classification](#3-saving-a-summary-classification)
+2. [Saving a Summary Classification](#2-saving-a-summary-classification)
+3. [Revisiting the Classification Matrix](#3-revisiting-the-classification-matrix)
 
 
 **EVIDENCE SUMMARY**
@@ -998,15 +998,8 @@ k.	Timestamp when current Last Saved Summary Classification was saved, if previo
 
  ![](https://drive.google.com/uc?id=1nQs8MPJmUEy4D_0A83RdkBTwa5PaVSDG)
 
-### 2. Revisiting the Classification Matrix
 
-Every time a curator visits the Classification Matrix (regardless as to whether a Classification has previously been saved, or saved as Provisional or Approved), all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.  
-
- ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
-
-**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
-
-### 3. Saving a Summary Classification
+### 2. Saving a Summary Classification
 
 Clicking the “Save” button at the bottom of the Save Classification table will save the Classification (see above figure). The Calculated Classification will be saved by default as the Classification, unless a modification has been selected. _Note: Saving a Classification at this step is NOT marking it as Provisional or Approved, but will bring up the option to save it as Provisional (see section below on saving as Provisional and Approved)_.
 
@@ -1038,6 +1031,13 @@ After saving a Classification, the option to Save it as a Provisional will appea
 
 **Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
+### 3. Revisiting the Classification Matrix
+
+Every time a curator visits the Classification Matrix (regardless as to whether a Classification has previously been saved, or saved as Provisional or Approved), all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.  
+
+ ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
+
+**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
 ## EVIDENCE SUMMARY
 
