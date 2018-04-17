@@ -1106,7 +1106,6 @@ This diagram, for reference in reviewing the sections below, illustrates the pos
    
    ![](https://drive.google.com/uc?id=17iTUR0BwN3_4txrBIZDj9CtSAT2fQSsT)
 
-https://drive.google.com/a/stanford.edu/file/d/17iTUR0BwN3_4txrBIZDj9CtSAT2fQSsT/view?usp=sharing
 
 ### 2. Saving as Provisional
 
