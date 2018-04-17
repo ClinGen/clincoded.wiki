@@ -56,8 +56,8 @@
 
 **SAVING & MODIFYING A CLASSIFICATION**
 1. [Modifying a Classification](#1-modifying-a-classification)
-2. [Revisiting the Classification Matrix](#3-revisiting-the-classification-matrix)
-3. [Saving a Classification](#2-saving-a-classification)
+2. [Revisiting the Classification Matrix](#2-revisiting-the-classification-matrix)
+3. [Saving a Classification](#3-saving-a-classification)
 
 **EVIDENCE SUMMARY**
 1. [Evidence Summary Header](#1-evidence-summary-header)
