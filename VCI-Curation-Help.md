@@ -640,6 +640,8 @@ If there is already an Approved Interpretation when a new Provisional is Saved t
 ### 5. Interpretation Summaries
 Upon saving all Provisional and Approved Interpretations a snapshot of their Evaluation Summary is also saved. A Summary is viewable for each Interpretation from the "Saved Provisional and Approved Interpretation(s)" on the Evaluation Summary page by clicking on the "View Provisional Summary" and "View Approved Summary" buttons. For archived Interpretations these buttons appear gray but they still link to the Summaries.
 
+![](https://drive.google.com/uc?id=1uoBv1oYr7YtkK0QEmVAOGPeRlUjw6Ho6)
+
 A Summary snapshot will contain a Summary table at the top with information about the Interpretation, followed below by the Evidence Summary, and finally the criteria tables underneath.
 
 ![](https://drive.google.com/uc?id=1bOFAedOoiQxxEnR4dpnL_KuAgI74AdEK)
