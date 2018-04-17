@@ -55,9 +55,8 @@
 
 **SAVING AN EVALUATION SUMMARY**
 1. [When to Save a Summary](#1-when-to-save-a-summary)
-2. [Saving a Summary](#2-saving-a-summary)
-3. [In Progress Status](#3-in-progress-status)
-4. [New Saved Summary Label](#4-new-saved-summary-label)
+2. [In Progress Status](#2-in-progress-status)
+3. [New Saved Summary Label](#3-new-saved-summary-label)
 
 **SAVING AS PROVISIONAL AND APPROVED**
 1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean)
@@ -538,13 +537,11 @@ You will need to Save the Evaluation Summary if you have made any edits to the "
 
 Every time a curator clicks the Save button in an Evaluation Summary then they have the option of making a Provisional Interpretation based on the evidence/evaluations at that time. Every time a curator updates evidence and/or evaluations they will need to re-click the Save button if they wish to make a Provisional based on their new Interpretation. 
 
-### 2. Saving a Summary
-The first time an Evaluation Summary is Saved the status of the Interpretation will change to "In Progress". Interpretations labels are explained below.
+### 2. In Progress Status
+The first time an Evaluation Summary is Saved the status of the Interpretation will change to "In Progress". 
+![](https://drive.google.com/uc?id=1WYyG6gWB5AQQY8c9bsY7w58fiHFoWWX_)
 
-### 3. In Progress Status
-![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
-
-### 4. New Saved Summary Label
+### 3. New Saved Summary Label
 ![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
 
 
