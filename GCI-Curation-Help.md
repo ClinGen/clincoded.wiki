@@ -997,9 +997,11 @@ k.	Timestamp when current Last Saved Summary Classification was saved, if previo
 
 ### 2. Revisiting the Classification Matrix
 
-Every time a curator visits the Classification Matrix all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.
+Every time a curator visits the Classification Matrix (regardless as to whether a Classification has previously been saved, or saved as Provisional or Approved), all the scores in the upper Calculated Classification table are recalculated based on the current set of saved evidence and associated saved scores. You will see a yellow box below that table that explains this.  
 
  ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
+
+**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
 
 ### 3. Saving a Classification
 
@@ -1024,11 +1026,6 @@ With every visit to the "View Classification Matrix" page, the four editable fie
 If the new calculated Total Points now suggests a calculated Classification that is the same as a Modification saved on the last visit, then that Modification will be reset to “No Modification” and there will be a red warning message to explain this.
 
 **Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
-
-
-
-**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
-
 
 ## EVIDENCE SUMMARY
 
