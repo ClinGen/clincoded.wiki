@@ -1163,12 +1163,16 @@ Once a Classification has been Approved, this tag will appear in the header
 
    ![](https://drive.google.com/uc?id=1fMiHapoVbMxn3IZ7lM2pNFI8KLbRUFvg)
 
+
+### 4. Creating New Provisional and Approved Classification
+
+Once either a Provisional or Approved Classification has been saved, a curator can still adjust evaluations or add new evidence and evaluate that evidence to create a New Saved Summary and then a new Provisional and Approved, if desired.  
+
+While new saved Summary Classifications will replace previous Summary Classifications, new Provisional and Approved Classifications will NOT replace/override their previous Provisional or Approved Classifications -- all previous Provisional and Approved Classifications will be archived, and their summaries viewable at any time via the "View Provisional Summary" and "View Approved Summary" buttons.
+
 If new evaluations are made following Approval and a new Summary Classification is saved, the "New Saved Summary" button will also appear in the header
 
    ![](https://drive.google.com/uc?id=1hhj9UtiGmnWkZ0NGErYvGWZcZEPv5olB)
-
-
-### 4. Creating New Provisional and Approved Classification
 
 
 New provisional saved
