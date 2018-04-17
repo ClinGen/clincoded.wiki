@@ -51,18 +51,18 @@
 3. [Interpretation with Mode of Inheritance](#3-interpretation-with-mode-of-inheritance)
 
 **EVALUATION SUMMARY**
-
 1. [Viewing an Evaluation Summary](#1-viewing-an-evaluation-summary)
-2. [Saving an Evaluation Summary](#2-saving-an-evaluation-summary)
-3. [In Progress/Provisional/Approved Labels](#3-in-progressprovisionalapproved-labels)
-4. [New Summary Label](#4-new-summary-label)
 
-**SAVING AS PROVISIONAL OR APPROVED**
+**SAVING AN EVALUATION SUMMARY**
+1. [What is a Saved Summary?](#1-what-is-a-saved-summary)
+2. [Saving a Summary](#2-saving-a-summary)
 
-1. [Saving a Provisional Interpretation](#1-saving-a-provisional-interpretation)
-2. [Saving an Approved Interpretation](#2-saving-an-approved-interpretation)
-3. [Saving a New Provisional Interpretation](#3-saving-a-new-provisional-interpretation)
-4. [Interpretation Summaries](#4-interpretation-summaries)
+**SAVING AS PROVISIONAL AND APPROVED**
+1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean)
+2. [Saving a Provisional Interpretation](#2-saving-a-provisional-interpretation)
+3. [Saving an Approved Interpretation](#3-saving-an-approved-interpretation)
+4. [Saving a New Provisional Interpretation](#4-saving-a-new-provisional-interpretation)
+5. [Interpretation Summaries](#5-interpretation-summaries)
 
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
@@ -528,11 +528,14 @@ h.	Save – must be clicked to save a modification to the pathogenicity and/or a
 
 ![](https://drive.google.com/uc?id=1utMYT1Atdn6EqQWMcg6cfWRTWkV6K-nC)
 
-### 2. Saving an Evaluation Summary
+## SAVING AN EVALUATION SUMMARY
+### 1. What is a Saved Summary?
 
 If the curator decides to select an alternative pathogenicity to the one calculated, they can do so by selecting an alternative option from the “Modify Pathogenicity” pull-down (e), however they must provide a reason for the change in the free text box (f) provided. The ‘Modified Pathogenicity’ (b) will only change to the new modified pathogenicity when the Save’ button (h) is clicked. 
 
 Upon Saving the Evaluation Summary the status of the Interpretation will change to "In Progress". Interpretations labels are explained below.
+
+### 2. Saving a Summary
 
 ### 3. In Progress/Provisional/Approved Labels
 ![](https://drive.google.com/uc?id=1PQTBnMplLkIF9P2fmMeC2ECS7hZguSP4)
@@ -543,9 +546,11 @@ Upon Saving the Evaluation Summary the status of the Interpretation will change 
 ![](https://drive.google.com/uc?id=1k9IJzWwewgfiSu7Z1jSAOT5eiN4ZirVC)
 
 
-## SAVING AS PROVISIONAL OR APPROVED
+## SAVING AS PROVISIONAL AND APPROVED
 
-### 1. Saving a Provisional Interpretation
+### 1. What do Provisional and Approved mean?
+
+### 2. Saving a Provisional Interpretation
 
 NOTE: Likely Pathogenic and Pathogenic Interpretations must have a disease associated with them in order to Save them as Provisional. If you Save an Evaluation Summary for a Likely Pathogenic or Pathogenic Interpretation with no associated disease then the interface will provide you with a warning message to advise you to go back to your Interpretation to add a disease.
 
@@ -579,7 +584,7 @@ Upon Saving a new Provisional Interpretation it will appear at the top of the "S
 
 ![](https://drive.google.com/uc?id=1yTbD7-rlcSom_43mRV6sjNYQkoNttXq5)
 
-### 2. Saving an Approved Interpretation
+### 3. Saving an Approved Interpretation
 
 When a Provisional Interpretation is Saved then an orange "Approve Interpretation" panel will appear above the "Saved Provisional and Approved Interpretation(s)". This panel enables a curator to begin the process of Approving the current Saved Provisional Interpretation, i.e. the one marked with a green flag
 ![](https://drive.google.com/uc?id=186dAZ1iIunwVKDZe3eC0SqOsRJVeDW1m)
@@ -617,7 +622,7 @@ Upon Saving a new Approved Interpretation it will appear at the top of the "Save
 
 ![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
 
-### 3. Saving a New Provisional Interpretation
+### 4. Saving a New Provisional Interpretation
 Every time a curator updates an Interpretation (e.g. new evidence, new evaluations, etc.) they can choose to Save the updates by clicking the Save button in the Evaluation Summary. They will then be invited to Save that new Interpretation as Provisional. 
 
 ![](https://drive.google.com/uc?id=1NZGJR1HELWh1W2R2nhJ83Dr2NBD8dpTj)
@@ -630,7 +635,7 @@ If there is already an Approved Interpretation when the New Provisional is Saved
 
 ![](https://drive.google.com/uc?id=1nWa3Sdyqr9A8OwW1T1dZwURINok-ObuT)
 
-### 4. Interpretation Summaries
+### 5. Interpretation Summaries
 Upon saving all Provisional and Approved Interpretations a snapshot of their Evaluation Summary is also saved. A Summary is viewable for each Interpretation from the "Saved Provisional and Approved Interpretation(s)" on the Evaluation Summary page by clicking on the "View Provisional Summary" and "view Approved Summary" buttons. For archived Interpretations these buttons appear gray but they still link to the Summaries.
 
 A Summary snapshot will contain a Summary table at the top with information about the Interpretation, followed below by the Evidence Summary, and finally the criteria tables underneath.
