@@ -532,7 +532,9 @@ If the curator decides to select an alternative pathogenicity to the one calcula
 
 ## SAVING AN EVALUATION SUMMARY
 ### 1. When to Save a Summary
-Every time a curator clicks the Save button in an Evaluation Summary then they have the option of making a Provisional Interpretation based on the evidence/evaluations at that time. If a curator updates evidence and/or evaluations then they will need to re-click the Save button if they wish to make a Provisional based on their new edits. 
+You will need to Save the Evaluation Summary if you have made any edits to the "Modify Pathogenicity", "Explain reason(s) for change", and/or "Evidence Summary" fields.
+
+Every time a curator clicks the Save button in an Evaluation Summary then they have the option of making a Provisional Interpretation based on the evidence/evaluations at that time. Every time a curator updates evidence and/or evaluations they will need to re-click the Save button if they wish to make a Provisional based on their new Interpretation. 
 
 ### 2. Saving a Summary
 The first time an Evaluation Summary is Saved the status of the Interpretation will change to "In Progress". Interpretations labels are explained below.
