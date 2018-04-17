@@ -1175,11 +1175,13 @@ If new evaluations are made following Approval and a new Summary Classification 
    ![](https://drive.google.com/uc?id=1hhj9UtiGmnWkZ0NGErYvGWZcZEPv5olB)
 
 
-New provisional saved
+If this new saved Summary Classification (with or without modification) is saved as Provisional and an Approved Classification already exists, the new Provisional Classification will appear at the top with a green flag to mark it as the current Provisional Classification:
+
    ![](https://drive.google.com/uc?id=1ynM9Zv1WdtBVkg7TKHSG73Wipodu1h1n)
 
 
-New provisional header
+The New provisional button will appear in the header alongside the Approved button to indicate a new Provisional Classification has been made since the Approved one:
+
    ![](https://drive.google.com/uc?id=1xeZGohaUEh8e31MwRhH5wjONF1GBnWKm)
 
 
