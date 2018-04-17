@@ -584,6 +584,14 @@ Upon Saving a new Provisional Interpretation it will appear at the top of the "S
 
 ![](https://drive.google.com/uc?id=1yTbD7-rlcSom_43mRV6sjNYQkoNttXq5)
 
+Every time a curator updates an Interpretation (e.g. new evidence, new evaluations, etc.) they can choose to Save the updates by clicking the Save button in the Evaluation Summary. They will then be invited to Save that new Interpretation as Provisional. 
+
+![](https://drive.google.com/uc?id=1NZGJR1HELWh1W2R2nhJ83Dr2NBD8dpTj)
+
+Upon Saving a New Provisional Interpretation then that will now be the new current Saved Provisional and will appear at the top of the "Saved Provisional and Approved Interpretation(s)" panel and be marked with a green flag. The previous current saved Provisional Interpretation will now become archived, and its green flag will be replaced with a grey archive box.
+
+![](https://drive.google.com/uc?id=1mKfzDLe61RHewBo1Ecyrn6UpcRl1c7pH)
+
 ### 3. Saving an Approved Interpretation
 
 When a Provisional Interpretation is Saved then an orange "Approve Interpretation" panel will appear above the "Saved Provisional and Approved Interpretation(s)". This panel enables a curator to begin the process of Approving the current Saved Provisional Interpretation, i.e. the one marked with a green flag
@@ -623,15 +631,7 @@ Upon Saving a new Approved Interpretation it will appear at the top of the "Save
 ![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
 
 ### 4. Saving a New Provisional Interpretation
-Every time a curator updates an Interpretation (e.g. new evidence, new evaluations, etc.) they can choose to Save the updates by clicking the Save button in the Evaluation Summary. They will then be invited to Save that new Interpretation as Provisional. 
-
-![](https://drive.google.com/uc?id=1NZGJR1HELWh1W2R2nhJ83Dr2NBD8dpTj)
-
-Upon Saving a New Provisional Interpretation then that will now be the new current Saved Provisional and will appear at the top of the "Saved Provisional and Approved Interpretation(s)" panel and be marked with a green flag. The previous current saved Provisional Interpretation will now become archived, and its green flag will be replaced with a grey archive box.
-
-![](https://drive.google.com/uc?id=1mKfzDLe61RHewBo1Ecyrn6UpcRl1c7pH)
-
-If there is already an Approved Interpretation when the New Provisional is Saved then it will appear above the Approved Interpretation in the "Saved Provisional and Approved Interpretation(s)" panel, and the interface will provide the option of Approving the New Provisional Interpretation by displaying the Approve Interpretation panel. 
+If there is already an Approved Interpretation when a new Provisional is Saved then it will appear above the Approved Interpretation in the "Saved Provisional and Approved Interpretation(s)" panel, and the interface will provide the option of Approving the New Provisional Interpretation by displaying the Approve Interpretation panel. 
 
 ![](https://drive.google.com/uc?id=1nWa3Sdyqr9A8OwW1T1dZwURINok-ObuT)
 
