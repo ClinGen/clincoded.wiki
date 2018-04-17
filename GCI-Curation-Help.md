@@ -1145,18 +1145,31 @@ When your Saved Provisional is ready to be Approved, you can Approve the Current
 
 Note that, if certain people have been designated to be an "Approver," their names will appear in the pull-down and this will be a required field.
 
-Approved Preview GCI
+Once you select "Preview Approval," you will be able to see the information (date, approver, additional comments) for the Approval and then, as for saving a Provisional, pick one of the 3 options:
+
+1. Cancel Approval: resets all Approval fields
+2. Edit Approval: allows you to edit the information entered (date, approver, additional comments)
+3. Submit Approval: saves Approved Classification -- once saved, no edits can be made, but the Evidence Summary for the Approved Classification can always be viewed.  If a second Approved Classification is made, the first one will be archived, and its Evidence Summary will remain viewable (see below)
+
+
    ![](https://drive.google.com/uc?id=1dvQJUtq2x9vujmQ9i-01JD8NQY-JJV9L)
 
-Prov and Approved
+Once an Approved Classification is submitted, it will appear directly above the current saved Provisional (both will be marked with green flags).  You will be able to see the Approved Classification at any time by clicking on the "View Approved Summary" button.  Note: This Approved Classification cannot be edited, but it can always be viewed, even if a new Approved Classification is saved and it becomes archived.
+
    ![](https://drive.google.com/uc?id=1c_nanDHefD9bjMldWo7ekZlLONh89v9r)
 
 
-Approved in header
+Once a Classification has been Approved, this tag will appear in the header
+
    ![](https://drive.google.com/uc?id=1fMiHapoVbMxn3IZ7lM2pNFI8KLbRUFvg)
 
-Approved saved summary
+If new evaluations are made following Approval and a new Summary Classification is saved, the "New Saved Summary" button will also appear in the header
+
    ![](https://drive.google.com/uc?id=1hhj9UtiGmnWkZ0NGErYvGWZcZEPv5olB)
+
+
+### 4. Creating New Provisional and Approved Classification
+
 
 New provisional saved
    ![](https://drive.google.com/uc?id=1ynM9Zv1WdtBVkg7TKHSG73Wipodu1h1n)
@@ -1164,10 +1177,6 @@ New provisional saved
 
 New provisional header
    ![](https://drive.google.com/uc?id=1xeZGohaUEh8e31MwRhH5wjONF1GBnWKm)
-
-### 4. Creating New Provisional and Approved Classification
-
-
 
 
  
