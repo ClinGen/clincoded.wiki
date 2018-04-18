@@ -62,9 +62,9 @@
 1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean)
 2. [Approval Process Workflow](#2-approval-process-workflow)
 3. [Saving as a Provisional Interpretation](#3-saving-as-a-provisional-interpretation)
-4. [Saving an Approved Interpretation](#4-saving-an-approved-interpretation)
+4. [Saving as an Approved Interpretation](#4-saving-an-approved-interpretation)
 5. [Saving a New Provisional Interpretation After Approval](#5-saving-a-new-provisional-interpretation-after-approval)
-6. [Interpretation Summaries](#6-interpretation-summaries)
+6. [Viewing Summaries](#6-viewing-summaries)
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
