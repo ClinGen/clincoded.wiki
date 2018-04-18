@@ -2,11 +2,14 @@
 ## Added functionality and features
 
 ### Gene Curation Interface (GCI)
-* Expert Review and Approval
+* Ability for curators to save their Classifications as Provisional and Approved
+* Summaries of Provisional and Approved Classifications are now permanently Saved
+* History of saved Provisional and Approved Classifications with links to view the Saved Summaries
 
 ### Variant Curation Interface (VCI)
-* Expert Review and Approval
-
+* Ability for curators to save their Interpretations as Provisional and Approved
+* Summaries of Provisional and Approved Interpretations are now permanently Saved
+* History of saved Provisional and Approved Interpretations with links to view the Saved Summaries
 
 # Release 17 (2018-03-23)
 ## Added functionality and features
