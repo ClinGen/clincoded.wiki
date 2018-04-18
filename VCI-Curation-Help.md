@@ -601,7 +601,7 @@ f.	Preview Provisional – must be clicked in order to initiate the process for 
 
 ![](https://drive.google.com/uc?id=1ddVXZ7oEqVCND04_IK3ikmfhhdHp6HH-)
 
-
+#### Provisional Preview
 NOTE: Once an Interpretation has been Saved as Provisional this action cannot be undone, so when the Preview Provisional is clicked the Provisional panel enters a Preview mode and offers the curator three options:
 1. Cancel Provisional - this cancels the Saving as Provisional process
 2. Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
@@ -610,7 +610,7 @@ NOTE: Once an Interpretation has been Saved as Provisional this action cannot be
 ![](https://drive.google.com/uc?id=1ZNGjvxD3QZLbgD-frxhUVxDn9BBPxZsX)
 
 
-
+#### Current New Provisional
 Upon Saving a new Provisional Interpretation it will appear at the top of the "Saved Provisional and Approved Interpretation(s)". The current Saved Provisional Interpretation will always be marked with a green flag.
 
 ![](https://drive.google.com/uc?id=1yTbD7-rlcSom_43mRV6sjNYQkoNttXq5)
@@ -623,19 +623,19 @@ Every time a curator updates an Interpretation (e.g. new evidence, new evaluatio
 ![](https://drive.google.com/uc?id=1NZGJR1HELWh1W2R2nhJ83Dr2NBD8dpTj)
 
 
-
+#### Archiving Provisional Interpretations
 Upon Saving a New Provisional Interpretation then that will now be the new current Saved Provisional and will appear at the top of the "Saved Provisional and Approved Interpretation(s)" panel and be marked with a green flag. The previous current saved Provisional Interpretation will now become archived, and its green flag will be replaced with a grey archive box.
 
 ![](https://drive.google.com/uc?id=1mKfzDLe61RHewBo1Ecyrn6UpcRl1c7pH)
 
 
 
-### 4. Saving an Approved Interpretation
+### 4. Saving as an Approved Interpretation
 
+#### How to start Approval Process
 When a Provisional Interpretation is Saved then an orange "Approve Interpretation" panel will appear above the "Saved Provisional and Approved Interpretation(s)". This panel enables a curator to begin the process of Approving the current Saved Provisional Interpretation, i.e. the one marked with a green flag
 
 ![](https://drive.google.com/uc?id=186dAZ1iIunwVKDZe3eC0SqOsRJVeDW1m)
-
 
 
 If a curator navigates away from the Evaluation Summary page, then when they return they will still have the option of starting the Approval process for the current Saved Provisional Interpretation. To do so they should simply click on the orange "Approve this Provisional Interpretation" button found within the current Saved Provisional Interpretation.
@@ -643,7 +643,7 @@ If a curator navigates away from the Evaluation Summary page, then when they ret
 ![](https://drive.google.com/uc?id=1rU-vBBgVtkbeZaa8Iv6p60WfWfaygf5W)
 
 
-
+#### Saving as Approved
 All Approvals are processed via the orange Approve Interpretation panel:
 
 a.	ClinGen Affiliation – if the curator is curating as part of an Affiliation then this field will be auto-filled  
@@ -664,7 +664,7 @@ g.	Green flag – indicates the current Provisional Interpretation can that be A
 ![](https://drive.google.com/uc?id=1C1ARct6ZcRLMgoRf-bCeySO7zPNCzY_E)
 
 
-
+#### Approval Preview
 NOTE: Once an Interpretation has been Saved as Approved this action cannot be undone, so when the Preview Approved button is clicked the Approval panel enters a Preview mode and offers the curator three options:
 1. Cancel Approval - this cancels the Saving as Approved process
 2. Edit - this allows the curator to go back and correct any errors (e.g. in the Additional Comments)
@@ -673,7 +673,7 @@ NOTE: Once an Interpretation has been Saved as Approved this action cannot be un
 ![](https://drive.google.com/uc?id=1GQw6Qj-mQoFcIXdPr_au_-aPibQz1mDj)
 
 
-
+#### New Saved Approved Interpretation
 Upon Saving a new Approved Interpretation it will appear at the top of the "Saved Provisional and Approved Interpretation(s)". The current Saved Approved Interpretation will always be marked with a green flag.
 
 ![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
@@ -688,18 +688,20 @@ If there is already an Approved Interpretation when a new Provisional is Saved t
 
 
 ### 6. Interpretation Summaries
+
+#### Viewing Summaries
 Upon saving all Provisional and Approved Interpretations a snapshot of their Evaluation Summary is also saved. A Summary is viewable for each Interpretation from the "Saved Provisional and Approved Interpretation(s)" on the Evaluation Summary page by clicking on the "View Provisional Summary" and "View Approved Summary" buttons. For archived Interpretations these buttons appear gray but they are still active linkouts to the Summaries.
 
 ![](https://drive.google.com/uc?id=1uoBv1oYr7YtkK0QEmVAOGPeRlUjw6Ho6)
 
 
-
+#### Summary Snapshots
 A Summary snapshot will contain a Summary table at the top with information about the Interpretation, followed below by the Evidence Summary, and finally the criteria tables underneath.
 
 ![](https://drive.google.com/uc?id=1bOFAedOoiQxxEnR4dpnL_KuAgI74AdEK)
 
 
-
+#### Printing Summaries
 You can print an Interpretation Summary by using the Print PDF button in the footer.
 
 ![](https://drive.google.com/uc?id=1Eg1PeMfokMienlrfBlYlLdGA_DlBk0TC)
