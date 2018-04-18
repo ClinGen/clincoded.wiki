@@ -60,10 +60,11 @@
 
 **SAVING AS PROVISIONAL AND APPROVED**
 1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean)
-2. [Saving a Provisional Interpretation](#2-saving-a-provisional-interpretation)
-3. [Saving an Approved Interpretation](#3-saving-an-approved-interpretation)
-4. [Saving a New Provisional Interpretation](#4-saving-a-new-provisional-interpretation)
-5. [Interpretation Summaries](#5-interpretation-summaries)
+2. [Approval Process Workflow](#2-approval-process-workflow)
+3. [Saving a Provisional Interpretation](#3-saving-a-provisional-interpretation)
+4. [Saving an Approved Interpretation](#4-saving-an-approved-interpretation)
+5. [Saving a New Provisional Interpretation](#5-saving-a-new-provisional-interpretation)
+6. [Interpretation Summaries](#6-interpretation-summaries)
 
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
@@ -569,11 +570,13 @@ Note: In future, it is intended that when an Interpretation is Saved as Provisio
 
 Note: In future, it is intended that curators will be able to submit an Approved Interpretation to ClinVar but this feature is not yet available.
 
+### 2. Approval Process Workflow
+
 This diagram, for reference in reviewing the sections below, illustrates the possible Approval process workflows:
 
 ![](https://drive.google.com/uc?id=1QovSvoPPlqEghqsDf7y2y5vTPOQd48Yr)
 
-### 2. Saving a Provisional Interpretation
+### 3. Saving a Provisional Interpretation
 
 NOTE: Likely Pathogenic and Pathogenic Interpretations must have a disease associated with them in order to Save them as Provisional. If you Save an Evaluation Summary for a Likely Pathogenic or Pathogenic Interpretation with no associated disease then the interface will provide you with a warning message to advise you to go back to your Interpretation to add a disease.
 
@@ -615,7 +618,7 @@ Upon Saving a New Provisional Interpretation then that will now be the new curre
 
 ![](https://drive.google.com/uc?id=1mKfzDLe61RHewBo1Ecyrn6UpcRl1c7pH)
 
-### 3. Saving an Approved Interpretation
+### 4. Saving an Approved Interpretation
 
 When a Provisional Interpretation is Saved then an orange "Approve Interpretation" panel will appear above the "Saved Provisional and Approved Interpretation(s)". This panel enables a curator to begin the process of Approving the current Saved Provisional Interpretation, i.e. the one marked with a green flag
 ![](https://drive.google.com/uc?id=186dAZ1iIunwVKDZe3eC0SqOsRJVeDW1m)
@@ -653,12 +656,12 @@ Upon Saving a new Approved Interpretation it will appear at the top of the "Save
 
 ![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
 
-### 4. Saving a New Provisional Interpretation
+### 5. Saving a New Provisional Interpretation
 If there is already an Approved Interpretation when a new Provisional is Saved then it will appear above the Approved Interpretation in the "Saved Provisional and Approved Interpretation(s)" panel, and the interface will provide the option of Approving the New Provisional Interpretation by displaying the Approve Interpretation panel. 
 
 ![](https://drive.google.com/uc?id=1nWa3Sdyqr9A8OwW1T1dZwURINok-ObuT)
 
-### 5. Interpretation Summaries
+### 6. Interpretation Summaries
 Upon saving all Provisional and Approved Interpretations a snapshot of their Evaluation Summary is also saved. A Summary is viewable for each Interpretation from the "Saved Provisional and Approved Interpretation(s)" on the Evaluation Summary page by clicking on the "View Provisional Summary" and "View Approved Summary" buttons. For archived Interpretations these buttons appear gray but they still link to the Summaries.
 
 ![](https://drive.google.com/uc?id=1uoBv1oYr7YtkK0QEmVAOGPeRlUjw6Ho6)
