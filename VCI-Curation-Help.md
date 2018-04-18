@@ -554,11 +554,25 @@ Every time the Save button is clicked in the Evaluation Summary any previous Sum
 ### 1. What do Provisional and Approved mean?
 
 #### Provisional
-An Interpretation can be Saved as Provisional when all the desired evidence has been added and evaluated and it is considered to be complete. Provisional Interpretations created by Affiliations are ready for their expert review. In future, it is intended that when an Interpretation is Saved as Provisional that it will be viewable by all other users (there will be an opt out) but this feature is not yet in place.
+* The option to save as Provisional appears after saving an Evaluation Summary
+* Provisional is used by curators to mark their Interpretation as complete
+* Provisional Interpretations created by Affiliations are considered ready for their expert review
+ 
+Note: In future, it is intended that when an Interpretation is Saved as Provisional that it will be viewable by all other users (there will be an opt out) but this feature is not yet in place.
+
+Provisional Classification has been reviewed and approved by a previously designated Approver
 
 #### Approved
-A Provisional Interpretation can be Saved as Approved. Curators working as part of an Affiliation should ensure that the Provisional Interpretation has passed their expert review process before opting to Approve it. Some Affiliations may also require that an Approver must sign off on a Provisional Interpretation before it can be Approved, and if this is the case then the Approver must be selected from the pull-down during the Approval process. Users working independently can choose to Approve their Interpretations whenever they wish. Coming soon, when an Interpretation has been Approved then users will be able to submit it to ClinVar, but this feature is not yet available.
+* The option to Save as Approved appears after saving an Interpretation as Provisional
+* Saving an Interpretation as Approved indicates that it has passed an expert review process
+* Some Affiliations may require final ratification by a designated Approver, in which case the curator must select the name of the Approver from a pre-populated pull-down 
+* Users working independently can choose to Approve their Interpretations whenever they wish.
 
+Note: When an Interpretation has been Approved then users will soon be able to submit it to ClinVar, but this feature is not yet available.
+
+This diagram, for reference in reviewing the sections below, illustrates the possible Approval process workflows:
+
+![](https://drive.google.com/uc?id=1QovSvoPPlqEghqsDf7y2y5vTPOQd48Yr)
 
 ### 2. Saving a Provisional Interpretation
 
