@@ -583,7 +583,7 @@ NOTE: Likely Pathogenic and Pathogenic Interpretations must have a disease assoc
 ![](https://drive.google.com/uc?id=1CQFyAYqyw2s_e-waK83AD9Ix3AvQ7AzQ)
 
 
-#### Saving as Provisional
+#### How to Save as Provisional
 Upon saving a modified pathogenicity and/or changing/updating the Evidence Summary text then the ‘Save’ button will change to an ‘Edit’ button and an orange “Save Interpretation as Provisional” text will appear. 
 
 a.	Edit button – clicking this will allow a curator to make further edits the Evaluation Summmary
@@ -687,15 +687,15 @@ If there is already an Approved Interpretation when a new Provisional is Saved t
 
 
 
-### 6. Interpretation Summaries
+### 6. Viewing Summaries
 
-#### Viewing Summaries
+#### How to View Summaries
 Upon saving all Provisional and Approved Interpretations a snapshot of their Evaluation Summary is also saved. A Summary is viewable for each Interpretation from the "Saved Provisional and Approved Interpretation(s)" on the Evaluation Summary page by clicking on the "View Provisional Summary" and "View Approved Summary" buttons. For archived Interpretations these buttons appear gray but they are still active linkouts to the Summaries.
 
 ![](https://drive.google.com/uc?id=1uoBv1oYr7YtkK0QEmVAOGPeRlUjw6Ho6)
 
 
-#### Summary Snapshots
+#### Summaries
 A Summary snapshot will contain a Summary table at the top with information about the Interpretation, followed below by the Evidence Summary, and finally the criteria tables underneath.
 
 ![](https://drive.google.com/uc?id=1bOFAedOoiQxxEnR4dpnL_KuAgI74AdEK)
