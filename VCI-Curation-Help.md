@@ -560,8 +560,6 @@ Every time the Save button is clicked in the Evaluation Summary any previous Sum
  
 Note: In future, it is intended that when an Interpretation is Saved as Provisional that it will be viewable by all other users (there will be an opt out) but this feature is not yet in place.
 
-Provisional Classification has been reviewed and approved by a previously designated Approver
-
 #### Approved
 * The option to Save as Approved appears after saving an Interpretation as Provisional
 * Saving an Interpretation as Approved indicates that it has passed an expert review process
