@@ -56,7 +56,7 @@
 **SAVING AN EVALUATION SUMMARY**
 1. [When to Save a Summary](#1-when-to-save-a-summary)
 2. [In Progress Status](#2-in-progress-status)
-3. [New Saved Summary Label](#3-new-saved-summary-label)
+3. [Saving New Summaries](#3-saving-new-summaries)
 
 **SAVING AS PROVISIONAL AND APPROVED**
 1. [What do Provisional and Approved mean?](#1-what-do-provisional-and-approved-mean)
@@ -540,10 +540,11 @@ You will need to Save the Evaluation Summary:
 Every time a curator updates evidence and/or evaluations they will need to re-click the Save button if they wish to make a Provisional based on their new Interpretation. 
 
 ### 2. In Progress Status
-The first time an Evaluation Summary is Saved the status of the Interpretation will change to "In Progress". 
+The first time an Evaluation Summary is Saved the status of the Interpretation will change to "In Progress". The Interpretation will remain "In Progress" until a Summary is Saved as Provisional.
+ 
 ![](https://drive.google.com/uc?id=1WYyG6gWB5AQQY8c9bsY7w58fiHFoWWX_)
 
-### 3. New Saved Summary Label
+### 3. Saving New Summaries
 Every time the Save button is clicked in the Evaluation Summary any previous Summary is overwritten and the ‘Interpretation Last Edited’ is appended with a "New Saved Summary" label
 
 ![](https://drive.google.com/uc?id=1677ub8BzfSjH4vNsdIzebScfOzlKhJYD)
@@ -566,7 +567,7 @@ Note: In future, it is intended that when an Interpretation is Saved as Provisio
 * Some Affiliations may require final ratification by a designated Approver, in which case the curator must select the name of the Approver from a pre-populated pull-down 
 * Users working independently can choose to Approve their Interpretations whenever they wish.
 
-Note: When an Interpretation has been Approved then users will soon be able to submit it to ClinVar, but this feature is not yet available.
+Note: In future, it is intended that curators will be able to submit an Approved Interpretation to ClinVar but this feature is not yet available.
 
 This diagram, for reference in reviewing the sections below, illustrates the possible Approval process workflows:
 
