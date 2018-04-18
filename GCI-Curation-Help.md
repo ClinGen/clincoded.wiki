@@ -1104,8 +1104,7 @@ The option to save as Provisional appears after saving a Summary Classification.
 
 This diagram, for reference in reviewing the sections below, illustrates the possible approval process workflows:
    
-   ![](https://drive.google.com/uc?id=17iTUR0BwN3_4txrBIZDj9CtSAT2fQSsT)
-
+   ![](https://drive.google.com/uc?id=1eY8HCJxIH_MVpXQ2MfQfmitMRVMMEGzM)
 
 ### 2. Saving as Provisional
 
