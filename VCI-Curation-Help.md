@@ -658,7 +658,7 @@ Upon Saving a new Approved Interpretation it will appear at the top of the "Save
 
 ![](https://drive.google.com/uc?id=1jD-3NCzRyb920rzXfeNRFZofj7G7tNHx)
 
-### 5. Saving New Provisional Interpretations after Approval
+### 5. Saving a New Provisional Interpretation after Approval
 If there is already an Approved Interpretation when a new Provisional is Saved then it will appear above the Approved Interpretation in the "Saved Provisional and Approved Interpretation(s)" panel, and the interface will provide the option of Approving the New Provisional Interpretation by displaying the Approve Interpretation panel. 
 
 ![](https://drive.google.com/uc?id=1nWa3Sdyqr9A8OwW1T1dZwURINok-ObuT)
