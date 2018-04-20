@@ -554,15 +554,15 @@ Every time the Save button is clicked in the Evaluation Summary any previous Sum
 ### 1. What do Provisional and Approved mean?
 
 #### Provisional
-* The option to save as Provisional appears after saving an Evaluation Summary
 * Provisional is used by curators to mark their Interpretation as complete
 * Provisional Interpretations created by Affiliations are considered ready for their expert review
+* The option to save as Provisional appears after saving an Evaluation Summary
  
 Note: In future, it is intended that when an Interpretation is Saved as Provisional that it will be viewable by all other users (there will be an opt out) but this feature is not yet in place.
 
 #### Approved
+* Provisional Classification has passed the review and approval process
 * The option to Save as Approved appears after saving an Interpretation as Provisional
-* Saving an Interpretation as Approved indicates that it has passed an expert review process
 * Some Affiliations may require final ratification by a designated Approver, in which case the curator must select the name of the Approver from a pre-populated pull-down 
 * Users working independently can choose to Approve their Interpretations whenever they wish.
 
