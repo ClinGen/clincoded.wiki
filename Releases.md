@@ -11,7 +11,7 @@
 
 ### Variant Curation Interface (VCI)
 * Criteria bar ACMG codes now link to the pertinent section in the Interpretation record
-* "Predictors" tab in Evidence View renamed as "Variant Type" tab
+* "Predictors" tab renamed as "Variant Type" tab
 * Germline advisory text added to Interpretations Submitted to ClinVar table
 * Impact threshold for REVEL predictor changed from >0.5 to >0.75
 
