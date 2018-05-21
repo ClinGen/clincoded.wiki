@@ -19,7 +19,7 @@
 * Fixed incorrect display of Classification value on saved Provisional panel
 * Fixed page freezing for Experimental/Functional Alteration
 * Fixed bug whereby gnomAD data was not being returned for intergenic variants
-* Fixed bug whereby Gene-centric tab stalled for intergenic variant
+* Fixed bug whereby Gene-centric tab stalled for intergenic variants
 
 ### Software/Data upgrades
 * Added error reporting service for Elasticsearch
