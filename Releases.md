@@ -12,9 +12,14 @@
 ### Variant Curation Interface (VCI)
 * Criteria bar ACMG codes now link to the pertinent section in the Interpretation record
 * "Predictors" tab in Evidence View renamed as "Variant Type" tab
+* Germline advisory text added to Interpretations Submitted to ClinVar table
+* Impact threshold for REVEL predictor changed from >0.5 to >0.75
 
 ### Bug fixes
 * Fixed incorrect display of Classification value on saved Provisional panel
+* Fixed page freezing for Experimental/Functional Alteration
+* Fixed bug whereby gnomAD data was not being returned for intergenic variants
+* Fixed bug whereby Gene-centric tab stalled for intergenic variant
 
 ### Software/Data Upgrades
 * Added error reporting service for Elasticsearch
