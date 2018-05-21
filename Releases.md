@@ -2,16 +2,22 @@
 ## Added functionality and features
 
 ### Sitewide
-* TBD
+* Non-ClinVar variant titles are now based on the canonical transcript, wherever possible
+* 2 new Affiliations added (26 total)
+* Affiliation names changed from "Working Group" to "Expert Panel"
 
 ### Gene Curation Interface (GCI)
-* TBD
+* Allow either colon or underscore for Uberon, CL and EFO IDs
 
 ### Variant Curation Interface (VCI)
-* TBD
+* Criteria bar ACMG codes now link to the pertinent section in the Interpretation record
+* "Predictors" tab in Evidence View renamed as "Variant Type" tab
 
 ### Bug fixes
-* TBD
+* Fixed incorrect display of Classification value on saved Provisional panel
+
+## Software/Data Upgrades
+* Added error reporting service for Elasticsearch
 
 
 # Release 18 (2018-04-18)
