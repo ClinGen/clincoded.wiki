@@ -7,7 +7,7 @@
 * Affiliation names changed from "Working Group" to "Expert Panel"
 
 ### Gene Curation Interface (GCI)
-* Uberon, CL and EFO IDs can now be added with either colon or underscore format 
+* Uberon, CL and EFO IDs can now be added in either colon or underscore format 
 
 ### Variant Curation Interface (VCI)
 * Criteria bar ACMG codes now link to the pertinent section in the Interpretation record
