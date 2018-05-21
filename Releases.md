@@ -1,4 +1,4 @@
-# Release 19 (2018-05-##)
+# Release 19 (2018-05-22)
 ## Added functionality and features
 
 ### Sitewide
