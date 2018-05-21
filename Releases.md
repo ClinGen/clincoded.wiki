@@ -16,7 +16,7 @@
 ### Bug fixes
 * Fixed incorrect display of Classification value on saved Provisional panel
 
-## Software/Data Upgrades
+### Software/Data Upgrades
 * Added error reporting service for Elasticsearch
 
 
