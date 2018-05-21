@@ -21,7 +21,7 @@
 * Fixed bug whereby gnomAD data was not being returned for intergenic variants
 * Fixed bug whereby Gene-centric tab stalled for intergenic variant
 
-### Software/Data Upgrades
+### Software/Data upgrades
 * Added error reporting service for Elasticsearch
 
 
