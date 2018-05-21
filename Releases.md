@@ -2,7 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* Non-ClinVar variant titles are now based on the canonical transcript, wherever possible
+* HGVS titles for Non-ClinVar variants are now based on the canonical transcript, wherever possible
 * 2 new Affiliations added (26 total)
 * Affiliation names changed from "Working Group" to "Expert Panel"
 
