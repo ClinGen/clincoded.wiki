@@ -1,3 +1,19 @@
+# Release 19 (2018-05-##)
+## Added functionality and features
+
+### Sitewide
+* TBD
+
+### Gene Curation Interface (GCI)
+* TBD
+
+### Variant Curation Interface (VCI)
+* TBD
+
+### Bug fixes
+* TBD
+
+
 # Release 18 (2018-04-18)
 ## Added functionality and features
 
