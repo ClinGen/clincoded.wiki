@@ -78,7 +78,7 @@
 ![Quick reference guide](https://drive.google.com/uc?id=1bGqwrpI4Z5BvgZzU-G4qJU8rkPI559A8)
 
 ### 2. Curator Workflow
-![Workflow](https://drive.google.com/uc?id=1JdWFvPV10tx60V8H2sAYFDmFDspDEltp)
+![Workflow](https://drive.google.com/uc?id=d/12wHxqOYmhMqEHnJZ_A7HPSVqK6odPxm_)
   
 ## REGISTRATION
 
