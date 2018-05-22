@@ -11,7 +11,7 @@
 * Checkbox logic updated in experimental section
 
 ### Variant Curation Interface (VCI)
-* Criteria bar ACMG codes now link to the pertinent section in the Interpretation record
+* Criteria bar ACMG codes now link to the relevant section in the Interpretation record
 * "Predictors" tab renamed to "Variant Type" tab
 * Germline only advisory text added to "Interpretations Submitted to ClinVar" table
 * Impact threshold for REVEL predictor changed from >0.5 to >0.75
