@@ -2,7 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* HGVS titles for non-ClinVar variants are now based on the canonical transcript, wherever possible
+* HGVS titles for non-ClinVar variants are now based on the canonical transcript, whenever possible
 * 2 new Affiliations added (26 total)
 * Affiliation names changed from "Working Group" to "Expert Panel"
 
@@ -12,8 +12,8 @@
 
 ### Variant Curation Interface (VCI)
 * Criteria bar ACMG codes now link to the pertinent section in the Interpretation record
-* "Predictors" tab renamed as "Variant Type" tab
-* Germline advisory text added to Interpretations Submitted to ClinVar table
+* "Predictors" tab renamed to "Variant Type" tab
+* Germline only advisory text added to "Interpretations Submitted to ClinVar" table
 * Impact threshold for REVEL predictor changed from >0.5 to >0.75
 
 ### Bug fixes
