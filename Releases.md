@@ -8,7 +8,7 @@
 
 ### Gene Curation Interface (GCI)
 * Uberon, CL and EFO IDs can now be added in either colon or underscore format 
-* Checkbox logic updated in Experimental section
+* Checkbox logic updated in experimental section
 
 ### Variant Curation Interface (VCI)
 * Criteria bar ACMG codes now link to the pertinent section in the Interpretation record
