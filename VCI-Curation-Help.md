@@ -264,14 +264,16 @@ Note: The Evidence View is viewable by any logged in curator and includes both a
 
 Once you are in the “Evidence View,” you will see the information and evidence for the selected variant is organized into various tabs.  These include: Basic Information, Population, Variant Type, Experimental, Segregation/Case, and Gene-centric.  Click between the tabs to view different types of information and evidence.  
 
-![](https://drive.google.com/uc?id=1TYH04Ss7cxniWo05kVmry0NgS4ha9HiP)
+![](https://drive.google.com/uc?id=13QU7_pSetR_eAybqA05og9gxKKIKvoRs)
+
  
 ### 2. Subtab organization by variant type
 
 The Variant Type tab contains subtabs such that you can look at the appropriate evidence and evaluate the appropriate criteria according the to the variant type (Missense, Loss of Function, Silent & Intron, and In-frame indel). 
 
-![](https://drive.google.com/uc?id=1TMKWXO2_UKIV8naktIfuvYkeRr1Ay8AY)
+![](https://drive.google.com/uc?id=1uEinr_FhGS1wV2G_BpyjoqyBC5q40y1b)
  
+
 ## OVERALL WORKFLOW
 
 Once you have selected a variant, there are currently 3 major modes:
