@@ -24,7 +24,8 @@
 **SELECTING A VARIANT FOR VARIANT CURATION**	
 1.	[Begin variant curation](#1-begin-variant-curation)
 2.	[Select variant ID](#2-select-variant-id)
-3.	[Evidence View](#3-evidence-view)
+3.	[Variant Names](#3-variant-names)
+4.	[Evidence View](#4-evidence-view)
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
 1.	[Evidence tab organization](#1-evidence-tab-organization)
@@ -242,8 +243,18 @@ Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); c
 
 ![](https://drive.google.com/uc?id=1eOiWdsnDAvWoGcb0jZlmpeSbN3VvEw_a)
 
+### 3. Variant Names
+HGVS variant names are determined according to the following preference order:
+1) ClinVar Preferred Title
+2) For non-Clinvar variants if a canonical transcript can be identified then that will be used to generate the HGVS title. 
+The canonical transcript is based on the transcript with the longest translation with no stop codons OR if there’s no translation, the longest non-protein-coding transcript. 
+3) If a single canonical transcript is not discernible, the HGVS is based on the GRCh38 genomic coordinates. 
 
-### 3. Evidence View
+![](https://drive.google.com/uc?id=1Lmm2ZCWaclrE1k9cUVDaqUcjqL6fwgjq)
+
+If you hover over the “I” to the right of a variant title then text will appear that will explain how a title was derived.
+
+### 4. Evidence View
 You will now be in the “Evidence View” for the selected variant (see next section)
 
 
