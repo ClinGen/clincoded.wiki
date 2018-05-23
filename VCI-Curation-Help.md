@@ -245,12 +245,10 @@ Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); c
 
 ### 3. Variant Names
 HGVS variant names are determined according to the following preference order:
-1) ClinVar Preferred Title
-2) For non-Clinvar variants if a canonical transcript can be identified then that will be used to generate the HGVS title. 
-The canonical transcript is based on the transcript with the longest translation with no stop codons OR if there’s no translation, the longest non-protein-coding transcript. 
-3) If a single canonical transcript is not discernible, the HGVS is based on the GRCh38 genomic coordinates. 
 
 ![](https://drive.google.com/uc?id=1Lmm2ZCWaclrE1k9cUVDaqUcjqL6fwgjq)
+
+A canonical transcript is based on the transcript with the longest translation with no stop codons OR if there’s no translation, the longest non-protein-coding transcript. If a single canonical transcript is not discernible, the HGVS is based on the GRCh38 genomic coordinates. 
 
 If you hover over the “I” to the right of a variant title then text will appear that will explain how a title was derived.
 
