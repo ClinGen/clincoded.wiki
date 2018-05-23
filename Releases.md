@@ -201,10 +201,10 @@
 ## Known Limitations
 ### Gene Curation Interface (GCI)
 * A second curator currently can’t choose to count a LOD score added by another curator
-## Bug fixes
+### Bug fixes
 * User reported issue with ExAC data for multi-allelic variants (due to changes in ExAC's file format) was fixed in collaboration with MyVariant.info
 * Fix to "Score" pulldown that affected a second curator's permission to score the evidence when changed back to "No Selection" 
-## Major Software Updates
+### Major Software Updates
 * Update to React 15
 
 # Release 10 (2017-02-20)
@@ -237,7 +237,7 @@
 
 # Release 09 (2016-11-06)
 ## Added functionality and features
-## Sitewide
+### Sitewide
 * Update to Auth0 authentication system because Persona is shutting down
 * Update of authentication/login information in Help Document
 * “Demo Login” feature that allows user to explore demo/test version of interface with registering their email and password.
@@ -304,10 +304,10 @@
 * Attributions to resources used to aggregate data from external resources (e.g. MyVariant.info, MyGene.info and Variant Effect Predictor)
 * Ability to compare old and new stored evidence, enabling a notice to curators when some of the data they based an evaluation upon has changed
 
-## Bug fixes
+### Bug fixes
 * Thank you to Raj Ghosh, who spotted a bug in the ExAC population table whereby zero values were incorrectly rendered. This has now been fixed.
 
-## Known Limitations
+### Known Limitations
 * Currently, each curator can only create one Interpretation/variant 
 * Our current login authentication provider, Persona, does not work with the most recent version of Firefox (v48). We recommend using Google Chrome instead.
 
@@ -334,13 +334,13 @@
 * Direct links to relevant resources for variant
 * Interpretation history
 
-## Known Limitations
+### Known Limitations
 * Currently, each curator can create only one Interpretation/variant
 * Population and Computational data is currently returned for SNPs only
 * Manual refresh of a page causes page to refresh several times
 
 # Release 06 (2016-04-25)
-## Bug fixes
+### Bug fixes
 * Implement variant list refresh on submitForm of Individual Edit page 
 * Link text in curation palettes are offset from the baseline
 *  Briefcase button  
@@ -349,7 +349,7 @@
 * Fix overhanging labels on curation palette
 * Publications should be sorted only alphabetically and not by case
 
-## Software/Data Upgrades
+### Software/Data Upgrades
 * Replace deprecated react-tools and jstransform with babel
 * Cloud monitoring of production site 
 
@@ -363,7 +363,7 @@
 * Updated help text for variants without ClinVar VariationIDs
 * Established consistent use of "VariationID" and "ClinVar Preferred Title" labels throughout the site
 
-## Bug fixes
+### Bug fixes
 * Fixed instruction text to make sure it never overlays the buttons in a narrow browser window
 * Fixed form error message on Experimental Data Information page which previously remained displayed after the fields had been reset
 * Fixed variant text in "Associated Variants" panel of the GDM page so that it doesn't wrap to the next line
@@ -372,11 +372,11 @@
 * Fixed error where curators could not update the names of some variants in the production interface
 * Fixed bug where Family segregation could be assessed without any segregation data
 
-## Software/Data Upgrades
+### Software/Data Upgrades
 * Upgraded user interface JavaScript framework to React 0.14
 * Added ClinVar Preferred Titles for all variants that had a ClinVar VariationID
 
-## Development/Release Processes
+### Development/Release Processes
 * Version compiled JavaScript and CSS for new releases to prevent caching of old versions
 * Added ability to write JavaScript maps while in development mode
 
@@ -401,10 +401,10 @@
 * Add note to Summary page when contradictory assessment exists
 * Placement of title on Submit pages
 
-## Data model changes
+### Data model changes
 * Adjust schema to store ClinVar preferred name for a variant
 
-## Bug fixes
+### Bug fixes
 * Fixed PMID not shown as selected (out of view in PMID list) for long lists of PMIDs
 * Fixed spinning "Add Article" button after invalid PMID added
 * Restored ability to add multiple variants on Experimental curation
@@ -415,7 +415,7 @@
 * Fixed Family creation: Indiv name + Orphanet required only if VariationID present OR "Other description" has variant info
 * Fixed inability to cancel Add PMID and Add OMIM ID modals on IE11
 
-## Development processes
+### Development processes
 * Added configs for testing of Chrome on Windows virtual machines
 
 
@@ -435,7 +435,7 @@
 * Text expanded for methods 'High resolution melting' and 'Sanger sequencing'
 * Additional explanatory text for HPO term or Phenotype description requirements
 
-## Bug fixes
+### Bug fixes
 * Fixed login on Windows 7 + IE11
 * Fixed unresponsive delete button on Windows 7 and Chrome
 * Multiple open window handling: Use REST call to get up-to-date version of the parent object before save
@@ -455,11 +455,11 @@
 * Increase methods in "Experimental"->"Protein Interactions"->"Method by which interaction detected"
 * Orphanet ID no longer required for Group/Family/non-proband Individual
 
-## Bug fixes
+### Bug fixes
 * Generate New Summary button now inactive on Provisional page
 * Potential error in counting when 3 curators working on a record resolved
 
-## Development processes
+### Development processes
 * Upgrade to Node 5 and npm 3
 * Move to eslint JavaScript style/error checking vs JSX/JShint, plus use babel package for JS
 
@@ -482,7 +482,7 @@
 * Family segregation assessment can only be made if segregation data added
 * Curator can generate and save Summary and Provisional Classification
 
-## Data model changes
+### Data model changes
 * Assessments
 * Pathogenicity
 * Experimetal
@@ -495,7 +495,7 @@
 * Variant
 * Gene-Disease-Mode parent object
 
-## Bug fixes
+### Bug fixes
 * Submission of some forms using Firefox
 * Owner of object changed on update by addtional curator
 * Parameters passed to assessments
