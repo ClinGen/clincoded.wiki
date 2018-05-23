@@ -574,10 +574,18 @@ e.	Clear the selected variant.
 
 f.	ClinGen Allele Registry ID with linkout to the ClinGen Allele Registry.
 
-g.	HGVS Title for the current genome build. Shown only of for novel variant that cannot be found in ClinVar.
+g.	HGVS Title for the current genome build. Shown only of for novel variant that cannot be found in ClinVar and don't have an unambiguous canonical transcript that can be used.
 
 
  ![](https://drive.google.com/uc?id=13vRaEurj7Llwg7_UBa9-m4ZcguNtZjpt)
+
+HGVS variant titles are determined according to the following preference order:
+
+![](https://drive.google.com/uc?id=1Lmm2ZCWaclrE1k9cUVDaqUcjqL6fwgjq)
+
+A canonical transcript is based on the transcript with the longest translation with no stop codons OR if there’s no translation, the longest non-protein-coding transcript. If a single canonical transcript is not discernible, the HGVS is based on the GRCh38 genomic coordinates. 
+
+If you hover over the “I” to the right of a variant title then text will appear that will explain how a title was derived.
 
 
 Once variants have been saved to a Gene Record they will appear in the Gene Record page under the header in a Gene-Disease Records Variants section. There is an individual blue box for each variant containing the name for each variant. Each box is a link to a page for curating the variant’s gene impact.
