@@ -24,7 +24,7 @@
 **SELECTING A VARIANT FOR VARIANT CURATION**	
 1.	[Begin variant curation](#1-begin-variant-curation)
 2.	[Select variant ID](#2-select-variant-id)
-3.	[Variant Names](#3-variant-names)
+3.	[Variant titles](#3-variant-titles)
 4.	[Evidence View](#4-evidence-view)
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
@@ -243,8 +243,8 @@ Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); c
 
 ![](https://drive.google.com/uc?id=1eOiWdsnDAvWoGcb0jZlmpeSbN3VvEw_a)
 
-### 3. Variant Names
-HGVS variant names are determined according to the following preference order:
+### 3. Variant titles
+HGVS variant titles are determined according to the following preference order:
 
 ![](https://drive.google.com/uc?id=1Lmm2ZCWaclrE1k9cUVDaqUcjqL6fwgjq)
 
