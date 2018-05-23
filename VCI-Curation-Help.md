@@ -380,6 +380,9 @@ As you Save your evaluations, you will notice that the Criteria bar will indicat
 
 ![](https://drive.google.com/uc?id=1_lZzdIxqf9dQxpc1fg0II5USdRvgg0M7)
 
+Clicking on a specific ACMG code will link to the pertinent section in order to evaluate that criterion.
+
+
 ### 5. Calculated Pathogenicity:
 
 As you Save your evaluation, you will notice the Progress bar will indicate the number of criteria met according to the strength of the evaluation and whether they are Benign or Pathogenic.  Additionally, it will automatically calculate the Pathogenicity each time you Save or update an evaluation:
