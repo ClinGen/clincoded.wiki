@@ -331,13 +331,12 @@ e.	“View Summary” button to view a Summary of all the evaluations
 ### 4. Curation Checkboxes on Tab Pages
 If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Variant Type tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
 
-![](https://drive.google.com/uc?id=1sghS9nxjyt8gM-V5PsK4LxZgMKIVnM5j)
-
+![](https://drive.google.com/uc?id=1t7ZQOkTicYhSmtjdr-ZOhJ2uQkbwb4ge)
 
 This checkbox will remain regardless of which tab you are on in the interface and can be unchecked as well:
 
-![](https://drive.google.com/uc?id=1OtnI8ZX_0SIVLgtpDWJI0-vWIuYXg3As)
-
+![](https://drive.google.com/uc?id=11SQv0X7blorIMo6mZi7ICprO6VoQkYlO)
+
 
 
 ## EVALUATING CRITERIA 
