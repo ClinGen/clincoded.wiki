@@ -253,13 +253,13 @@ You will now be in the “Evidence View” for the selected variant (see next se
 ### 1. Evidence tab organization
 Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators (see “Overall Workflow” section for more details).
 
-Once you are in the “Evidence View,” you will see the information and evidence for the selected variant is organized into various tabs.  These include: Basic Information, Population, Predictors, Experimental, Segregation/Case, and Gene-centric.  Click between the tabs to view different types of information and evidence.  
+Once you are in the “Evidence View,” you will see the information and evidence for the selected variant is organized into various tabs.  These include: Basic Information, Population, Variant Type, Experimental, Segregation/Case, and Gene-centric.  Click between the tabs to view different types of information and evidence.  
 
 ![](https://drive.google.com/uc?id=1TYH04Ss7cxniWo05kVmry0NgS4ha9HiP)
  
 ### 2. Subtab organization by variant type
 
-The Predictors tab contains subtabs such that you can look at the appropriate evidence and evaluate the appropriate criteria according the to the variant type (Missense, Loss of Function, Silent & Intron, and In-frame indel). 
+The Variant Type tab contains subtabs such that you can look at the appropriate evidence and evaluate the appropriate criteria according the to the variant type (Missense, Loss of Function, Silent & Intron, and In-frame indel). 
 
 ![](https://drive.google.com/uc?id=1TMKWXO2_UKIV8naktIfuvYkeRr1Ay8AY)
  
@@ -320,7 +320,7 @@ e.	“View Summary” button to view a Summary of all the evaluations
 (Please see Evaluation Summary/Provisional Interpretation Section) 
 
 ### 4. Curation Checkboxes on Tab Pages
-If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Predictor tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
+If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Variant Type tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
 
 ![](https://drive.google.com/uc?id=1sghS9nxjyt8gM-V5PsK4LxZgMKIVnM5j)
 
