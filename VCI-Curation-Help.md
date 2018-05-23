@@ -280,9 +280,7 @@ Once you have selected a variant, there are currently 3 major modes:
 1.	Evidence View (see previous section)
 2.	Interpretation
 3.	Interpretation with Disease Association
-4.      Curation 
-
-
+4.	Curation
 
 ### 1. Evidence View
 (see previous section for tab organization) Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators.
