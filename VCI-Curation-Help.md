@@ -307,7 +307,7 @@ To begin an Interpretation in which you can evaluate the evidence according to t
 
 Note: if you had previously begun an Interpretation for the variant, you can continue by selecting the pencil icon (see arrow below) next to your previous Interpretation in the ‘All Existing Interpretations’ table in the header.
 
-![](https://drive.google.com/uc?id=1tSgwYYYQ8C7-8BPbWyuyfRzmY---CViL)
+![](https://drive.google.com/uc?id=1kxqFHcVJYpBAwh86aZHb9fSUhdeJGypz)
 
 Once you click on “Interpretation +” or the pencil icon if you have previously begun an Interpretation, you will be in Interpretation mode (see next page).  
 
