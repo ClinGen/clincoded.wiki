@@ -303,7 +303,7 @@ Note: An Interpretation is specific to the curator who creates it and can only b
 
 To begin an Interpretation in which you can evaluate the evidence according to the [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf), select “Interpretation +” (see arrow below).  
 
-![](https://drive.google.com/uc?id=1IaNiHTnNma1zf3VnT69QCiiFDnqK1Zs4)
+![](https://drive.google.com/uc?id=1NVbUI8dvJBKCgFaraZKkQUistywjR8Yf)
 
 Note: if you had previously begun an Interpretation for the variant, you can continue by selecting the pencil icon (see arrow below) next to your previous Interpretation in the ‘All Existing Interpretations’ table in the header.
 
