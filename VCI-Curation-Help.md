@@ -304,7 +304,7 @@ Note: If another curator(s) has started/completed an Interpretation for the same
 
 Once in Interpretation mode, the following will appear: 
 
-a.	Criteria bar – scroll over individual criteria codes to see a description for each criteria 
+a.	Criteria bar - i) scroll over individual criteria codes to see a description for each criteria and ii) click on individual criteria codes to link to pertinent section in the VCI
 
 b.	Interpretation Progress bar that indicates the strength of criteria met and the calculated pathogenicity
 
