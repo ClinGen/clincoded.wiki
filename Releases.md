@@ -1,3 +1,28 @@
+# Release 20 (2018-06-##)
+## Added functionality and features
+
+### Sitewide
+* Affiliation names abbreviated to the new ClinGen agreed standard format (e.g. 'ClinGen' removed, and 'expert panel' abbreviated to 'EP')
+* Improved loading speed of Interpretations and Gene-Disease records tables on dashboard (Note: further loading speed improvements are planned for future releases)
+
+### Gene Curation Interface (GCI)
+* Ability to programmatically "Publish" Approved Classifications directly from the GCI to the ClinGen website (clinicalgenome.org). Notes associated with this new feature: 
+
+1) Gene Curation Express will be disabled. All future submissions of Approved Classifications to the ClinGen website will need to occur via the new "Publish" feature in the GCI. 
+
+2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked'  mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website. 
+
+3) Currently, the disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published to the website. 
+
+4) Warning text has been added to text fields that upon publication will be displayed on the ClinGen website
+
+### Bug fixes
+* All data is now displaying correctly in the Evidence Summary in the GCI
+* Bug fixed where "No Selection" option could not be saved for demographics data in the GCI
+* CAIDs for large deletions can now be entered into the VCI (previously encountered problem due to the VEP's 5kb limit)
+* Missing data in the gnomAD and ExAC tables for some variants in the VCI will be automatically fixed when the next version of MyVariant.info is released
+
+
 # Release 19 (2018-05-22)
 ## Added functionality and features
 
