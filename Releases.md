@@ -8,11 +8,11 @@
 ### Gene Curation Interface (GCI)
 * Ability to programmatically "Publish" Approved Classifications directly from the GCI to the ClinGen website (clinicalgenome.org). Notes associated with this new feature: 
 
-1) Gene Curation Express will be disabled. All future submissions of Approved Classifications to the ClinGen website will need to occur via the new "Publish" feature in the GCI. 
+1) Gene Curation Express will be disabled. All future submissions of Approved Classifications to the ClinGen website will need to occur via the new "Publish" feature in the GCI 
 
-2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked'  mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website. 
+2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked'  mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website
 
-3) Currently, the disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published to the website. 
+3) Currently, the disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published to the website
 
 4) Warning text has been added to text fields that upon publication will be displayed on the ClinGen website
 
