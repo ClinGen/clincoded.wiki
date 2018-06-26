@@ -7,7 +7,7 @@
 * Improved loading speed of Interpretations and Gene-Disease records tables on dashboard (Note: further loading speed improvements are planned for future releases)
 
 ### Gene Curation Interface (GCI)
-* Ability for ClinGen expert panels to programmatically "Publish" Approved Classifications directly from the GCI to the ClinGen website (clinicalgenome.org). Please see the [GCI Help doc](https://github.com/ClinGen/clincoded/wiki/GCI-Curation-Help) for more information on this new "Publish" feature. 
+* Ability for ClinGen expert panels to programmatically "Publish" Approved Classifications directly from the GCI to the ClinGen website (clinicalgenome.org). Please see the [GCI Help doc](https://github.com/ClinGen/clincoded/wiki/GCI-Curation-Help#1-before-publishing) for more information on this new "Publish" feature. 
 * Warning text added to free text fields that upon publication will be displayed on the ClinGen website
 
 ### Bug fixes
