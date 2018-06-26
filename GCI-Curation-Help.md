@@ -1222,6 +1222,7 @@ Upon saving an Approved Classification a "Publish Classification" panel opens up
 
    ![](https://drive.google.com/uc?id=1kBpTm8yztWXUZAT9bzFXorc7a_eq0O1I)
 
+
 Most fields will be auto-filled but you do have the option of adding in any comments about the publishing process in the "Additional comments" box. To proceed with publishing click the "Preview Publish" button.
 
  
@@ -1234,10 +1235,12 @@ Once you select "Preview Publish," you will be able to see the information (affi
   ![](https://drive.google.com/uc?id=1JDqKd0j2O5hjm-3-GbISHYjkVWGxKkKJ)
 
 
+
 Upon publishing, you will now see information about the Publish process in a panel under the Approved Classification to which it pertains. This panel contains information on who the Approved Classification was "Published by", its "Date published", any "Additional comments" that were saved, and a "Link" that is a direct linkout to the Approved Classification on the ClinGen website. 
 
 
    ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
+
 
 
 NOTE: although the newly published Approved Classification will appear almost immediately on the ClinGen website, it may take several minutes before it will appear in searches and/or lists.
@@ -1249,6 +1252,7 @@ The purple "PUBLISHED" icon is used to indicate that an Approved Classification 
    ![](https://drive.google.com/uc?id=1xorX_1RdDAEEEKKyMQcJRoNHNG4gwiWI)
 
    ![](https://drive.google.com/uc?id=12LaoAXzqN44a-eKotDVCx7Vr2fhhVl8c)
+
 
 
 
@@ -1271,11 +1275,13 @@ There are two ways to Unpublish an Approved Classification:
 
 
 
-2) A current Published Approved Classification can be Unpublished at any time simply by clicking on the "Unpublish Classification" button found under that Classification.
+2) A current Published Approved Classification can be Unpublished at any time simply by clicking on the "Unpublish Summary" button found under that Classification.
 
    ![](https://drive.google.com/uc?id=1ADIftRFJX2mnIr_RV1piFTNnz0r69MW2)
 
-Upon clicking the "Unpublish Classification" button an "Unpublish Classification" panel opens up above the "Saved Approved and Provisional Classification(s)" table. 
+
+
+Upon clicking the "Unpublish Summary" button an "Unpublish Classification" panel opens up above the "Saved Approved and Provisional Classification(s)" table. 
 
    ![](https://drive.google.com/uc?id=1oI1uwOd2z0NOPDq9lbU7sa5t2AT5ymRz)
 
@@ -1290,6 +1296,11 @@ Once you select "Preview Unpublish," you will be able to see the information (af
 3. Unpublish: unpublishes the Approved Classification from the ClinGen website  -- once saved, no edits can be made.  
 
    ![](https://drive.google.com/uc?id=1EqGXHHuyeIfUYmTC6gULSBHiFs9gnpte)
+
+
+Details of the Unpublishing are shown below the now archived (previously Approved) Classification, such as who it was "Unpublished by", its "Date unpublished", and any "Additional comments" that were saved. It's unpublished status is also indicated by the "UNPUBLISHED" icon.
+
+   ![](https://drive.google.com/uc?id=1rE2GG4ene-hnJlv4ckgdV0Ic-7bwybmJ)
 
 
 NOTE: it may take several minutes before the Classification disappears from all locations on the ClinGen website, so please allow up to 15 minutes before confirming that it has been unpublished.
