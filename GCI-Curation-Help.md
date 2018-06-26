@@ -1014,7 +1014,8 @@ k.	Timestamp when current Last Saved Summary Classification was saved, if previo
 
 ### 2. Saving a Summary Classification
 
-Clicking the “Save” button at the bottom of the Save Classification table will save the Classification (see above figure). The Calculated Classification will be saved by default as the Classification, unless a modification has been selected. _Note: Saving a Classification at this step is NOT marking it as Provisional or Approved, but will bring up the option to save it as Provisional (see section below on saving as Provisional and Approved)_.
+Clicking the “Save” button at the bottom of the Save Classification table will save the Classification (see above figure). The Calculated Classification will be saved by default as the Classification, unless a modification has been selected. 
+**NOTE:** Saving a Classification at this step is NOT marking it as Provisional or Approved, but will bring up the option to save it as Provisional (see section below on saving as Provisional and Approved).
 
 Upon saving the bottom of the page will be updated to a View only option to reflect the saved options.  Check that everything looks correct
 
