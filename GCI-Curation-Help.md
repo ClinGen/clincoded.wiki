@@ -1222,7 +1222,7 @@ If you have migrated away from the Classification section then when you return y
 
    ![](https://drive.google.com/uc?id=1siG1oOwx8PGXzV0QnX2ak0VJ9nNT874o)
 
-However, upon saving an Approved Classification a "Publish Classification" panel automatically opens up above the "Saved Approved and Provisional Classification(s)" table. 
+Alternatively, upon saving an Approved Classification a "Publish Classification" panel automatically opens up above the "Saved Approved and Provisional Classification(s)" table. 
 
    ![](https://drive.google.com/uc?id=1kBpTm8yztWXUZAT9bzFXorc7a_eq0O1I)
 
