@@ -212,7 +212,7 @@ All management of the Affiliation should be done by the Coordinator. Including:
 * Making sure all information about the Affiliation is up-to-date
 
 #### iii.	Updating an Affiliation
-NOTE: All communication about updating an Affiliation must come via the Coordinator (e.g. new members, removing members, changing the name of the Affiliation, etc.)
+**NOTE:** All communication about updating an Affiliation must come via the Coordinator (e.g. new members, removing members, changing the name of the Affiliation, etc.)
 
 
 ## GENERAL NAVIGATION 
@@ -245,7 +245,7 @@ m.	Logout – available from all pages
 ![](https://drive.google.com/uc?id=1KVEuBVSCVgElGaFOpHzjX8IC_foajxS2)
      
 ## CREATING A GENE DISEASE RECORD
-Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
+**NOTE:** Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
 
 ### 1.	Identifying the Gene
 
@@ -300,7 +300,7 @@ A curator can add an adjective to the Mode of Inheritance by choosing from the s
  ![](https://drive.google.com/uc?id=1_rXoUF8xIA0YCC1JsQQQteTXEaskQc3B)
 
 
-Note: Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
+**NOTE:** Currently, once a Gene:Disease Record has been created, the disease can be altered up until a PMID has been added.  However, the gene, mode of inheritance, and adjective cannot be altered after the record has been created. Please be certain you have selected the desired fields correctly from the beginning.
 
 ## STARTING GENE-DISEASE CURATION
 
@@ -937,7 +937,7 @@ g.	Case level segregation scores
 h.	Case Control scores
 
 i.	Genetic Evidence Total. The total number of allowable points for genetic evidence. Calculated by adding the ‘Points Counted’ for each of the genetic evidence types
-Note: Maximum points allowed for this field is 12
+**NOTE:** Maximum points allowed for this field is 12
 
 j.	Experimental (functional) scores
 
@@ -982,7 +982,7 @@ For Segregation Evidence, the Total Points field additionally contains the LOD s
 
 ## SAVING & MODIFYING A SUMMARY CLASSIFICATION
 
-_Note: Modifying and then saving a Classification in the panel just below the Classification Matrix will NOT mark it as Provisional or Approved, but will bring up the option to save it as Provisional_.
+**NOTE:** Modifying and then saving a Classification in the panel just below the Classification Matrix will NOT mark it as Provisional or Approved, but will bring up the option to save it as Provisional_.
 
 ### 1. Modifying a Classification 
 (see graphic below to visualize where each item listed below is found on the Save Classification panel)
@@ -1145,7 +1145,7 @@ On the banner underneath the header of each page in the GCI, you will also see t
 
    ![](https://drive.google.com/uc?id=14XTxJHSPvVPAcIFj630-TqlKnQi8gi0q)
 
-Note: If changes are required following review of a Provisional Classification prior to approval, please follow the following steps:
+**NOTE:** If changes are required following review of a Provisional Classification prior to approval, please follow the following steps:
 
 1. Add evidence
 2. View Classification Matrix
@@ -1247,7 +1247,7 @@ Upon publishing, you will now see information about the Publish process in a pan
 
 
 
-NOTE: although the newly published Approved Classification will appear almost immediately on the ClinGen website, it may take several minutes before it will appear in searches and/or lists.
+**NOTE:** although the newly published Approved Classification will appear almost immediately on the ClinGen website, it may take several minutes before it will appear in searches and/or lists.
 
 
 
@@ -1307,4 +1307,4 @@ Details of the Unpublishing are shown below the now archived (previously Approve
    ![](https://drive.google.com/uc?id=1rE2GG4ene-hnJlv4ckgdV0Ic-7bwybmJ)
 
 
-NOTE: it may take several minutes before the Classification disappears from all locations on the ClinGen website, so please allow up to 15 minutes before confirming that it has been unpublished.
+**NOTE:** it may take several minutes before the Classification disappears from all locations on the ClinGen website, so please allow up to 15 minutes before confirming that it has been unpublished.
