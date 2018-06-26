@@ -573,7 +573,7 @@ a.	ClinVar Variation ID with linkout to ClinVar.
 b.	ClinVar Preferred Title for the variant.
 
 c.	Link within the Interface to ‘Curate Variant Information’ so that curator can enter the gene impact for that variant. (Please note: this feature was removed, but will be added back shortly.)
-Note: A variant’s gene impact should be specified in order to score the Proband. 
+**NOTE:** A variant’s gene impact should be specified in order to score the Proband. 
 
 d.	Link within the Interfaces to the ‘Evidence View’ in the Variant Curation Interface so that curator can view all known evidence (both programmatic and manually entered from papers) for that variant.
 
@@ -910,7 +910,7 @@ To view the Classification Matrix click on the ‘View Classification Matrix’ 
  ![](https://drive.google.com/uc?id=1qD-FjhFMIAo_zuv7G98iU7iyWh3H_tyz)
 
 The top of the resulting page contains the Classification Matrix
-1.	Automated upper Calculated Classification Matrix (note: this matrix represents the saved evidence and scores at the time you clicked the “View Classification Matrix button) 
+1.	Automated upper Calculated Classification Matrix (Note: this matrix represents the saved evidence and scores at the time you clicked the “View Classification Matrix button) 
 
  ![](https://drive.google.com/uc?id=1t502VA_3SNaDouAiPoOmJ4P5O_3aVqy9)
 
@@ -1034,7 +1034,7 @@ Once you have saved a Summary Classification, you will see it highlighted in the
 
    ![](https://drive.google.com/uc?id=1xKl7F9i2zT-md4HHgTc0iwJvStLiOYOH)
 
-With every visit to the "View Classification Matrix" page, the three editable fields in the Modify/Save Classification table are available to be edited again (i.e. you may update the modification based on any new Calculated Classification, update the reason(s) for change text, and/or update the evidence summary text). **Note: The Save button must be clicked to save any edits to the current Summary Classification value.**
+With every visit to the "View Classification Matrix" page, the three editable fields in the Modify/Save Classification table are available to be edited again (i.e. you may update the modification based on any new Calculated Classification, update the reason(s) for change text, and/or update the evidence summary text). **Note:** The Save button must be clicked to save any edits to the current Summary Classification value.
 
 If the new calculated Total Points now suggests a calculated Classification that is the same as a Modification saved on the last visit, then that Modification will be reset to “No Modification” and there will be a red warning message to explain this.
 
@@ -1042,7 +1042,7 @@ After saving a Classification, the option to Save it as a Provisional will appea
 
    ![](https://drive.google.com/uc?id=12W_JA-y5PJGpgPIHh0gqiOTkf9tgQOJI)
 
-**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
+**Note:** Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.
 
 ### 3. Revisiting the Classification Matrix
 
@@ -1050,7 +1050,7 @@ Every time a curator visits the Classification Matrix (regardless as to whether 
 
  ![](https://drive.google.com/uc?id=12X5T5Frq9q39ONo9tSYtqXtZCotI2_aY)
 
-**Note: Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.**
+**Note:** Please see "Saving as Provisional and Approved" Section below for information on moving a Classification to Provisional or Approved status.
 
 
 ## EVIDENCE SUMMARY
@@ -1125,7 +1125,7 @@ After saving a Classification, the option to Save it as a Provisional will appea
 
    ![](https://drive.google.com/uc?id=12W_JA-y5PJGpgPIHh0gqiOTkf9tgQOJI)
 
-If the curator is curating as part of an Affiliation, this will be printed out "automatically."  The curator who is saving the Classification as Provisional will be printed out upon submitting the form.  The curator can add the date reviewed for Provisional Classification as well as additional comments pertaining to this review process.  The timestamp of the submission will be saved and equivalent to the time at which the Provisional Classification is saved (note: this could be different from the Date of Review).
+If the curator is curating as part of an Affiliation, this will be printed out "automatically."  The curator who is saving the Classification as Provisional will be printed out upon submitting the form.  The curator can add the date reviewed for Provisional Classification as well as additional comments pertaining to this review process.  The timestamp of the submission will be saved and equivalent to the time at which the Provisional Classification is saved (Note: this could be different from the Date of Review).
 
 Upon clicking "Preview Provisional" (a Preview step is required as Provisional Classifications cannot be edited -- new Provisional Classifications can be made), 3 options will appear:
 
