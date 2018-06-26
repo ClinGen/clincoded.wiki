@@ -1302,7 +1302,7 @@ Once you select "Preview Unpublish," you will be able to see the information (af
    ![](https://drive.google.com/uc?id=1EqGXHHuyeIfUYmTC6gULSBHiFs9gnpte)
 
 
-Details of the Unpublishing are shown below the now archived (previously Approved) Classification, such as who it was "Unpublished by", its "Date unpublished", and any "Additional comments" that were saved. It's unpublished status is also indicated by the "UNPUBLISHED" icon.
+Details of the Unpublishing are shown below the now archived (previously Approved) Classification, such as who it was "Unpublished by", its "Date unpublished", and any "Additional comments" that were saved. Its unpublished status is also indicated by the "UNPUBLISHED" icon.
 
    ![](https://drive.google.com/uc?id=1rE2GG4ene-hnJlv4ckgdV0Ic-7bwybmJ)
 
