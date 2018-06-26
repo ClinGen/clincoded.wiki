@@ -1206,9 +1206,9 @@ If on the Record Curation Central page, you will also see the ability to view th
 ## PUBLISHING APPROVED CLASSIFICATIONS TO THE CLINGEN WEBSITE
 ### 1. Before Publishing
 
-1) Gene Curation Express, which was previously used by ClinGen curators to enter Classifications from spreadsheets onto the ClinGen website, was disabled when the "Publish" feature was went live as part of release 20 (R20) or the GCI/VCI. From this point on all submissions of Approved Classifications to the ClinGen website need to occur only via the "Publish" feature in the GCI. If you wish to amend any of the existing Classifications on the ClinGen website, this will need to be requested via the ClinGen website help desk (clingen@clinicalgenome.org).
+1) Gene Curation Express, which was previously used by ClinGen curators to enter Classifications from spreadsheets onto the ClinGen website, was disabled when the "Publish" feature went live as part of release 20 (R20) of the GCI/VCI. From this point on all submissions of Approved Classifications to the ClinGen website need to be done only via the "Publish" feature in the GCI. If you wish to amend any of the Classifications that were added to the ClinGen website via Gene Curation Express, this will need to be requested via the ClinGen website help desk (clingen@clinicalgenome.org).
 
-2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked'  mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website.  Classifications with an"Unknown" or "Other" mode of inheritance will encounter an error.  Additionally, as mitochondrial inheritance is not currently supported by the Classification framework, Classifications with mitochondrial inheritance should not be published to the website.  The Gene Curation WG will work with the mitochondrial gene curation group to provide the ability to support this in the future.
+2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked'  mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website.  Classifications with an "Unknown" or "Other" mode of inheritance will encounter an error.  Additionally, as mitochondrial inheritance is not currently supported by the Classification framework, Classifications with mitochondrial inheritance should not be published to the website.  The Gene Curation WG will work with the mitochondrial gene curation group to provide the ability to support this in the future.
 
 3) Currently, the disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published to the website.  Right now, Classifications with a free text term will encounter an error when one tries to publish them to the website. We are working to support the publication of free text disease terms on the website in the near future; however, MONDO IDs are still strongly encouraged whenever possible. If you are having trouble finding a MONDO term for your disease, please reach out to clingen-helpdesk@lists.stanford.edu and we will direct you appropriately.
 
@@ -1221,6 +1221,12 @@ Any user curating as part of a ClinGen Affiliaton can publish to the ClinGen web
 Upon saving an Approved Classification a "Publish Classification" panel opens up above the "Saved Approved and Provisional Classification(s)" table. 
 
    ![](https://drive.google.com/uc?id=1kBpTm8yztWXUZAT9bzFXorc7a_eq0O1I)
+
+
+Alternatively, if you have migrated away from the Classification section then when you return you can open the "Publication Classification" panel by clicking the "Publish Summary" button associated with the current Approved Classification.
+
+   ![](https://drive.google.com/uc?id=1siG1oOwx8PGXzV0QnX2ak0VJ9nNT874o)
+
 
 
 Most fields will be auto-filled but you do have the option of adding in any comments about the publishing process in the "Additional comments" box. To proceed with publishing click the "Preview Publish" button.
