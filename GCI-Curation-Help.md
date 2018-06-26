@@ -1224,55 +1224,52 @@ Upon saving an Approved Classification a "Publish Classification" panel opens up
 
 Most fields will be auto-filled but you do have the option of adding in any comments about the publishing process in the "Additional comments" box. To proceed with publishing click the "Preview Publish" button.
 
-   ![](https://drive.google.com/uc?id=1JDqKd0j2O5hjm-3-GbISHYjkVWGxKkKJ)
-
+ 
 Once you select "Preview Publish," you will be able to see the information (affiliation, date published, publisher, additional comments) for the publication and then, as for saving a Provisional or Approved Classification, you can pick one of 3 options:
 
 1. Cancel Publish: resets all Publish fields
 2. Edit: allows you to edit the information entered (additional comments)
 3. Publish: publishes the Approved Classification to the ClinGen website  -- once saved, no edits can be made.  
 
-   ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
+  ![](https://drive.google.com/uc?id=1JDqKd0j2O5hjm-3-GbISHYjkVWGxKkKJ)
+
 
 Upon publishing, you will now see information about the Publish process in a panel under the Approved Classification to which it pertains. This panel contains information on who the Approved Classification was "Published by", its "Date published", any "Additional comments" that were saved, and a "Link" that is a direct linkout to the Approved Classification on the ClinGen website. 
+
+
+   ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
+
 
 NOTE: although the newly published Approved Classification will appear almost immediately on the ClinGen website, it may take several minutes before it will appear in searches and/or lists.
 
 
+The purple "PUBLISHED" icon is used to indicate that an Approved Classification has been published, it can be seen in the headers and on the dashboard.
 
    ![](https://drive.google.com/uc?id=1xorX_1RdDAEEEKKyMQcJRoNHNG4gwiWI)
 
    ![](https://drive.google.com/uc?id=12LaoAXzqN44a-eKotDVCx7Vr2fhhVl8c)
 
-The purple "PUBLISHED" icon is used to indicate that an Approved Classification has been published, it can be seen in the headers and on the dashboard.
 
-
+If the Published Approved Classification is not the most recent Approved Classification, i.e. since it was published a new Classification has been Approved but not yet Published, then a purple warning triangle will be shown next to the purple "PUBLISHED" icon.
 
    ![](https://drive.google.com/uc?id=1Psx1aXS6Ghj5iG316qeYF3kuzzj_kCfM)
 
    ![](https://drive.google.com/uc?id=1HAphXzxXAlFapOW1eIMBCaEoGUO6RCuh)
-
-If the Published Approved Classification is not the most recent Approved Classification, i.e. since it was published a new Classification has been Approved but not yet Published, then a purple warning triangle will be shown next to the purple "PUBLISHED" icon.
 
 
 ### 4. How to Unpublish
 
 There are two ways to Unpublish an Approved Classification:
 
+1) If a second Approved Classification is published, the first one will be automatically unpublished. Details of the Unpublishing are shown below the now archived (previously Approved) Classification, such as who it was "Unpublished by", its "Date unpublished", and any "Additional comments" that were saved. It's unpublished status is also indicated by the "UNPUBLISHED" icon.
 
    ![](https://drive.google.com/uc?id=1Rln7TymDftwzOp5yxlGm94b5nnXve9l3)
 
 
-1) If a second Approved Classification is published, the first one will be automatically unpublished. Details of the Unpublishing are shown below the now archived (previously Approved) Classification, such as who it was "Unpublished by", its "Date unpublished", and any "Additional comments" that were saved. It's unpublished status is also indicated by the "UNPUBLISHED" icon.
-
-
-   ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
-
-
 2) A current Published Approved Classification can be Unpublished at any time simply by clicking on the "Unpublish Classification" button found under that Classification.
 
-   ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
 
+   ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
 
 
 NOTE: 
