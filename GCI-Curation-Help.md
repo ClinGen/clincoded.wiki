@@ -72,6 +72,12 @@
 3. [Saving as Approved](#3-saving-as-approved)
 4. [Creating New Provisional and Approved Classifications](#4-creating-new-provisional-and-approved-classifications)
 
+**PUBLISHING APPROVED CLASSIFICATIONS TO THE CLINGEN WEBSITE**
+1. [Who Can Publish?](#1-who-can-publish)
+2. [How to Publish?](#2-how-to-publish)
+3. [How to Unpublish?](#3-how-to-unpublish)
+
+
 ## OVERVIEW OF CURATION
 
 ### 1. Quick reference guide
@@ -1196,6 +1202,14 @@ The New provisional button will appear in the header alongside the Approved butt
 If on the Record Curation Central page, you will also see the ability to view the Evidence Summary for your current Approved Classification or to View or Approve the Current Provisional (New Provisional).
 
  
+## PUBLISHING APPROVED CLASSIFICATIONS TO THE CLINGEN WEBSITE
 
+### 1. Who Can Publish?
+
+Any user curating as part of a ClinGen Affiliaton can publish to the ClinGen website (clinicalgenome.org). Publishing is currently restricted to ClinGen Affiliations only.
+
+### 2. How to Publish?
+
+Any
 
 
