@@ -2,7 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* Affiliation names abbreviated to the new ClinGen agreed standard format (e.g. 'ClinGen' removed, and 'expert panel' abbreviated to 'EP')
+* Affiliation names *abbreviated* to the new ClinGen agreed standard format (e.g. 'ClinGen' removed, and 'expert panel' abbreviated to 'EP')
 * Improved loading speed of Interpretations and Gene-Disease records tables on dashboard (Note: further loading speed improvements are planned for future releases)
 
 ### Gene Curation Interface (GCI)
