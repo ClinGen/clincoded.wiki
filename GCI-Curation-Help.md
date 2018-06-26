@@ -1218,15 +1218,13 @@ Any user curating as part of a ClinGen Affiliaton can publish to the ClinGen web
 
 ### 3. How to Publish
 
-Upon saving an Approved Classification a "Publish Classification" panel opens up above the "Saved Approved and Provisional Classification(s)" table. 
-
-   ![](https://drive.google.com/uc?id=1kBpTm8yztWXUZAT9bzFXorc7a_eq0O1I)
-
-
-Alternatively, if you have migrated away from the Classification section then when you return you can open the "Publication Classification" panel by clicking the "Publish Summary" button associated with the current Approved Classification.
+If you have migrated away from the Classification section then when you return you can open the "Publication Classification" panel by clicking the "Publish Summary" button associated with the current Approved Classification.
 
    ![](https://drive.google.com/uc?id=1siG1oOwx8PGXzV0QnX2ak0VJ9nNT874o)
 
+However, upon saving an Approved Classification a "Publish Classification" panel automatically opens up above the "Saved Approved and Provisional Classification(s)" table. 
+
+   ![](https://drive.google.com/uc?id=1kBpTm8yztWXUZAT9bzFXorc7a_eq0O1I)
 
 
 Most fields will be auto-filled but you do have the option of adding in any comments about the publishing process in the "Additional comments" box. To proceed with publishing click the "Preview Publish" button.
