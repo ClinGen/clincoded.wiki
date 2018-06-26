@@ -1213,3 +1213,6 @@ Any user curating as part of a ClinGen Affiliaton can publish to the ClinGen web
 Any
 
 
+### 3. How to Unpublish?
+
+Any
