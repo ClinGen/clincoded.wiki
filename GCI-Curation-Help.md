@@ -73,9 +73,10 @@
 4. [Creating New Provisional and Approved Classifications](#4-creating-new-provisional-and-approved-classifications)
 
 **PUBLISHING APPROVED CLASSIFICATIONS TO THE CLINGEN WEBSITE**
-1. [Who Can Publish?](#1-who-can-publish)
-2. [How to Publish?](#2-how-to-publish)
-3. [How to Unpublish?](#3-how-to-unpublish)
+1. [Before Publishing](#1-before-publishing)
+2. [Who Can Publish?](#2-who-can-publish)
+3. [How to Publish](#3-how-to-publish)
+4. [How to Unpublish](#4-how-to-unpublish)
 
 
 ## OVERVIEW OF CURATION
@@ -1203,16 +1204,58 @@ If on the Record Curation Central page, you will also see the ability to view th
 
  
 ## PUBLISHING APPROVED CLASSIFICATIONS TO THE CLINGEN WEBSITE
+### 1. Notes About Publishing
 
-### 1. Who Can Publish?
+1) Gene Curation Express, which was previously used by ClinGen curators to enter Classifications from spreadsheets onto the ClinGen website, was disabled when the "Publish" feature was went live as part of release 20 (R20) or the GCI/VCI. From this point on all submissions of Approved Classifications to the ClinGen website need to occur only via the "Publish" feature in the GCI. If you wish to amend any of the existing Classifications on the ClinGen website, this will need to be requested via the ClinGen website help desk (clingen@clinicalgenome.org).
+
+2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked'  mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website.  Classifications with an"Unknown" or "Other" mode of inheritance will encounter an error.  Additionally, as mitochondrial inheritance is not currently supported by the Classification framework, Classifications with mitochondrial inheritance should not be published to the website.  The Gene Curation WG will work with the mitochondrial gene curation group to provide the ability to support this in the future.
+
+3) Currently, the disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published to the website.  Right now, Classifications with a free text term will encounter an error when one tries to publish them to the website. We are working to support the publication of free text disease terms on the website in the near future; however, MONDO IDs are still strongly encouraged whenever possible. If you are having trouble finding a MONDO term for your disease, please reach out to clingen-helpdesk@lists.stanford.edu and we will direct you appropriately.
+
+### 2. Who Can Publish?
 
 Any user curating as part of a ClinGen Affiliaton can publish to the ClinGen website (clinicalgenome.org). Publishing is currently restricted to ClinGen Affiliations only.
 
-### 2. How to Publish?
+### 3. How to Publish
 
-Any
+Upon saving an Approved Classification a "Publish Classification" panel opens up above the "Saved Approved and Provisional Classification(s)" table. 
+
+   ![](https://drive.google.com/uc?id=1kBpTm8yztWXUZAT9bzFXorc7a_eq0O1I)
+
+Most fields will be auto-filled but you do have the option of adding in any comments about the publishing process in the "Additional comments" box. To proceed with publishing click the "Preview Publish" button.
+
+   ![](https://drive.google.com/uc?id=1JDqKd0j2O5hjm-3-GbISHYjkVWGxKkKJ)
+
+Once you select "Preview Publish," you will be able to see the information (affiliation, date published, publisher, additional comments) for the publication and then, as for saving a Provisional or Approved Classification, you can pick one of 3 options:
+
+1. Cancel Publish: resets all Publish fields
+2. Edit: allows you to edit the information entered (additional comments)
+3. Publish: publishes the Approved Classification to the ClinGen website  -- once saved, no edits can be made.  
+
+   ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
+
+Upon publishing, you will now see information about the Publish process in a panel under the Approved Classification to which it pertains. This panel contains information on who the Approved Classification was "Published by", its "Date published", any "Additional comments" that were saved, and a "Link" that is a direct linkout to the Approved Classification on the ClinGen website. 
+
+NOTE: although the newly published Approved Classification will appear almost immediately, it may take several minutes before it will appear in searches and/or lists on the ClinGen website.
 
 
-### 3. How to Unpublish?
+   ![](https://drive.google.com/uc?id=1xorX_1RdDAEEEKKyMQcJRoNHNG4gwiWI)
 
-Any
+   ![](https://drive.google.com/uc?id=12LaoAXzqN44a-eKotDVCx7Vr2fhhVl8c)
+
+The purple "PUBLISHED" icon is used to indicate that an Approved Classification has been published, it can be seen in the headers and on the dashboard.
+
+
+   ![](https://drive.google.com/uc?id=1Psx1aXS6Ghj5iG316qeYF3kuzzj_kCfM)
+
+   ![](https://drive.google.com/uc?id=1HAphXzxXAlFapOW1eIMBCaEoGUO6RCuh)
+
+If the Published Approved Classification is not the most recent Approved Classification, i.e. since it was published a new Classification has been Approved but not yet Published, then a purple warning triangle will be shown next to the purple "PUBLISHED" icon.
+
+### 4. How to Unpublish
+
+   ![](https://drive.google.com/uc?id=1NrBw4pTKBJKp51xDJ3g2nNJ9I5dqXswd)
+
+You can always Unpublish the current Published Approved Classification by clicking the "Unpublish Classification" in the Publication notes.
+
+NOTE: If a second Approved Classification is published, the first one will be automatically unpublished.
