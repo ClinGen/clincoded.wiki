@@ -1216,7 +1216,7 @@ If on the Record Curation Central page, you will also see the ability to view th
 
 ### 2. Who Can Publish?
 
-Any user curating as part of a ClinGen Affiliaton can publish to the ClinGen website (clinicalgenome.org). Publishing is currently restricted to ClinGen Affiliations only.
+Any user curating as part of a ClinGen Affiliation can publish to the ClinGen website (clinicalgenome.org). Publishing is currently restricted to ClinGen Affiliations only.
 
 ### 3. How to Publish
 
