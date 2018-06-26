@@ -573,6 +573,7 @@ a.	ClinVar Variation ID with linkout to ClinVar.
 b.	ClinVar Preferred Title for the variant.
 
 c.	Link within the Interface to ‘Curate Variant Information’ so that curator can enter the gene impact for that variant. (Please note: this feature was removed, but will be added back shortly.)
+
 **NOTE:** A variant’s gene impact should be specified in order to score the Proband. 
 
 d.	Link within the Interfaces to the ‘Evidence View’ in the Variant Curation Interface so that curator can view all known evidence (both programmatic and manually entered from papers) for that variant.
