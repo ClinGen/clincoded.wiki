@@ -2,8 +2,8 @@
 
 ## Contents
 
-* GCI Curation Help
-* VCI Curation Help
-* MONDO Search Help
-* Release Notes
-* Useful URLs
+* [GCI Curation Help](https://github.com/ClinGen/clincoded/wiki/GCI-Curation-Help)
+* [VCI Curation Help](https://github.com/ClinGen/clincoded/wiki/VCI-Curation-Help)
+* [MONDO Search Help](https://github.com/ClinGen/clincoded/wiki/MONDO-Search-Help)
+* [Release Notes](https://github.com/ClinGen/clincoded/wiki/Releases)
+* [Useful URLs](https://github.com/ClinGen/clincoded/wiki/Useful-URLs)
