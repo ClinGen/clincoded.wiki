@@ -1,4 +1,4 @@
-# Welcome to the ClinGen GCI/VCI wiki!
+# Welcome to the ClinGen GCI & VCI wiki!
 
 ## Contents
 
