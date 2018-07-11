@@ -1,3 +1,13 @@
+# Release 21 (2018-07-12)
+## Added functionality and features
+
+### Sitewide
+* 2 new Affiliations added (29 total)
+
+### Software/Data upgrades
+* Upgraded Auth0 to Lock v11
+
+
 # Release 20 (2018-06-26)
 ## Added functionality and features
 
