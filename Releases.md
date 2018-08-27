@@ -4,6 +4,9 @@
 ### Sitewide
 * 2 new Affiliations added (29 total)
 
+### Gene Curation Interface (GCI)
+* Removed the “Contributors” and “Last edited” columns from the “All Gene Disease Records” table to enable much faster load times (released as supplement on 2018-08-21)
+
 ### Software/Data upgrades
 * Upgraded Auth0 to Lock v11
 
