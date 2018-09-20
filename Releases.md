@@ -1,23 +1,20 @@
 # Release 22 (2018-09-TBD)
 ## Added functionality and features
 
-### Sitewide
-* 2 new Affiliations added (29 total)
-
 ### Gene Curation Interface (GCI)
 * Sequencing Method pulldown added to LOD Score section, with two options: "Candidate gene sequencing", "Exome/genome or all genes sequenced in linkage region"   
 Note: One of these options must be chosen if curator selects "Include LOD scores in final segregation..." 
 * Classification Matrix updated to reflect changes to segregation scoring in the SOP
+* Classification Matrix/Evidence Summary is now viewable by any logged in user once record is marked as Approved
 * Expert Curation date published to website updated to match the Approval date in the GCI, with the manually added date taking precedence over auto-filled Approval date
 * Link to the Gene Curation SOP added to the Help pulldown
-* Classification Matrix/Evidence Summary is now viewable by any logged in user once record is marked as Approved
+* Additional options added to Genotyping Methods pulldown
 
 ### Variant Curation Interface (GCI)
 * Faster load times for All Interpretations Table
 * PVS1 and PM6/PS2 criteria sections now have links added to Sequence Variant Interpretation (SVI) Working Group guidance 
 * Evaluation Summary/Evidence Summary is now viewable by any logged in user once record is marked as Approved
 * Basic Info tab updated to include table of "All Interpretations for this variant in the Variant Curation Interface (VCI)"
-* 
 
 
 
