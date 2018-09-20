@@ -1,3 +1,19 @@
+# Release 22 (2018-09-TBD)
+## Added functionality and features
+
+### Sitewide
+* 2 new Affiliations added (29 total)
+
+### Gene Curation Interface (GCI)
+* Expert Curation date published to website updated to match the Approval date in the GCI, with the manually added date taking precedence over auto-filled Approval date
+* Link to the Gene Curation SOP added to the Help pulldown
+
+### Variant Curation Interface (GCI)
+* Faster load times for All Interpretations Table
+* PVS1 and PM6/PS2 criteria sections now have links added to Sequence Variant Interpretation (SVI) Working Group guidance 
+* 
+
+
 # Release 21 (2018-07-14)
 ## Added functionality and features
 
