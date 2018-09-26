@@ -5,7 +5,7 @@
 * 1 new Affiliation added (30 total)
 
 ### Gene Curation Interface (GCI)
-* Sequencing Method pulldown added to LOD Score section, with two options: "Candidate gene sequencing", "Exome/genome or all genes sequenced in linkage region". **Notes**: 
+* Sequencing Method pulldown added to LOD Score section, with two options: "Candidate gene sequencing", "Exome/genome or all genes sequenced in linkage region". Note: 
 1) one of these options must be chosen if a curator selects "Include LOD scores in final segregation..."
 2) all existing LOD scores will by default be "Candidate gene sequencing" until revised by a curator
 * Classification Matrix/Evidence Summary updated to reflect changes to segregation scoring in the SOP
