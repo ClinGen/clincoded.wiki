@@ -1,6 +1,9 @@
 # Release 22 (2018-09-TBD)
 ## Added functionality and features
 
+### Sitewide
+* 1 new Affiliation added (30 total)
+
 ### Gene Curation Interface (GCI)
 * Sequencing Method pulldown added to LOD Score section, with two options: "Candidate gene sequencing", "Exome/genome or all genes sequenced in linkage region"   
 Note: One of these options must be chosen if curator selects "Include LOD scores in final segregation..." 
