@@ -6,7 +6,8 @@
 
 ### Gene Curation Interface (GCI)
 * Sequencing Method pulldown added to LOD Score section, with two options: "Candidate gene sequencing", "Exome/genome or all genes sequenced in linkage region"   
-Note: One of these options must be chosen if curator selects "Include LOD scores in final segregation..." 
+Notes: 1) One of these options must be chosen if curator selects "Include LOD scores in final segregation...", and 2) 
+all existing LOD scores will by default be "Candidate gene sequencing"
 * Classification Matrix/Evidence Summary updated to reflect changes to segregation scoring in the SOP
 * Classification Matrix/Evidence Summary is now viewable by any logged in user once record is marked as Approved
 * Expert Curation date published to website updated to match the Approval date in the GCI, with the manually added date taking precedence over auto-filled Approval date
