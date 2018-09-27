@@ -12,6 +12,7 @@
 * Classification Matrix/Evidence Summary is now viewable by any logged in user once record is marked as Approved
 * Expert Curation date published to website updated to match the Approval date in the GCI, with the manually added date taking precedence over auto-filled Approval date
 * Link to the Gene Curation SOP added to the Help pulldown
+* SOP version number added to Evidence Summary
 * Additional options added to Genotyping Methods pulldown
 
 ### Variant Curation Interface (GCI)
