@@ -9,15 +9,10 @@
 Notes about the segregation changes:
 
 1) If a curator selects "Include LOD score in final segregation..." they must now also select a sequencing method, either "Candidate gene sequencing", or "Exome/genome or all genes sequenced in linkage region". 
-
 2) All existing LOD scores will by default be "Candidate gene sequencing" until revised by a curator.
-
 3) Curators should check all their existing Classifications and assess any changes (especially "Candidate..." vs "Exome..."). 
-
 4) The Classification Matrix, Evidence Summary and ClinGen website have all been updated to reflect the new segregation scoring.
-
 5) To publish a new (version 6) Classification, a curator will first need to save a new Classification Matrix, create a new Provisional, and create a new Approved.
-
 6) Classifications based on the previous SOP (version 5) will remain on the ClinGen website until  they are unpublished or replaced by a new (version 6) Classification.
 
 * Classification Matrix/Evidence Summary is now viewable by any logged in user once record is marked as Approved
@@ -60,7 +55,7 @@ Notes about the segregation changes:
 Notes about publishing to the website:
 1) From this point on all submissions of Approved Classifications to the ClinGen website need to be done only via the "Publish" feature in the GCI. 
 2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked' mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website. 
-3) The disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published to the website. 
+3) The disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published. 
 * Warning text added to free text fields that upon publication will be displayed on the ClinGen website
 
 ### Bug fixes
