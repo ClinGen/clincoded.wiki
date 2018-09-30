@@ -5,9 +5,20 @@
 * 1 new Affiliation added (30 total)
 
 ### Gene Curation Interface (GCI)
-* Sequencing Method pulldown added to LOD Score section, with two options: "Candidate gene sequencing", "Exome/genome or all genes sequenced in linkage region". Note: 
-1) one of these options must be chosen if a curator selects "Include LOD scores in final segregation..."
-2) all existing LOD scores will by default be "Candidate gene sequencing" until revised by a curator
+* Updates to the GCI to reflect the changes in segregation scoring in version 6 of the Gene-Disease Clinical Validity SOP:
+
+1) If a curator selects "Include LOD score in final segregation..." they must now also select a sequencing method, either "Candidate gene sequencing", or "Exome/genome or all genes sequenced in linkage region". 
+
+2) All existing LOD scores will by default be "Candidate gene sequencing" until revised by a curator.
+
+3) Curators should check all their existing Classifications and assess any changes (especially "Candidate..." vs "Exome..."). 
+
+4) The Classification Matrix, Evidence Summary and ClinGen website have all been updated to reflect the new segregation scoring.
+
+5) To publish a new (version 6) Classification, a curator will first need to save a new Classification Matrix, create a new Provisional, and create a new Approved.
+
+6) Classifications based on the previous SOP (version 5) will remain on the ClinGen website until  they are unpublished or replaced by a new (version 6) Classification.
+
 * Classification Matrix/Evidence Summary updated to reflect changes to segregation scoring in the SOP
 * Classification Matrix/Evidence Summary is now viewable by any logged in user once record is marked as Approved
 * Expert Curation date published to website updated to match the Approval date in the GCI, with the manually added date taking precedence over auto-filled Approval date
