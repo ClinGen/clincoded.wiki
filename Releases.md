@@ -25,7 +25,7 @@
 * SOP version number added to Evidence Summary
 * Additional options added to Genotyping Methods pulldown
 
-### Variant Curation Interface (GCI)
+### Variant Curation Interface (VCI)
 * Faster load times for All Interpretations Table
 * PVS1 and PM6/PS2 criteria sections now have links added to Sequence Variant Interpretation (SVI) Working Group guidance 
 * Evaluation Summary/Evidence Summary is now viewable by any logged in user once record is marked as Approved
