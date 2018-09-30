@@ -5,7 +5,7 @@
 * 1 new Affiliation added (30 total)
 
 ### Gene Curation Interface (GCI)
-* Updates to the GCI to reflect the changes in segregation scoring in version 6 of the Gene-Disease Clinical Validity SOP:
+* Multiple updates to the GCI to reflect the changes in segregation scoring in version 6 of the Gene-Disease Clinical Validity SOP. Notes:
 
 1) If a curator selects "Include LOD score in final segregation..." they must now also select a sequencing method, either "Candidate gene sequencing", or "Exome/genome or all genes sequenced in linkage region". 
 
