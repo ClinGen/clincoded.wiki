@@ -5,7 +5,8 @@
 * 1 new Affiliation added (30 total)
 
 ### Gene Curation Interface (GCI)
-* Multiple updates to the GCI to reflect the changes in segregation scoring in version 6 of the Gene-Disease Clinical Validity SOP. Notes:
+* Multiple updates to the GCI to reflect the changes in segregation scoring in version 6 of the Gene-Disease Clinical Validity SOP. 
+Notes about the segregation changes:
 
 1) If a curator selects "Include LOD score in final segregation..." they must now also select a sequencing method, either "Candidate gene sequencing", or "Exome/genome or all genes sequenced in linkage region". 
 
@@ -56,6 +57,10 @@
 
 ### Gene Curation Interface (GCI)
 * Ability for ClinGen expert panels to programmatically "Publish" Approved Classifications directly from the GCI to the ClinGen website (clinicalgenome.org). Please see the [GCI Help doc](https://github.com/ClinGen/clincoded/wiki/GCI-Curation-Help#1-before-publishing) for more information on this new "Publish" feature. 
+Notes about publishing to the website:
+1) From this point on all submissions of Approved Classifications to the ClinGen website need to be done only via the "Publish" feature in the GCI. 
+2) Only Classifications with an 'Autosomal Dominant', 'Autosomal Recessive', or 'X-linked' mode of inheritance (i.e. those supported by the Clinical Validity Classification framework) should be published to the ClinGen website. 
+3) The disease for a Gene:Disease Classification must be annotated using a MONDO ID for that Classification to be successfully published to the website. 
 * Warning text added to free text fields that upon publication will be displayed on the ClinGen website
 
 ### Bug fixes
