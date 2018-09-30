@@ -19,7 +19,6 @@
 
 6) Classifications based on the previous SOP (version 5) will remain on the ClinGen website until  they are unpublished or replaced by a new (version 6) Classification.
 
-* Classification Matrix/Evidence Summary updated to reflect changes to segregation scoring in the SOP
 * Classification Matrix/Evidence Summary is now viewable by any logged in user once record is marked as Approved
 * Expert Curation date published to website updated to match the Approval date in the GCI, with the manually added date taking precedence over auto-filled Approval date
 * Link to the Gene Curation SOP added to the Help pulldown
