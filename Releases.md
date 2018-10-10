@@ -1,9 +1,6 @@
 # Release 22 (2018-10-01)
 ## Added functionality and features
 
-### Sitewide
-* 1 new Affiliation added (30 total)
-
 ### Gene Curation Interface (GCI)
 * Multiple updates to the GCI to reflect the changes in segregation scoring in version 6 of the Gene-Disease Clinical Validity SOP. 
 Notes about the segregation changes:
