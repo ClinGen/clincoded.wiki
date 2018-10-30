@@ -351,11 +351,11 @@ Criteria are grouped according to the evidence required for their evaluation and
 
 The pull-downs allow the following criteria evaluation choices:
 
-•	Not Evaluated: The default state of an Evaluation is “Not Evaluated”
+•	Not Evaluated: The default state of an Evaluation is “Not Evaluated”. This should be changed to indicate whether the criterion was Met or Not Met based on the assessment of the available evidence.  If there is no evidence, then it would be changed to Not Met. In general, the only scenario in which a criterion is Not Evaluated is when there is already enough evidence to classify the pathogenicity of a variant and therefore additional contributing evidence to the attained classification may not be necessary to evaluate.
 
 •	Met: If the evidence supports a positive evaluation of a criterion at its original strength (e.g. PM2 = moderate strength in the pathogenic range), the curator should select “Met”
 
-•	Not Met: If the evidence does not support a positive evaluation of the criterion, the curators should select “Not Met.”
+•	Not Met: If the evidence does not support a positive evaluation of the criterion, the curators should select “Not Met.” This is also the appropriate selection if the curation did not identify any evidence to support the criterion.
 
 •	_Strong, _Moderate, _Supporting, _Very strong, _Stand-alone: The strength of evaluation for a criterion can be adjusted by selecting one of the above representations of the criterion (e.g. PM2_Supporting would be PM2 evaluated at the “Supporting” level rather than its inherent level, Moderate.  Note: Benign criteria allow _Supporting, _Strong, and _Stand-alone adjustments. Pathogenic criteria allow _Supporting, _Moderate, and  _Strong adjustments (except for PS2, which also allows _Very strong).
 
@@ -371,6 +371,8 @@ Pathogenic pull-down choices – example:
 •	Examine evidence associated with criteria being evaluated
 
 •	Select an evaluation for all criteria related to the evidence from the pull-down
+
+•	Enter an explanation to support your selection
 
 •	Select Save
 
@@ -533,7 +535,7 @@ e.	Modify Pathogenicity – pull-down which allows curator to select the pathoge
 
 f.	Explain reason(s) for change – allows curators to add free text to explain why they have selected an alternative pathogenicity to the one calculated
 
-g.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical significance 
+g.	Evidence Summary – this free text box allows curators to summarize their evidence and provide a rationale for the clinical significance. This text accompanies the variant classification when submitted to ClinVar. It should include a description of the criterion and why they were met / not met supported by PMIDs or other evidence as appropriate.
 
 h.	Save – must be clicked to save a modification to the pathogenicity and/or a change in the status of the Interpretation
 
