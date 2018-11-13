@@ -8,6 +8,8 @@ VCI/GCI Demo Site: [https://curation-test.clinicalgenome.org](https://curation-t
 
 Gene-Disease Clinical Validity SOP: [https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/educational-and-training-materials/standard-operating-procedures/)
 
+Gene Tracking System: [http://clingen.sirs.unc.edu](http://clingen.sirs.unc.edu)
+
 
 ClinGen Allele Registry: [http://reg.clinicalgenome.org/](http://reg.clinicalgenome.org/)
 
