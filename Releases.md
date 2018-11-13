@@ -5,7 +5,7 @@
 * 2 new Affiliations added (31 total)
  
 ### Gene Curation Interface (GCI)
-* Added hyperlinks to the UNC Gene Tracking System [http://clingen.sirs.unc.edu](http://clingen.sirs.unc.edu)
+* Added hyperlinks to the UNC Gene Tracking System: [http://clingen.sirs.unc.edu](http://clingen.sirs.unc.edu)
 
 ### Variant Curation Interface (VCI)
 * TBD
