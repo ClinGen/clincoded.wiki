@@ -1,3 +1,19 @@
+# Release 23 (2018-11-14)
+## Added functionality and features
+
+### Sitewide
+* 2 new Affiliations added (31 total)
+ 
+### Gene Curation Interface (GCI)
+* Added hyperlinks to the UNC Gene Tracking System [http://clingen.sirs.unc.edu](http://clingen.sirs.unc.edu)
+
+### Variant Curation Interface (VCI)
+* TBD
+
+### Bug fixes
+* TBD
+
+
 # Release 22 (2018-10-01)
 ## Added functionality and features
 
