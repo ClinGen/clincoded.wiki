@@ -10,12 +10,6 @@
 * Ability for curators to associate a PMID with a specific ACMG criteria code
 
 
-### Gene Curation Interface (GCI)
-* Ability for curators to associate a PMID with a specific ACMG criteria code
-
-### Backend feature
-* TBD
-
 
 # Release 23 (2018-11-14)
 ## Added functionality and features
