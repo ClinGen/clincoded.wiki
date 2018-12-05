@@ -1,4 +1,4 @@
-# Release 24 (2018-12-##)
+# Release 24 (2018-12-07)
 ## Added functionality and features
 
 ### Sitewide
