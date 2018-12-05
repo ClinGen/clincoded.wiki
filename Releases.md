@@ -5,7 +5,13 @@
 * 1 new Affiliation added (32 total)
  
 ### Variant Curation Interface (VCI)
-* TBD
+* PHI (personal health information) disclaimer texts now displayed when starting a new Interpretation and at the top of the Case/Segregation tab
+* Each ACMG criteria code now has its own explanation box
+* Ability for curators to associate a PMID with a specific ACMG criteria code
+
+
+### Gene Curation Interface (GCI)
+* Ability for curators to associate a PMID with a specific ACMG criteria code
 
 ### Backend feature
 * TBD
