@@ -5,16 +5,16 @@
 * 1 new Affiliation added (32 total)
  
 ### Variant Curation Interface (VCI)
-* ####
+* TBD
 
 ### Backend feature
-* ###
+* TBD
 
 
 # Release 23 (2018-11-14)
 ## Added functionality and features
 
-###Sitewide
+### Sitewide
 * 2 new Affiliations added (31 total)
 
 ### Gene Curation Interface (GCI)
