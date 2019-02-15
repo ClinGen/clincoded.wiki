@@ -1,4 +1,4 @@
-Expert Panel, Affiliation & User Management  (drafted by LBabb on 1/16)
+***Expert Panel, Affiliation & User Management  (drafted by LBabb on 1/16)
 
 Process owner candidates: Larry Babb, Danielle Azzariti, Laura Milko, Matt Wright
 
