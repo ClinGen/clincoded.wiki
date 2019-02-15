@@ -26,7 +26,7 @@ a process to notify users of the data when substantive changes in structure, con
 (agreed upon Feb 15 2019)
 
 * All existing Expert Panels have confirmed their full and short base names in the "Expert Panel Base Names - Please Confirm" document https://docs.google.com/spreadsheets/d/1i4q3qwQqWHUGZrg18G4g9B7Ww6XHDOVLJqp8jCE8M4Y/edit?usp=sharing
--- Danielle and Erin will move over the Full Name, Short Name, Publish VCI? Publish GCI? information to the "ClinGen VCEP & GCEP Names" document (also known as "Larry's sheet") https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing
+* * Danielle and Erin will move over the Full Name, Short Name, Publish VCI? Publish GCI? information to the "ClinGen VCEP & GCEP Names" document (also known as "Larry's sheet") https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing
 -- The "Expert Panel Base Names - Please Confirm" document will locked and archived once all the confirmed names are moved over to ClinGen VCEP & GCEP Names
 * "ClinGen VCEP & GCEP Names" document (also known as "Larry's sheet) 
  https://docshttps://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTIt
