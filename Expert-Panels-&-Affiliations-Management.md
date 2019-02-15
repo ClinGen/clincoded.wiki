@@ -36,7 +36,7 @@ a process to notify users of the data when substantive changes in structure, con
 * Danielle and Erin will move over the confirmed Full Name, Short Name, Publish VCI? Publish GCI? information to the "ClinGen VCEP & GCEP Names" document (also known as "Larry's sheet") https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing
 * Matt will include all names changes and new affiliations in the next GCI/VCI release (including legacy names)
 * Web team will working on updating all confirmed names on the website
-4. * New Expert Panel Workflow
+4. New Expert Panel Workflow
 * When Laura receives a GCEP or VCEP Step 1 application she will review the full and short base name to make sure it's consistent with our guidance.
 * When Laura notifies the EP of approval, she'll include clingen@clinicalgenome.org (will reach Erin, Danielle, Scott), Courtney Thaxton (courtney_thaxton@med.unc.edu), erepo@clinicalgenome.org (Ronak) and Matt (Matt, clingen-helpdesk@lists.stanford.edu) on the email
 * Danielle will add the new EP's confirmed names to "ClinGen VCEP & GCEP Names" https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing
