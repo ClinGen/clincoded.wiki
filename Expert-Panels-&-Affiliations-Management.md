@@ -27,11 +27,11 @@ a process to notify users of the data when substantive changes in structure, con
 
 * All existing Expert Panels have confirmed their full and short base names in the "Expert Panel Base Names - Please Confirm" document https://docs.google.com/spreadsheets/d/1i4q3qwQqWHUGZrg18G4g9B7Ww6XHDOVLJqp8jCE8M4Y/edit?usp=sharing
 - Danielle and Erin will move over the Full Name, Short Name, Publish VCI? Publish GCI? information to the "ClinGen VCEP & GCEP Names" document (also known as "Larry's sheet") https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing
-- The "Expert Panel Base Names - Please Confirm" document will locked and archived once all the confirmed names are moved over to ClinGen VCEP & GCEP Names
+- - The "Expert Panel Base Names - Please Confirm" document will locked and archived once all the confirmed names are moved over to ClinGen VCEP & GCEP Names
 * "ClinGen VCEP & GCEP Names" document (also known as "Larry's sheet) 
--  https://docshttps://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTIt
-- "Historic/Legacy" names will include prior versions of the Affiliation name, as well as other names used on the website etc.
-- "ClinGen VCEP & GCEP Names" https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing will be the source record - we will give everyone View Only access to check what name they should be using in different situations
+ https://docshttps://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTIt
+- - "Historic/Legacy" names will include prior versions of the Affiliation name, as well as other names used on the website etc.
+- -  "ClinGen VCEP & GCEP Names" https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing will be the source record - we will give everyone View Only access to check what name they should be using in different situations
 * Next Steps for Existing Expert Panels
 - Danielle and Erin will move over the confirmed Full Name, Short Name, Publish VCI? Publish GCI? information to the "ClinGen VCEP & GCEP Names" document (also known as "Larry's sheet") https://docs.google.com/spreadsheets/d/11CFj1KyNYYw-lLvG4wuI1ueGpMTItjpb39ACxgnraGg/edit?usp=sharing
 - Matt will include all names changes and new affiliations in the next GCI/VCI release (including legacy names)
