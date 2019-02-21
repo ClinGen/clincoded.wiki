@@ -7,7 +7,7 @@
  
 ### Variant Curation Interface (VCI)
 * Versions for gnomAD and ExAC data now displayed in the population tab
-* Indel population data now returned for gnomAD and ExAC
+* Indel population data returned for gnomAD and ExAC
 
 ### Gene Curation Interface (GCI)
 * Added Undetermined mode of inheritance, which is publishable to the ClinGen website
