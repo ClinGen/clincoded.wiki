@@ -6,7 +6,7 @@
 * ClinGen EP Affiliations split into Variant Curation Expert Panels (VCEPs) and Gene Curation Expert Panels (GCEPs)
  
 ### Variant Curation Interface (VCI)
-* Versions for gnomAD and ExAC data now displayed in the population tab
+* Versions for gnomAD and ExAC data displayed in the population tab
 * Indel population data returned for gnomAD and ExAC
 
 ### Gene Curation Interface (GCI)
