@@ -1,3 +1,15 @@
+# Release 25 (2018-02-TBD)
+## Added functionality and features
+
+### Sitewide
+* 3 new Affiliations added (35 total)
+ 
+### Variant Curation Interface (VCI)
+* TBD
+
+### Gene Curation Interface (GCI)
+* TBD
+
 # Release 24 (2018-12-07)
 ## Added functionality and features
 
