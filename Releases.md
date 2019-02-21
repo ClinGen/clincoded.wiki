@@ -3,12 +3,15 @@
 
 ### Sitewide
 * 3 new Affiliations added (35 total)
+* Split ClinGen EP Affiliations into Variant Curation Expert Panels (VCEPs) and Gene Curation Expert Panels (GCEPs)
  
 ### Variant Curation Interface (VCI)
-* TBD
+* Versions for gnomAD and ExAC data now displayed in the population tab
+* Indel population data now returned for gnomAD and ExAC
 
 ### Gene Curation Interface (GCI)
-* TBD
+* Added Undetermined mode of inheritance, which is publishable to the ClinGen website
+
 
 # Release 24 (2018-12-07)
 ## Added functionality and features
