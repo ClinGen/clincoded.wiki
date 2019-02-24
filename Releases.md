@@ -2,7 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 3 new Affiliations added (35 total)
+* 8 new Affiliations added (40 total)
 * ClinGen EP Affiliations split into Variant Curation Expert Panels (VCEPs) and Gene Curation Expert Panels (GCEPs)
  
 ### Variant Curation Interface (VCI)
