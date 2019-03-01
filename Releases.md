@@ -3,7 +3,7 @@
 
 ### Sitewide
 * 13 new Affiliations added (45 total)
-* ClinGen EP Affiliations split into Variant Curation Expert Panels (VCEPs) and Gene Curation Expert Panels (GCEPs)
+* ClinGen EP Affiliations split into Variant Curation Expert Panels (VCEPs) and/or Gene Curation Expert Panels (GCEPs)
  
 ### Variant Curation Interface (VCI)
 * Versions for gnomAD and ExAC data displayed in the population tab
