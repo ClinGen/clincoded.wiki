@@ -1,6 +1,9 @@
 # Release 26 (2019-03-TBD)
 ## Added functionality and features
 
+### Sitewide
+* 1 new Affiliation added (46 total)
+
 ### Variant Curation Interface (VCI)
 * Ability for VCEPs to publish Approved interpretations to the ClinGen Evidence Repository (ERepo)
 * Other names displayed for variants with a ClinVar entry
