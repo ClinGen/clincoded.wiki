@@ -15,3 +15,5 @@ ClinGen Allele Registry: [http://reg.clinicalgenome.org/](http://reg.clinicalgen
 
 
 ClinGen Pathogenicity Calculator: [http://calculator.clinicalgenome.org/](http://calculator.clinicalgenome.org/)
+
+ClinGen Evidence Repository: [https://erepo.clinicalgenome.org/](https://erepo.clinicalgenome.org/)
