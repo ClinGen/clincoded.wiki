@@ -6,7 +6,6 @@
 
 ### Variant Curation Interface (VCI)
 * Ability for VCEPs to publish Approved interpretations to the ClinGen Evidence Repository (ERepo)
-* Other names displayed for variants with a ClinVar entry
 * Number of hits shown in the All Interpretations table
 
 ### Gene Curation Interface (GCI)
