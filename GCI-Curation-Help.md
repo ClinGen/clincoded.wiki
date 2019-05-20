@@ -1,4 +1,4 @@
-# Gene Curation Interface Help Doc
+# Gene Curation Interface Help Document
 
 ## Table of Contents
 
