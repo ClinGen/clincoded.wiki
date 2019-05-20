@@ -1,4 +1,4 @@
-# Variant Curation Interface Help Document
+# Variant Curation Interface Help Doc
 
 ## Table of Contents
 
