@@ -1,3 +1,19 @@
+# Release 27 (2019-05-TBD)
+## Added functionality and features
+
+### Variant Curation Interface (VCI)
+* Case/Segregation granular evidence capture
+* ClinVar submission export format for VCEPs
+* Full provenance (curator & affiliation) shown for PMID evidence
+* Warning message before deleting evidence
+* Legacy names displayed for variants with ClinVar entries
+
+### Gene Curation Interface (GCI)
+* Added Semi-dominant mode of inheritance, which is publishable to the ClinGen website
+* Allow copying of "not" phenotype information from Groups to Families and Individuals
+* Allow Mammalian Phenotype Ontology MP IDs as additional option in Experimental/Model Systems
+
+
 # Release 26 (2019-03-29)
 ## Added functionality and features
 
