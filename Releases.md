@@ -1,4 +1,4 @@
-# Release 27 (2019-05-TBD)
+# Release 27 (2019-06-TBD)
 ## Added functionality and features
 
 ### Variant Curation Interface (VCI)
