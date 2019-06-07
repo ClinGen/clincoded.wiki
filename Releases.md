@@ -1,6 +1,9 @@
 # Release 27 (2019-06-TBD)
 ## Added functionality and features
 
+### Sitewide
+* 1 new Affiliation added (47 total)
+
 ### Variant Curation Interface (VCI)
 * Case/Segregation granular evidence capture
 * ClinVar submission export format for VCEPs
