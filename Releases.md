@@ -12,12 +12,12 @@
 * Warning message before deleting evidence
 * Legacy names displayed for variants with ClinVar entries
 * Mosaic added as adjective option for AD and Other MOIs
+* ClinGen Allele Registry IDs displayed for all variants
 
 ### Gene Curation Interface (GCI)
 * Added Semi-dominant mode of inheritance, which is publishable to the ClinGen website
 * Allow copying of "not" phenotype information from Groups to Families and Individuals
 * Allow Mammalian Phenotype Ontology MP IDs as additional option in Experimental/Model Systems
-
 
 # Release 26 (2019-03-29)
 ## Added functionality and features
