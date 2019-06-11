@@ -3,6 +3,7 @@
 
 ### Sitewide
 * 1 new Affiliation added (47 total)
+* Link to VCI SOP added to Help pulldown
 
 ### Variant Curation Interface (VCI)
 * Case/Segregation granular evidence capture
