@@ -10,6 +10,7 @@
 * Full provenance (curator & affiliation) shown for PMID evidence
 * Warning message before deleting evidence
 * Legacy names displayed for variants with ClinVar entries
+* Mosaic added as adjective option for AD and Other MOIs
 
 ### Gene Curation Interface (GCI)
 * Added Semi-dominant mode of inheritance, which is publishable to the ClinGen website
