@@ -31,11 +31,9 @@
 1.	[Evidence tab organization](#1-evidence-tab-organization)
 2.	[Subtab organization by variant type](#2-subtab-organization-by-variant-type)
 
-**OVERALL WORKFLOW**
+**EVIDENCE AND INTERPRETATION VIEWS**
 1.	[Evidence View](#1-evidence-view)
 2.	[Interpretation](#2-interpretation)
-3. [Evaluation Summary/Provisional Interpretation](#3-evaluation-summaryprovisional-interpretation)
-4. [Curation Checkboxes on Tab pages](#4-curation-checkboxes-on-tab-pages)
 
 **EVALUATING CRITERIA**	
 1.	[Criteria placement & organization](#1-criteria-placement--organization)
@@ -274,9 +272,9 @@ The Variant Type tab contains subtabs such that you can look at the appropriate 
 ![](https://drive.google.com/uc?id=1uEinr_FhGS1wV2G_BpyjoqyBC5q40y1b)
  
 
-## OVERALL WORKFLOW
+## EVIDENCE AND INTERPRETATION VIEWS
 
-Once you have selected a variant, there are currently 3 major modes:
+Once you have selected a variant, there are different viewing modes:
 1.	Evidence View (see previous section)
 2.	Interpretation
 3.	Interpretation with Disease Association
@@ -325,10 +323,7 @@ e.	“View Summary” button to view a Summary of all the evaluations
 
 ![](https://drive.google.com/uc?id=1kPyUceB5sbSUSBk1_emH3M1RCIiSWqk9)
 
-### 3. Evaluation Summary/Provisional Interpretation
-(Please see Evaluation Summary/Provisional Interpretation Section) 
-
-### 4. Curation Checkboxes on Tab Pages
+### 3. Curation Checkboxes on Tab Pages
 If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Variant Type tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
 
 ![](https://drive.google.com/uc?id=1t7ZQOkTicYhSmtjdr-ZOhJ2uQkbwb4ge)
