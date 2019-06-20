@@ -35,7 +35,7 @@
 1.	[Evidence View](#1-evidence-view)
 2.	[Interpretation](#2-interpretation)
 
-**MANUALLY ADDING EVIDENCE**
+**MANUALLY ADDING GRANULAR EVIDENCE**
 1.	[Case Segregation Data](#1-case-segregation-data)
 2.	[Functional Data](#2-functional-data)
 
@@ -337,7 +337,7 @@ This checkbox will remain regardless of which tab you are on in the interface an
 ![](https://drive.google.com/uc?id=11SQv0X7blorIMo6mZi7ICprO6VoQkYlO)
 
 
-## MANUALLY ADDING EVIDENCE
+## MANUALLY ADDING GRANULAR EVIDENCE
 
 ### 1. Case Segregation Data
 
