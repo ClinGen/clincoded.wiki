@@ -35,6 +35,10 @@
 1.	[Evidence View](#1-evidence-view)
 2.	[Interpretation](#2-interpretation)
 
+**MANUALLY ADDING EVIDENCE**
+1.	[Case Segregation Data](#1-case-segregation-data)
+2.	[Functional Data](#2-functional-data)
+
 **EVALUATING CRITERIA**	
 1.	[Criteria placement & organization](#1-criteria-placement--organization)
 2.	[Criteria evaluation choices](#2-criteria-evaluation-choices)
@@ -291,7 +295,7 @@ External evidence
 The curation interface aggregates evidence from external resources such as [ExAC](http://exac.broadinstitute.org/), [gnomAD](http://gnomad.broadinstitute.org/), [PAGE](https://www.pagestudy.org/), [1000 Genomes](http://www.internationalgenome.org/), [ESP](http://evs.gs.washington.edu/EVS/), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP), etc.  Each curator logged in to the interface can view this evidence when on the Evidence View pages.
 
 Manually curated evidence
-Any evidence a curator enters for a [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for more information regarding workflow. 
+Any evidence a curator enters for a [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for information on manually adding [Case Segregation Data](#1-case-segregation-data) and [Functional Data](#2-functional-data) evidence types. 
 
 
 ### 2. Interpretation
@@ -332,8 +336,18 @@ This checkbox will remain regardless of which tab you are on in the interface an
 
 ![](https://drive.google.com/uc?id=11SQv0X7blorIMo6mZi7ICprO6VoQkYlO)
 
-
 
+## MANUALLY ADDING EVIDENCE
+
+### 1. Case Segregation Data
+
+Coming soon...
+
+### 2. Functional Data
+
+Coming soon...
+
+
 ## EVALUATING CRITERIA 
 
 ### 1. Criteria placement & organization
