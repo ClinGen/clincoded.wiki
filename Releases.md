@@ -3,7 +3,6 @@
 
 ### Sitewide
 * 1 new Affiliation added (47 total)
-* Link to VCI SOP added to Help pulldown
 
 ### Variant Curation Interface (VCI)
 * Case/Segregation granular evidence capture
@@ -13,11 +12,13 @@
 * Legacy names displayed for variants with ClinVar entries
 * Mosaic added as adjective option for AD and Other MOIs
 * ClinGen Allele Registry IDs displayed for all variants
+* Link to VCI SOP added to Help pulldown
 
 ### Gene Curation Interface (GCI)
 * Added Semi-dominant mode of inheritance, which is publishable to the ClinGen website
 * Allow copying of "not" phenotype information from Groups to Families and Individuals
 * Allow Mammalian Phenotype Ontology MP IDs as additional option in Experimental/Model Systems
+* Additional species (zebra finch) added to non-human model organism pulldown
 
 # Release 26 (2019-03-29)
 ## Added functionality and features
