@@ -1,4 +1,4 @@
-# Release 27 (2019-06-TBD)
+# Release 27 (2019-06-28)
 ## Added functionality and features
 
 ### Sitewide
