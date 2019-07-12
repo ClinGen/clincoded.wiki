@@ -1,17 +1,23 @@
-# Release 27 (2019-07-TBD)
+# Release 28 (2019-07-TBD)
+## Added functionality and features
+
+### Variant Curation Interface (VCI)
+* Case/Segregation granular evidence capture
+* Mosaic added as adjective option for AD and Other MOIs
+* ClinGen Allele Registry IDs displayed for all variants
+
+
+# Release 27 (2019-07-13)
 ## Added functionality and features
 
 ### Sitewide
 * 1 new Affiliation added (47 total)
 
 ### Variant Curation Interface (VCI)
-* Case/Segregation granular evidence capture
-* ClinVar submission export format for VCEPs
+* ClinVar submission export format available for limited VCEPs
 * Full provenance (curator & affiliation) shown for PMID evidence
-* Warning message before deleting evidence
+* Warning message before deleting PMID evidence
 * Legacy names displayed for variants with ClinVar entries
-* Mosaic added as adjective option for AD and Other MOIs
-* ClinGen Allele Registry IDs displayed for all variants
 * Link to VCI SOP added to Help pulldown
 
 ### Gene Curation Interface (GCI)
