@@ -11,7 +11,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 1 new Affiliation added (47 total)
+* 1 new Affiliation (Peroxisomal Disorders) added (47 total)
 
 ### Variant Curation Interface (VCI)
 * ClinVar submission export format available for limited VCEPs
