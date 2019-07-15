@@ -277,7 +277,7 @@ After entering an ID and saving, the disease term name, ID, and definition (if o
 
 A curator is required to identify the specific Mode of Inheritance by choosing from the selection available in the pull-down. 
 
- ![](https://drive.google.com/uc?id=1xpGmk0bagxpMryDXenOLIbowLVQWln71)
+ ![](https://drive.google.com/open?id=1MkHeZ3OUrMKbmWVxQnjz22X0K8N8HCYT)
 
 
 
