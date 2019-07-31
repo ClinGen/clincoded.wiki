@@ -4,7 +4,7 @@
 ### Sitewide
 * 1 new Affiliation (Peroxisomal Disorders)
 * 5 more Affiliations, including DICER1 and miRNA-Processing Gene EP (53 total) (added as a patch, 2019.07.31) 
-* Mosaic added as adjective option for AD and Other MOIs (added as a patch, 2019.07.31)
+* Mosaic as adjective option for AD and Other MOIs (added as a patch, 2019.07.31)
 
 ### Variant Curation Interface (VCI)
 * ClinVar submission export format available for VCEPs
