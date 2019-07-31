@@ -1,17 +1,9 @@
-# Release 28 (2019-TBD)
-## Added functionality and features
-
-### Variant Curation Interface (VCI)
-* Case/Segregation granular evidence capture
-* Mosaic added as adjective option for AD and Other MOIs
-* ClinGen Allele Registry IDs displayed for all variants
-
-
 # Release 27 (2019-07-13)
 ## Added functionality and features
 
 ### Sitewide
 * 1 new Affiliation (Peroxisomal Disorders) added (47 total)
+* Mosaic added as adjective option for AD and Other MOIs (added as a patch on 07.31.2019)
 
 ### Variant Curation Interface (VCI)
 * ClinVar submission export format available for limited VCEPs
