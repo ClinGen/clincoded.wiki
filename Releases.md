@@ -2,11 +2,12 @@
 ## Added functionality and features
 
 ### Sitewide
-* 1 new Affiliation (Peroxisomal Disorders) added (47 total)
-* Mosaic added as adjective option for AD and Other MOIs (added as a patch on 07.31.2019)
+* 1 new Affiliation (Peroxisomal Disorders)
+* 5 more Affiliations, including DICER1 and miRNA-Processing Gene EP, added as a patch, 2019.07.31 (53 total) 
+* Mosaic added as adjective option for AD and Other MOIs (added as a patch, 2019.07.31)
 
 ### Variant Curation Interface (VCI)
-* ClinVar submission export format available for limited VCEPs
+* ClinVar submission export format available for VCEPs
 * Full provenance (curator & affiliation) shown for PMID evidence
 * Warning message before deleting PMID evidence
 * Legacy names displayed for variants with ClinVar entries
