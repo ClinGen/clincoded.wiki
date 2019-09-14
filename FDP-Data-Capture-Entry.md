@@ -1,6 +1,6 @@
 Coming soon...
 
-# Entering Variant and Data Source Information 
+# Part 1: Entering Variant and Data Source Information 
 
 # _Example_
 
@@ -35,3 +35,17 @@ Note: The PMID/DOI requirement helps to ensure that functional data going into t
 
 ### Contribution Affiliation
 * indicates who is entering this data into the spreadsheet/VCI
+* Required: Affiliation code and label
+
+Note: For users affiliated with a ClinGen Variant Curation Expert Panel (VCEP) or Working Group, affiliation code and labels can be found here. 
+
+### Associated Condition
+* indicates disease/phenotype context under which the variant is being evaluated (this is ultimately determined by the curator entering the data, who makes this judgment using the information in the data source (PMID/DOI))
+* Required: use of ontology code and label
+* Please use a [MONDO ID term] (https://www.ebi.ac.uk/ols/ontologies/mondo) 
+
+Note: The associated condition entered is not required for the VCI; however, it is stored in the FDRepo database for potential downstream querying purposes.
+
+
+
+# Part 2: Entering Experimental Methods, Materials, and Effects
