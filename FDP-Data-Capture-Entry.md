@@ -49,3 +49,7 @@ Note: The associated condition entered is not required for the VCI; however, it 
 
 
 # Part 2: Entering Experimental Methods, Materials, and Effects
+
+# _Example_
+
+![](https://drive.google.com/uc?id=1QEdpwuJWSsfP9XlNXEdex4fK7s-R5yCk)
