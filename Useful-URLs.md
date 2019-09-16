@@ -17,3 +17,5 @@ Allele Registry: [http://reg.clinicalgenome.org/](http://reg.clinicalgenome.org/
 Pathogenicity Calculator: [http://calculator.clinicalgenome.org/](http://calculator.clinicalgenome.org/)
 
 Evidence Repository: [https://erepo.clinicalgenome.org/](https://erepo.clinicalgenome.org/)
+
+Linked Data Hub: [https://ldh.clinicalgenome.org/](https://ldh.clinicalgenome.org/) --- Coming Soon
