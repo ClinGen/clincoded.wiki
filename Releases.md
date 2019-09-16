@@ -19,6 +19,9 @@
 * Allow Mammalian Phenotype Ontology MP IDs as additional option in Experimental/Model Systems
 * Additional species (zebra finch) added to non-human model organism pulldown
 
+### Backend feature 
+* Updated ClinVar import to support the new VCV XML data structure (added as a patch, 2019.09.15)
+
 # Release 26 (2019-03-29)
 ## Added functionality and features
 
