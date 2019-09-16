@@ -28,19 +28,19 @@ The Ca/ClinVar IDs are used as the primary variant identifiers within the FDRepo
 ## Data Source
 
 ### Contribution Source
-* indicates where the data is coming from
+* Indicates where the data is coming from
 * Required: "PMID" or "DOI" (PMID preferred if available)
 
 Note: The PMID/DOI requirement helps to ensure that functional data going into the VCI has been peer-reviewed or (at the least) is publically available online, allowing users of the VCI to access the data source if needed.
 
 ### Contribution Affiliation
-* indicates who is entering this data into the spreadsheet/VCI
+* Indicates who is entering this data into the spreadsheet/VCI
 * Required: Affiliation code and label
 
 Note: For users affiliated with a ClinGen Variant Curation Expert Panel (VCEP) or Working Group, affiliation code and labels can be found here. 
 
 ### Associated Condition
-* indicates disease/phenotype context under which the variant is being evaluated (this is ultimately determined by the curator entering the data, who makes this judgment using the information in the data source (PMID/DOI))
+* Indicates disease/phenotype context under which the variant is being evaluated (this is ultimately determined by the curator entering the data, who makes this judgment using the information in the data source (PMID/DOI))
 * Required: use of ontology code and label
 * Please use a [MONDO ID term](https://www.ebi.ac.uk/ols/ontologies/mondo) 
 
@@ -66,17 +66,23 @@ Note: To ensure appropriate ontology terms are being used we suggest they are ch
 
 ## Method
 
-* indicates the method used (ex. flow cytometry, confocal microscopy)  
+* Indicates the method used (ex. flow cytometry, confocal microscopy)  
 * Required: use of ontology term code and label
 
 ## Material(s)
 
-* indicates the materials used and if they were patient-derived
+* Indicates the materials used and if they were patient-derived
 * Required: use of ontology term code and label
 * Required: Patient sourced "Yes" or "No"; if "Yes", patient genotype (i.e. was the patient heterozygous or homozygous for this variant?)
 
 Note: Materials entered should be only those which are importantly relevant to the evaluation of the data in applying PS3/BS3 codes.
 
 ## Effect(s)
-* indicates what was being assessed in the experiment using the above method and material(s)  
+* Indicates what was being assessed or measured in the experiment  
 * Required: use of ontology term code and label
+
+### Effect value
+* Indicates effect output
+* Required: qualitative term or quantitative (use if available) value 
+* Recommended qualitative terms: Normal, Abnormal, Increased, Decreased
+* Recommended quantitative value format: % (of normal)
