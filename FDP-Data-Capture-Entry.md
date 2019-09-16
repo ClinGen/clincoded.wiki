@@ -50,6 +50,21 @@ Note: The associated condition entered is not required for the VCI; however, it 
 
 # Part 2: Entering Experimental Methods, Materials, and Effects
 
+
 # _Example_
 
 ![](https://drive.google.com/uc?id=1QEdpwuJWSsfP9XlNXEdex4fK7s-R5yCk)
+
+Ontology terms must be used in describing the method(s), material(s) and effect(s); this facilitates a much more controlled and consistent (i.e. reusable) vocabulary when describing these key functional assay elements. These ontologies are also useful for data querying purposes. 
+
+Ontology terms can be found by using the Ontology Lookup Service webpage. We provide some examples of useful ontologies below; however, curators may use whatever is most appropriate for their data/field of study. 
+
+
+![](https://drive.google.com/uc?id=1VmEYJBk4kHFRusr-ggntslI7N5mALtn8)
+
+Note: To ensure appropriate ontologies are being used we suggest they are chosen by (or in coordination with) ClinGen VCEPs or experts who have familiarity with the aggregate functional assay literature for their respective gene/disease pairs. 
+
+## Method
+
+* Required: use of ontology term code and label
+  
