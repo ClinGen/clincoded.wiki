@@ -55,16 +55,28 @@ Note: The associated condition entered is not required for the VCI; however, it 
 
 ![](https://drive.google.com/uc?id=1QEdpwuJWSsfP9XlNXEdex4fK7s-R5yCk)
 
-Ontology terms must be used in describing the method(s), material(s) and effect(s); this facilitates a much more controlled and consistent (i.e. reusable) vocabulary when describing these key functional assay elements. These ontologies are also useful for data querying purposes. 
+For each experiment performed, ontology terms must be used in describing the method, material(s) and effect(s); this facilitates a much more controlled and consistent (i.e. reusable) vocabulary when describing these key functional assay elements. These ontologies are also used for data querying purposes. 
 
-Ontology terms can be found by using the Ontology Lookup Service webpage. We provide some examples of useful ontologies below; however, curators may use whatever is most appropriate for their data/field of study. 
+Ontology terms can be found by using the [Ontology Lookup Service](https://www.ebi.ac.uk/ols/index). We provide some examples of useful ontologies below; however, curators may use whatever they determine is most appropriate (is accurate and can be reusable across studies performed in the respective gene/disease they are curating).
 
 
 ![](https://drive.google.com/uc?id=1VmEYJBk4kHFRusr-ggntslI7N5mALtn8)
 
-Note: To ensure appropriate ontologies are being used we suggest they are chosen by (or in coordination with) ClinGen VCEPs or experts who have familiarity with the aggregate functional assay literature for their respective gene/disease pairs. 
+Note: To ensure appropriate ontology terms are being used we suggest they are chosen by (or in coordination with) ClinGen VCEPs or experts who have familiarity with the aggregate functional assay literature for their respective gene/disease pairs. 
 
 ## Method
 
+* indicates the method used (ex. flow cytometry, confocal microscopy)  
 * Required: use of ontology term code and label
-  
+
+## Material(s)
+
+* indicates the materials used and if they were patient-derived
+* Required: use of ontology term code and label
+* Required: Patient sourced "Yes" or "No"; if "Yes", patient genotype (i.e. was the patient heterozygous or homozygous for this variant?)
+
+Note: Materials entered should be only those which are importantly relevant to the evaluation of the data in applying PS3/BS3 codes.
+
+## Effect(s)
+* indicates what was being assessed in the experiment using the above method and material(s)  
+* Required: use of ontology term code and label
