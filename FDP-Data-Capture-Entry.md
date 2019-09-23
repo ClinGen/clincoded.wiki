@@ -74,6 +74,7 @@ Note: To ensure appropriate ontology terms are being used we suggest they are ch
 * Indicates the materials used and if they were patient-derived
 * Required: use of ontology term code and label
 * Required: Patient sourced "Yes" or "No"; if "Yes", patient genotype (i.e. was the patient heterozygous or homozygous for this variant?)
+* Patient genotype must be entered using the Genotype Ontology (GENO); options include: GENO:0000135 (heterozygous) or GENO:0000136 (homozygous)
 
 Note: Materials entered should be only those which are importantly relevant to the evaluation of the data in applying PS3/BS3 codes.
 
