@@ -99,3 +99,11 @@ Note: Materials entered should be only those which are importantly relevant to t
 
 ### _Example:_
 ![](https://drive.google.com/uc?id=1XJdVCbCk6321CuQhSUx4Jh0x6blmezrx)
+
+
+# Part 3: Entering Quality Control Parameters
+
+
+# _Example_
+
+![](https://drive.google.com/uc?id=1QEdpwuJWSsfP9XlNXEdex4fK7s-R5yCk)
