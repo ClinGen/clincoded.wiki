@@ -76,8 +76,10 @@ Note: To ensure appropriate ontology terms are being used we suggest they are ch
 * Required: Patient sourced "Yes" or "No"; if "Yes", patient genotype (i.e. was the patient heterozygous or homozygous for this variant?)
 * Patient genotype must be entered using the Genotype Ontology (GENO); options include: GENO:0000135 (heterozygous) or GENO:0000136 (homozygous)
 
-* Example:
-![]https://drive.google.com/open?id=1v3ls01_LV6ODWUEeVop_nn5CM1zoIGCh
+### _Example_:
+![](https://drive.google.com/open?id=1v3ls01_LV6ODWUEeVop_nn5CM1zoIGCh)
+
+
 Note: Materials entered should be only those which are importantly relevant to the evaluation of the data in applying PS3/BS3 codes.
 
 ## Effect(s)
