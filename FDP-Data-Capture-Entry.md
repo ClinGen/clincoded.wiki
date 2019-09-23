@@ -37,7 +37,7 @@ Note: The PMID/DOI requirement helps to ensure that functional data going into t
 * Indicates who is entering this data into the spreadsheet/VCI
 * Required: Affiliation code and label
 
-Note: For users affiliated with a ClinGen Variant Curation Expert Panel (VCEP) or Working Group, affiliation code and labels can be found here. 
+Note: For users affiliated with a ClinGen Variant Curation Expert Panel (VCEP) or Working Group, affiliation code and labels can be found [here] (https://docs.google.com/spreadsheets/d/1_kStFxqSC4Qkbwnom_zZY0oKFBPpszOeUvVE44Td_gI/edit#gid=0). 
 
 ### Associated Condition
 * Indicates disease/phenotype context under which the variant is being evaluated (this is ultimately determined by the curator entering the data, who makes this judgment using the information in the data source (PMID/DOI))
