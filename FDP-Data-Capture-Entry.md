@@ -107,3 +107,17 @@ Note: Materials entered should be only those which are importantly relevant to t
 # _Example_
 
 ![](https://drive.google.com/uc?id=1PRWilNlVC9LRVFhqCR82vZUsgdWPqTtd)
+
+### Experimental Repeats
+* Required: either a number value or "Not reported"
+
+### Normal control
+* Required: free text description of the normal (wild-type) control used
+
+### Validation control
+* Required: "Yes" or "No"
+* Required: If "Yes", a free text description of the validation controls used
+
+### Statistical analysis
+* Required: "Yes" or "No"
+* Required: If "Yes", a free text description of the statistical analysis result reported
