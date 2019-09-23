@@ -92,3 +92,6 @@ Note: Materials entered should be only those which are importantly relevant to t
 * Required: qualitative term or quantitative (use if available) value 
 * Recommended qualitative terms: Normal, Abnormal, Increased, Decreased
 * Recommended quantitative value format: % (of normal)
+
+### _Example:_
+![](https://drive.google.com/uc?id=1XJdVCbCk6321CuQhSUx4Jh0x6blmezrx)
