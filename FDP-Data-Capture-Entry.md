@@ -78,7 +78,7 @@ Note: To ensure appropriate ontology terms are being used we suggest they are ch
 
 ### _Example_:
 
-![](https://drive.google.com/open?id=1v3ls01_LV6ODWUEeVop_nn5CM1zoIGCh)
+![](https://drive.google.com/uc?id=1v3ls01_LV6ODWUEeVop_nn5CM1zoIGCh)
 
 
 Note: Materials entered should be only those which are importantly relevant to the evaluation of the data in applying PS3/BS3 codes.
