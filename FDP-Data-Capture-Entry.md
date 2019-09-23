@@ -62,7 +62,7 @@ Ontology terms can be found by using the [Ontology Lookup Service](https://www.e
 
 ![](https://drive.google.com/uc?id=1VmEYJBk4kHFRusr-ggntslI7N5mALtn8)
 
-Note: To ensure appropriate ontology terms are being used we suggest they are chosen by (or in coordination with) ClinGen VCEPs or experts who have familiarity with the aggregate functional assay literature for their respective gene/disease pairs. 
+Note: To ensure appropriate ontology terms are being used we suggest they are selected by (or in coordination with) ClinGen VCEPs or experts who have familiarity with the aggregate functional assay literature (for the specific gene(s) they are entering data for). 
 
 ## Method
 
