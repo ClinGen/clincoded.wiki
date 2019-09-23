@@ -77,6 +77,7 @@ Note: To ensure appropriate ontology terms are being used we suggest they are ch
 * Patient genotype must be entered using the Genotype Ontology (GENO); options include: GENO:0000135 (heterozygous) or GENO:0000136 (homozygous)
 
 ### _Example_:
+
 ![](https://drive.google.com/open?id=1v3ls01_LV6ODWUEeVop_nn5CM1zoIGCh)
 
 
