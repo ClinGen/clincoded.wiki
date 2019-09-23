@@ -93,5 +93,9 @@ Note: Materials entered should be only those which are importantly relevant to t
 * Recommended qualitative terms: Normal, Abnormal, Increased, Decreased
 * Recommended quantitative value format: % (of normal)
 
+### Effect comments
+* free text box 
+* can be used to enter any additional information about the effect/effect value that may be important to include 
+
 ### _Example:_
 ![](https://drive.google.com/uc?id=1XJdVCbCk6321CuQhSUx4Jh0x6blmezrx)
