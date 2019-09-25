@@ -115,6 +115,7 @@ Note: Materials entered should be only those which are importantly relevant to t
 * Required: free text description of the normal (wild-type) control used
 
 ### Validation control
+* Validation controls refer to known pathogenic and/or benign variant controls included in the study; these establish the assay output range which can be expected for these classes of variants
 * Required: "Yes" or "No"
 * Required: If "Yes", a free text description of the validation controls used
 
