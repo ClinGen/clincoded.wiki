@@ -23,7 +23,7 @@ Note: CaIDs may not be available for certain types of variants such as CNVs; in 
 
 
 ****_Comments:_**** 
-The Ca/ClinVar IDs are used as the primary variant identifiers within the FDRepo database; at least one is required for the data to be uploaded to the VCI. These identifiers may also be useful for downstream data querying purposes. Gene and HGVS notation details entered are not needed by the VCI but will be stored in the FDRepo database and are helpful for curators to recognize and track their data entries within the spreadsheet.
+The Ca/ClinVar IDs are used as the primary variant identifiers within the FDRepo database; at least one is required for the data to be uploaded to the VCI. These identifiers may also be useful for downstream data querying purposes. Gene and HGVS notation details are not needed by the VCI but will be stored in the FDRepo database and are helpful for curators to recognize and track their data entries within the spreadsheet.
 
 ## Data Source
 
@@ -66,7 +66,7 @@ Note: To ensure appropriate ontology terms are being used we suggest they are se
 
 ## Method
 
-* Indicates the method used (ex. flow cytometry, confocal microscopy)  
+* Indicates the type of method used 
 * Required: use of ontology term code and label
 
 ## Material(s)
@@ -95,7 +95,7 @@ Note: Materials entered should be only those which are importantly relevant to t
 
 ### Effect comments
 * free text box 
-* can be used to enter any additional information about the effect/effect value that may be important to include 
+* can be used to enter any additional information about the effect/effect value that may be important to include
 
 ### _Example:_
 ![](https://drive.google.com/uc?id=1XJdVCbCk6321CuQhSUx4Jh0x6blmezrx)
