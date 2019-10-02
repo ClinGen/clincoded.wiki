@@ -18,8 +18,9 @@ Coming soon...
 Note: CaIDs may not be available for certain types of variants such as CNVs; in these cases, the ClinVar ID can be used
 
 ### Canonical Allele HGVS Notation
-* Required: RefSeq
+* Required: RefSeq (ex. NM_#)
 * Required: "c." or "g." ("p." is optional)
+* HGVS notation [help](https://varnomen.hgvs.org/recommendations/DNA/)
 
 
 ****_Comments:_**** 
