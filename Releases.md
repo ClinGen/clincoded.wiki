@@ -1,3 +1,18 @@
+# Release 28 (2019-10-TBD)
+## Added functionality and features
+
+### Sitewide
+* TBD
+
+### Variant Curation Interface (VCI)
+* TBD
+
+### Gene Curation Interface (GCI)
+* TBD
+
+### Backend feature 
+* TBD
+
 # Release 27 (2019-07-13)
 ## Added functionality and features
 
