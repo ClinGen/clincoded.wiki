@@ -2,7 +2,8 @@
 ## Added functionality and features
 
 ### Sitewide
-* TBD
+* 7 more Affiliations (60 total)
+* 2 new Approved VCEPs now able to publish to Evidence Repository (TP53 and LSD)
 
 ### Variant Curation Interface (VCI)
 * TBD
