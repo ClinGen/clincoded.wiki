@@ -13,7 +13,7 @@
 * Link to standardized evidence summary text added to Classification Matrix
 
 ### Backend feature 
-* ClinGen Allele Registry (CAid) now saved variant added via ClinVar Variation IDs
+* ClinGen Allele Registry (CAid) now saved for variants added via ClinVar Variation IDs
 
 
 # Release 27 (2019-07-13)
