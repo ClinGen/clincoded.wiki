@@ -6,7 +6,7 @@
 * 2 new Approved VCEPs now able to publish to Evidence Repository (TP53 and LSD)
 
 ### Variant Curation Interface (VCI)
-* Granular evidence capture of case/segregation evidence (PMIDs only; other evidence sources will follow in next release)
+* Granular evidence capture of case/segregation evidence (PMIDs only; other evidence sources will follow in subsequent release)
 
 ### Gene Curation Interface (GCI)
 * TBD
