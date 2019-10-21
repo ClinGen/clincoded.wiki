@@ -4,12 +4,16 @@
 ### Sitewide
 * 7 more Affiliations (60 total)
 * 2 new Approved VCEPs now able to publish to Evidence Repository (TP53 and LSD)
+* 2 VCEP guidelines version updated 
 
 ### Variant Curation Interface (VCI)
 * Granular evidence capture of case/segregation evidence (PMIDs only; other evidence sources will follow in subsequent release)
 
 ### Gene Curation Interface (GCI)
-* TBD
+* Link to standardized evidence summary text added to Classification Matrix
+
+### Backend feature 
+* ClinGen Allele Registry (CAid) now saved for every ClinVar variant
 
 
 # Release 27 (2019-07-13)
