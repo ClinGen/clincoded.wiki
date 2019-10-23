@@ -2,7 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 7 more Affiliations (60 total)
+* 8 more Affiliations (60 total)
 * 2 new Approved VCEPs now able to publish to Evidence Repository (TP53 and LSD)
 * 2 VCEP guidelines version updated 
 
