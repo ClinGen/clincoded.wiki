@@ -4,7 +4,7 @@
 ### Sitewide
 * 8 more Affiliations (61 total)
 * 2 new Approved VCEPs now able to publish to Evidence Repository (TP53 and LSD)
-* 2 VCEP guidelines version updated 
+* 2 VCEP guidelines versions updated 
 
 ### Variant Curation Interface (VCI)
 * Granular evidence capture of case/segregation evidence (PMIDs only; other evidence sources will follow in subsequent release)
