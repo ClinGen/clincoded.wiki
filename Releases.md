@@ -1,3 +1,20 @@
+# Release 29 (2019-11-12)
+## Added functionality and features
+
+### Variant Curation Interface (VCI)
+* Filtering of All Variant Interpretations Table on dashboard by Variant, Disease, MOI, and/or status
+* Download CSV list of filtered variant interpretations
+* Link from Conservation Analysis table in Variant Type/Missense Tab to the comparison view in UCSC (-30nt to +30nt)
+* Updated gnomAD population table to version 2.1.1
+
+### Gene Curation Interface (GCI)
+* Filtering of All Gene-Disease Records Table on dashboard by Gene, Disease, MOI, and/or status
+* Download CSV list of filtered gene-disease records
+
+### Bug fixes
+* TBD
+
+
 # Release 28 (2019-10-23)
 ## Added functionality and features
 
