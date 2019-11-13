@@ -1,4 +1,4 @@
-# Release 29 (2019-11-12)
+# Release 29 (2019-11-14)
 ## Added functionality and features
 
 ### Variant Curation Interface (VCI)
