@@ -13,6 +13,7 @@
 
 ### Bug fixes
 * Variant interpretation records affected by the change in ClinVar XML format have now all been corrected, and so the GRCh37 warning messages will no longer appear
+* Developers edited multiple records based on user requests. Such curation edits, and other bug fixes, are given a special status in our development queue with the highest priority given to curation blockers.
 
 
 # Release 28 (2019-10-23)
