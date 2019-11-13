@@ -13,7 +13,6 @@
 
 ### Bug fixes
 * Variant interpretation records affected by the change in ClinVar XML format have now all been corrected, and so the GRCh37 warning messages will no longer appear
-* 
 
 
 # Release 28 (2019-10-23)
