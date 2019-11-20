@@ -1,3 +1,7 @@
+![Screen Shot 2019-11-18 at 4 56 29 PM](https://user-images.githubusercontent.com/15131169/69107174-67d06600-0a25-11ea-9bf1-d642b7cd2c47.png)
+
+
+
 # Variant Curation Interface Help Doc
 
 ## Table of Contents
