@@ -224,7 +224,13 @@ j. View of a curator’s current Variant Interpretation curation records – Thi
 
 k. View of a curator’s current Gene-Disease curation records – This section provides a list of edits made by a curator within the Gene Curation Interface. A curator only views their own Gene-Disease Records. Each highlighted text is a direct link to the Gene-Disease Record a curator was previously curating.
 
+l. Download the complete or filtered Gene-Disease curation records or Variant Interpretations listed as a .csv file.
+
 m. Logout – available from all pages
+
+n. Filter the Gene-Disease Records or Variant Interpretations by Variant/Gene, disease, or mode of inheritance. 
+
+o. Filter the Gene-Disease Records or Variant Interpretations by curation status. 
 
 ![](https://user-images.githubusercontent.com/46766411/69371393-98e2ad80-0c54-11ea-99a2-137c8a418f24.png)  
 
