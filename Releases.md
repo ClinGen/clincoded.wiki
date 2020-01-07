@@ -1,3 +1,16 @@
+# Release 30 (2020-01-08)
+## Added functionality and features
+
+### Variant Curation Interface (VCI)
+* TBD
+
+### Gene Curation Interface (GCI)
+* TBD
+
+### Bug fixes
+* Developers edited multiple records based on user requests. Such curation edits, and other bug fixes, are given a special status in our development queue with the highest priority given to curation blockers.
+
+
 # Release 29 (2019-11-14)
 ## Added functionality and features
 
