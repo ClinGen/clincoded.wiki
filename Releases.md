@@ -1,11 +1,17 @@
 # Release 30 (2020-01-08)
 ## Added functionality and features
 
+### Sitewide
+* 2 more Affiliations (61 total)
+
 ### Variant Curation Interface (VCI)
-* TBD
+* Updated MaxEntScan link
 
 ### Gene Curation Interface (GCI)
-* TBD
+* When approving a Classification an affiliation can now attribute an alternate affiliation as the Approver, and also recognize curation Contributors. 
+* Specification of an SOP version number other than the current default (version 7) for an approved Classification
+* Updated HPO browser links
+* Multiple UBERON IDs can now be added
 
 ### Bug fixes
 * Developers edited multiple records based on user requests. Such curation edits, and other bug fixes, are given a special status in our development queue with the highest priority given to curation blockers.
@@ -33,7 +39,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 8 more Affiliations (61 total)
+* 6 more Affiliations (59 total)
 * 2 new Approved VCEPs now able to publish to Evidence Repository (TP53 and LSD)
 * 2 VCEP guidelines versions updated 
 
