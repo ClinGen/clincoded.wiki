@@ -9,7 +9,7 @@
 
 ### Gene Curation Interface (GCI)
 * When approving a Classification an affiliation can now attribute an alternate affiliation as the Approver, and also recognize curation Contributors 
-* Specification of an SOP version number other than the current default (version 7) for an approved Classification
+* Specification of an SOP version number other than the default (currently version 7) for an approved Classification
 * Updated HPO browser links
 * Multiple UBERON IDs can now be added
 
