@@ -11,7 +11,7 @@
    
 ### Gene Curation Interface (GCI)
 * Status changes to Gene-Disease Records (such as creating a record, and provisioning, approving, publishing, or unpublishing a classification) are now sent automatically to the ClinGen streaming service. The first receiver of this new data stream is the [Gene Tracking System](http://clingen.sirs.unc.edu/).
-* General notes can now be associated with PubMed articles in Gene-Disease Records. Any PubMed articles marked as containing "Non-scorable evidence" now appear in a table in the Evidence Summary.
+* General notes can now be associated with PubMed articles in Gene-Disease Records. Any PubMed articles marked as containing "Non-scorable evidence" now appear in a table at the bottom of the Evidence Summary.
 
 ### Backend feature 
 * New affiliation transfer tool allows interfaces admin personnel (contactable via the helpdesk) to transfer ownership of VCI Interpretation Records and GCI Gene-Disease Records from individuals to affiliations, and from one affiliation to another.
