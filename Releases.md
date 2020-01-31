@@ -14,10 +14,10 @@
 * General notes can now be associated with PubMed articles in Gene-Disease Records. Any PubMed articles marked as containing "Non-scorable evidence" now appear in a table in the Evidence Summary.
 
 ### Backend feature 
-* Affiliation transfer tool that allows interfaces admin personnel (contactable via the helpdesk) to transfer ownership of VCI Interpretation Records and GCI Gene-Disease Records from individuals to affiliations, and from one affiliation to another
+* New affiliation transfer tool allows interfaces admin personnel (contactable via the helpdesk) to transfer ownership of VCI Interpretation Records and GCI Gene-Disease Records from individuals to affiliations, and from one affiliation to another.
 
 ### Bug fixes
-* Approved Evaluation summaries are now viewable by any other user in the VCI. Previously these summaries were not populating with data for some users.
+* Approved Evaluation summaries are now viewable by any other user in the VCI. Previously these summaries were not populating with data for some users
 * Bug fixed that prevented some records with Semidominant Mode of Inheritance from being published
 
 
