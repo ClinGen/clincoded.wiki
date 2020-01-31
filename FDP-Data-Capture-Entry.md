@@ -1,5 +1,3 @@
-Coming soon...
-
 # Part 1: Entering Variant and Data Source Information 
 
 # _Example_
