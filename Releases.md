@@ -6,7 +6,7 @@
 * Warning message added to Affiliation change modal because we recommend users close all GCI/VCI tabs they have open when they switch between different Affiliations during a session
 
 ### Variant Curation Interface (VCI)
-* Granular functional assay data from PubMed articles can now be displayed for a variant in the Experimental tab in the VCI. VCEPs would need to enter these data via a structured format into a spreadsheet, as described [here](https://github.com/ClinGen/clincoded/wiki/FDP-Data-Capture-Entry), and by submitting this format to ClinGen's Functional Evidence Repository (FDRepo) these data would then subsequently be viewable in the VCI.
+* Granular functional assay data from PubMed articles can now be displayed for a variant in the Experimental tab in the VCI. VCEPs would need to enter these data via a structured format into a spreadsheet, as described [here](https://github.com/ClinGen/clincoded/wiki/FDP-Data-Capture-Entry), and by submitting this format to ClinGen's Functional Data Repository (FDRepo) these data would then subsequently be viewable in the VCI.
 * User agreements/disclaimers have been added/updated throughout the VCI, as per the texts provided by ClinGen's Data Access, Privacy, and Confidentiality (DAPC) Working Group
    
 ### Gene Curation Interface (GCI)
