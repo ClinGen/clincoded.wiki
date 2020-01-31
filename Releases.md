@@ -1,3 +1,26 @@
+# Release 31 (2020-02-TBD)
+## Added functionality and features
+
+### Sitewide
+* 1 new Affiliation for Thrombosis VCEP (62 total)
+* Warning message added to Affiliation change modal because we recommend users close all GCI/VCI tabs they have open when they switch between different Affiliations during a session
+
+### Variant Curation Interface (VCI)
+* Granular functional assay data from PubMed articles can now be displayed for a variant in the Experimental tab in the VCI. VCEPs would need to enter these data via a structured format into a spreadsheet, as described [here](https://github.com/ClinGen/clincoded/wiki/FDP-Data-Capture-Entry), and by submitting this format to ClinGen's Functional Evidence Repository (FDRepo) these data would then subsequently be viewable in the VCI.
+* User agreements/disclaimers have been added/updated throughout the VCI, as per the texts provided by ClinGen's Data Access, Privacy, and Confidentiality (DAPC) Working Group
+   
+### Gene Curation Interface (GCI)
+* Status changes to Gene-Disease Records (such as creating a record, and provisioning, approving, publishing, or unpublishing a classification) are now sent automatically to the ClinGen streaming service. The first receiver of this new data stream is the UNC gene tracking system. 
+* General notes can now be associated with PubMed articles in Gene-Disease Records. Any PubMed articles marked as containing "Non-scorable evidence" now appear in a table in the Evidence Summary.
+
+### Backend feature 
+* Affiliation transfer tool that allows interfaces admin personnel (contactable via the helpdesk) to transfer ownership of VCI Interpretation Records and GCI Gene-Disease Records from individuals to affiliations, and from one affiliation to another
+
+### Bug fixes
+* Approved Evaluation summaries are now viewable by any other user in the VCI. Previously these summaries were not populating with data for some users.
+* Bug fixed that prevented some records with Semidominant Mode of Inheritance from being published
+
+
 # Release 30 (2020-01-08)
 ## Added functionality and features
 
