@@ -7,7 +7,7 @@
 
 ### Variant Curation Interface (VCI)
 * Granular functional assay data from PubMed articles can now be displayed for a variant in the Experimental tab in the VCI. VCEPs would need to enter these data via a structured format into a spreadsheet, as described [here](https://github.com/ClinGen/clincoded/wiki/FDP-Data-Capture-Entry), and by submitting this format to ClinGen's Functional Data Repository (FDRepo) these data would then subsequently be viewable in the VCI.
-* Updated text for "Submission Policy Agreement", that is triggered when a variant interpretation is initiated. Note: user agreements/disclaimers that were recently provided by ClinGen's Data Access, Privacy, and Confidentiality (DAPC) Working Group will appear in the next release (R32)
+* Updated text for "Submission Policy Agreement", that is triggered when a variant interpretation is initiated. Note: user agreement/disclaimer texts that were recently provided by ClinGen's Data Access, Privacy, and Confidentiality (DAPC) Working Group will appear in the next release (R32)
    
 ### Gene Curation Interface (GCI)
 * Status changes to Gene-Disease Records (such as creating a record, and provisioning, approving, publishing, or unpublishing a classification) are now sent automatically to the ClinGen streaming service. The first receiver of this new data stream is the [Gene Tracking System](http://clingen.sirs.unc.edu/).
