@@ -1,4 +1,4 @@
-# Release 31 (2020-02-TBD)
+# Release 31 (2020-02-07)
 ## Added functionality and features
 
 ### Sitewide
