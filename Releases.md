@@ -5,6 +5,8 @@
 * 7 new Affiliations (69 total)
 * MANE transcripts now used to generate HGVS variant titles for variants without a ClinVar preferred title
 * Terms of Use agreement now available for view from the Help pulldown in the header (text supplied by DAPC WG)
+
+### Variant Curation Interface (VCI)
 * PHI warning texts updated  (text supplied by DAPC WG)
 
 ### Gene Curation Interface (GCI)
