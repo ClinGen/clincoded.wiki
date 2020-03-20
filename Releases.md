@@ -1,5 +1,23 @@
-# Release 32 (2020-03-TBD)
-Coming soon...
+# Release 32 (2020-03-21)
+## Added functionality and features
+
+### Sitewide
+* 7 new Affiliations (69 total)
+* MANE transcripts now used to generate HGVS variant titles for variants without a ClinVar preferred title
+* Terms of Use agreement now available for view from the Help pulldown in the header (text supplied by DAPC WG)
+* PHI warning texts updated  (text supplied by DAPC WG)
+
+### Gene Curation Interface (GCI)
+* Gene-Disease record creation is now restricted to only those users curating as part of a GCEP
+* Provisional Classifications now viewable by all users in the GCI
+* HPO term names can now be automatically imported and displayed when adding Human Phenotype IDs (HP IDs)
+* **No Reported Evidence** now changed to **No Known Disease Relationship**
+* **No Known Disease Relationship** automatically classified in Classification Matrix when there is no scored genetic evidence and no contradictory evidence
+* **Animal Model Only** tag automatically applied to **No Known Disease Relationship** Classifications with only non-human experimental evidence
+
+### Bug fixes
+* ClinVar overall interpretation and submissions data are displaying again in the basic info tab in the VCI
+
 
 # Release 31 (2020-02-07)
 ## Added functionality and features
