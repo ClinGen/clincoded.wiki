@@ -2,7 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 7 new Affiliations (69 total)
+* 6 new Affiliations (69 total)
 * MANE transcripts now used to generate HGVS variant titles for variants without a ClinVar preferred title
 * Terms of Use agreement now available for view from the Help pulldown in the header (text supplied by DAPC WG)
 
@@ -25,7 +25,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 1 new Affiliation for Thrombosis VCEP (62 total)
+* 1 new Affiliation for Thrombosis VCEP (63 total)
 * Warning message added to Affiliation change modal because we recommend users close all GCI/VCI tabs they have open when they switch between different Affiliations during a session
 
 ### Variant Curation Interface (VCI)
@@ -48,7 +48,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 2 more Affiliations (61 total)
+* 2 more Affiliations (62 total)
 
 ### Variant Curation Interface (VCI)
 * Updated MaxEntScan link
@@ -85,7 +85,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* 6 more Affiliations (59 total)
+* 6 more Affiliations (60 total)
 * 2 new Approved VCEPs now able to publish to Evidence Repository (TP53 and LSD)
 * 2 VCEP guidelines versions updated 
 
