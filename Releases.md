@@ -1,3 +1,19 @@
+# Release 33 (2020-05-TBD)
+## Added functionality and features
+
+### Sitewide
+* # new Affiliations (## total)
+
+### Variant Curation Interface (VCI)
+* TBD
+
+### Gene Curation Interface (GCI)
+* TBD
+
+### Bug fixes
+* TBD
+
+
 # Release 32 (2020-03-21)
 ## Added functionality and features
 
