@@ -2,7 +2,7 @@
 ## Added functionality and features
 
 ### Sitewide
-* # new Affiliations (## total)
+* no. new Affiliations (## total)
 
 ### Variant Curation Interface (VCI)
 * TBD
