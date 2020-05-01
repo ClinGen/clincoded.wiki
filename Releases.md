@@ -6,7 +6,7 @@
 * Streamlined automated user registration 
 
 ### Variant Curation Interface (VCI)
-* Structured case/segregation data can now be captured for evidence from non-published sources (e.g Clinical Lab)
+* Structured case/segregation data can now be captured for evidence from non-published sources (e.g. Clinical Lab)
 * HPO term names can be automatically imported and displayed when adding Human Phenotype IDs (HP IDs)
 * Labels added to transcripts in basic info tab to indicate MANE transcripts
 
