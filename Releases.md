@@ -2,16 +2,20 @@
 ## Added functionality and features
 
 ### Sitewide
-* no. new Affiliations (## total)
+* 6 new Affiliations (75 total)
+* Streamlined automated user registration 
 
 ### Variant Curation Interface (VCI)
-* TBD
+* Structured case/segregation data can now be captured for evidence from non-published sources (e.g Clinical Lab)
+* HPO term names can be automatically imported and displayed when adding Human Phenotype IDs (HP IDs)
+* Labels added to transcripts in basic info tab to indicate MANE transcripts
 
 ### Gene Curation Interface (GCI)
-* TBD
+* Full evidence summaries for published gene-disease records now exported to the streaming service
+* HGNC REST-API now used as source for all gene symbols
 
 ### Bug fixes
-* TBD
+* The new HGNC API application fixes several gene-disease records that had outdated gene symbols
 
 
 # Release 32 (2020-03-21)
