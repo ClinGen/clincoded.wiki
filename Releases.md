@@ -11,7 +11,7 @@
 * Labels added to transcripts in basic info tab to indicate MANE transcripts
 
 ### Gene Curation Interface (GCI)
-* Full evidence summaries for published gene-disease records now exported to the streaming service
+* Full GDM data and evidence summaries for published gene-disease records now exported to the streaming service
 * HGNC REST-API now used as source for all gene symbols
 
 ### Bug fixes
