@@ -1,8 +1,8 @@
-# Release 33 (2020-05-TBD)
+# Release 33 (2020-05-06)
 ## Added functionality and features
 
 ### Sitewide
-* 6 new Affiliations (75 total)
+* 7 new Affiliations (76 total)
 * Streamlined automated user registration 
 
 ### Variant Curation Interface (VCI)
