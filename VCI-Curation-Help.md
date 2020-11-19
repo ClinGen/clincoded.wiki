@@ -258,33 +258,27 @@ Once you have selected a variant, there are different viewing modes:
 4.	Curation
 
 ### 1. Evidence View
-(see previous section for tab organization) Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators.
+(see previous section for tab organization) Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators. In this mode, you can view all the evidence associated with a variant, clicking between tabs (see above).  The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) do not appear in this mode.
 
-In this mode, you can view all the evidence associated with a variant, clicking between tabs (see above).  The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) do not appear in this mode.
+The Evidence View mode displays two main types of evidence, all curators in the VCI can see all evidence.
+####1. **External evidence**
+The curation interface aggregates dozens of types of evidence from external resources such as [gnomAD](http://gnomad.broadinstitute.org/), [PAGE](https://www.pagestudy.org/), [REVEl](https://sites.google.com/site/revelgenomics/about), [ESP](http://evs.gs.washington.edu/EVS/), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP), etc.  
 
-The Evidence View mode displays the following types of evidence:
-
-External evidence
-The curation interface aggregates evidence from external resources such as [ExAC](http://exac.broadinstitute.org/), [gnomAD](http://gnomad.broadinstitute.org/), [PAGE](https://www.pagestudy.org/), [1000 Genomes](http://www.internationalgenome.org/), [ESP](http://evs.gs.washington.edu/EVS/), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP), etc.  Each curator logged in to the interface can view this evidence when on the Evidence View pages.
-
-Manually curated evidence
+####2. **Manually curated evidence**
 Any evidence a curator enters for a [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for information on manually adding [Case Segregation Data](#1-case-segregation-data) and [Functional Data](#2-functional-data) evidence types. 
 
 
 ### 2. Interpretation
-Note: An Interpretation is specific to the curator who creates it and can only be viewed or edited by that curator. This means that evaluations of the various criteria codes and the value of the interpretation (e.g. pathogenic) are specific to the curator who makes them and cannot be viewed by other curators.
+Note: An interpretation is specific to the curator who creates it and can only be viewed or edited by that curator or the affiliation the curator is curating under. This means that evaluations of the various criteria codes and the value of the interpretation (e.g. pathogenic) are specific to the curator who makes them and cannot be viewed by other curators.
 
-To begin an Interpretation in which you can evaluate the evidence according to the [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf), select “Interpretation +” (see arrow below).  
+To begin an Interpretation in which you can evaluate the evidence according to the [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf), select “Interpretation +”. If you had previously begun an interpretation for this variant the VCI will direct you to that entry. You may have one interpretation per variant in the VCI. 
 
-![](https://drive.google.com/uc?id=1NVbUI8dvJBKCgFaraZKkQUistywjR8Yf)
+![](https://drive.google.com/uc?id=16O_QfcG3B0vXhxCJ_gresql9AF0jjjqj)
 
-Note: if you had previously begun an Interpretation for the variant, you can continue by selecting the pencil icon (see arrow below) next to your previous Interpretation in the ‘All Existing Interpretations’ table in the header.
+You will then be asked to agree to the VCI "Variant Submission Policy", once you agree to that you will be in Interpretation mode.
 
-![](https://drive.google.com/uc?id=189v3B7Oigyvxnk_jaMYJvBxvvJZ6UR7a)
+![](https://drive.google.com/uc?id=1Mpk6FCc3jmGMxbeYnAUVWNWmNUswGbud)
 
-Once you click on “Interpretation +” or the pencil icon if you have previously begun an Interpretation, you will be in Interpretation mode (see next page).  
-
-Note: If another curator(s) has started/completed an Interpretation for the same variant, you will be able to see their name and the status of their Interpretation (In progress, Provisional Classification), but will not be able to view their Interpretation.
 
 Once in Interpretation mode, the following will appear: 
 
