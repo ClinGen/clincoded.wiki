@@ -261,10 +261,10 @@ Once you have selected a variant, there are different viewing modes:
 (see previous section for tab organization) Note: The Evidence View is viewable by any logged in curator and includes both aggregated external evidence and evidence curated manually by individual curators. In this mode, you can view all the evidence associated with a variant, clicking between tabs (see above).  The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) do not appear in this mode.
 
 The Evidence View mode displays two main types of evidence, all curators in the VCI can see all evidence.
-####1. **External evidence**
+#### 1. **External evidence**
 The curation interface aggregates dozens of types of evidence from external resources such as [gnomAD](http://gnomad.broadinstitute.org/), [PAGE](https://www.pagestudy.org/), [REVEl](https://sites.google.com/site/revelgenomics/about), [ESP](http://evs.gs.washington.edu/EVS/), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP), etc.  
 
-####2. **Manually curated evidence**
+#### 2. **Manually curated evidence**
 Any evidence a curator enters for a [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) ID (PMID) when in Interpretation mode (see next section) will be viewable by all curators in the Evidence View.  Note: Evaluations (i.e. PS4 “Met”) and Interpretations are specific to the curator who makes them and are not currently viewable by anyone other than the curator who made them.  See below for information on manually adding [Case Segregation Data](#1-case-segregation-data) and [Functional Data](#2-functional-data) evidence types. 
 
 
@@ -278,21 +278,20 @@ To begin an Interpretation in which you can evaluate the evidence according to t
 You will then be asked to agree to the VCI "Variant Submission Policy", once you agree to that you will be in Interpretation mode.
 
 ![](https://drive.google.com/uc?id=1Mpk6FCc3jmGMxbeYnAUVWNWmNUswGbud)
-
 
 Once in Interpretation mode, the following will appear: 
 
-a.	Criteria bar - i) scroll over individual criteria codes to see a description for each criteria and ii) click on individual criteria codes to link to pertinent section in the VCI
+a.	“View Summary” button to view a Summary of all the evaluations
 
-b.	Interpretation Progress bar that indicates the strength of criteria met and the calculated pathogenicity
+b.	“Disease +” and “Inheritance +” buttons for associating a Disease and Mode of Inheritance with the variant
 
-c.	The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) evaluations where you can indicate whether an individual criterion is “Met” (see next section, “Evaluating Criteria”)
+c.	Interpretation Progress bar that indicates the strength of criteria met and the calculated pathogenicity
 
-d.	“Disease +” and “Inheritance +” buttons for associating a Disease and Mode of Inheritance with the variant
+d.	Criteria bar - i) scroll over individual criteria codes to see a description for each criteria and ii) click on individual criteria codes to link to pertinent section in the VCI
 
-e.	“View Summary” button to view a Summary of all the evaluations
+e.	The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) evaluations where you can indicate whether an individual criterion is “Met” (see next section, “Evaluating Criteria”)
 
-![](https://drive.google.com/uc?id=1kPyUceB5sbSUSBk1_emH3M1RCIiSWqk9)
+![](https://drive.google.com/uc?id=16NZbwgWG5p1NHDUNutz8BoZ8Py4MVBYC)
 
 ### 3. Curation Checkboxes on Tab Pages
 If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Variant Type tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
