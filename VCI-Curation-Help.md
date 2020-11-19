@@ -156,6 +156,7 @@ If a user is as a member of at least one Affiliation, then after logging in they
 
 ![](https://drive.google.com/uc?id=1XOUEEK1PKqYUIIH3eBnNN23rEik0AvN-)
 
+
 ### 3. Affiliation Management
 
 #### i.	Setting up an Affiliation
