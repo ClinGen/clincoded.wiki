@@ -14,7 +14,7 @@
 
 **AFFILIATIONS**
 1.	[What is an Affiliation?](#1-what-is-an-affiliation)
-2.	[Select Affiliation](#2-select-affiliation)
+2.	[Select and Change Affiliation](#2-select-and-change-affiliation)
 3.	[Change Affiliation](#3-change-affiliation)
 4.	[Affiliation Management](#4-affiliation-management)
 
@@ -144,39 +144,19 @@ ii.	Have you received confirmation from us that your email address has been regi
 
 ### 1. What is an Affiliation?
 
-An Affiliation is any set of people collectively represented in ClinGen resources (e.g. ClinGen Working Groups, ClinGen Expert Panels, Research Labs, Clinical Labs, etc.) that are specified to:
-1.	Edit and score/evaluate same piece of evidence
-2.	Work on same classification/interpretation
+An Affiliation is any set of people collectively represented in ClinGen resources (e.g. ClinGen Working Groups, ClinGen Expert Panels, Research Labs, Clinical Labs, etc.) that collectively:
+1.	Edit and score/evaluate evidence
+2.	Work on the same classification/interpretation
 3.	Approve the same classification/interpretation
 
 
-### 2. Select Affiliation
+### 2. Select and Change Affiliation
 
-If a user is not part of any Affiliations then there will be no difference from their current workflow. All actions they take in the interfaces will be attributed to them alone.
+If a user is as a member of at least one Affiliation, then after logging in they can select an affiliation they are a member of to curate in, in which case all actions they take will be attributed to the selected Affiliation. The affiliation one is currently logged in as is always noted in the top bar of the VCI (A) this is also where you can change affiliations. Clicking on "Change Affiliation" will open a modal (C) which allows a user to move between affiliations. To change affiliations at any time navigate back to the "home" page. 
 
-If a user is as a member of at least one Affiliation, then after logging in they will be presented with a modal.
+![](https://drive.google.com/uc?id=1XOUEEK1PKqYUIIH3eBnNN23rEik0AvN-)
 
-![](https://drive.google.com/uc?id=1vsNKQKwAd7KYgACg4XAS5SbwOv9bl75S)
-
-Within the pulldown the user can choose to select 'No Affiliation (User Name)', in which case they can continue to the interfaces with no difference from their current workflow, or they can select one of the Affiliations they are a member of from the list and all actions taken within the interfaces will be attributed to the selected Affiliation.
-
-![](https://drive.google.com/uc?id=1RQVSXKUWHGKOoS4MFgr0TAN0G-22rh8F)
-
-Once an Affiliation has been selected then a dark blue Affiliation banner will appear beneath the header, which will show the Affiliation name. This Affiliation banner will be present on every page during the session.
-
-![](https://drive.google.com/uc?id=1qtyQ02N_SP5W7QiTs9abOy1wPa9kq1iP)
-
-### 3. Change Affiliation
-
-On the dashboard page a user can change Affiliation at any time by clicking on the 'Change Affiliation' button in the Affiliation banner. The Affiliation pop-up modal will re-appear and a new Affiliation can be selected from the pulldown.
-
-![](https://drive.google.com/uc?id=1TmF_oTMBU50lzWja8C1W9q-wqA8VQUHk)
-
-On other pages within the interfaces there is a helpful 'home' button link within the Affiliation banner that will take you back to the dashboard. Once back on the dashboard page, a user can change Affiliation by clicking on the 'Change Affiliation' button in the Affiliation banner and proceed as above.
-
-![](https://drive.google.com/uc?id=1PkCcwRmHnXJ1W1C0vOf8Zl5tm6HdeRLR)
-
-### 4. Affiliation Management
+### 3. Affiliation Management
 
 #### i.	Setting up an Affiliation
 To request to set up a new Affiliation the Coordinator should email the help-desk at clingen-helpdesk@lists.stanford.edu, and provide the following information:
