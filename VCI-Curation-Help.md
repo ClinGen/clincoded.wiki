@@ -23,9 +23,8 @@
 
 **SELECTING A VARIANT FOR VARIANT CURATION**	
 1.	[Begin variant curation](#1-begin-variant-curation)
-2.	[Select variant ID](#2-select-variant-id)
-3.	[Variant titles](#3-variant-titles)
-4.	[Evidence View](#4-evidence-view)
+2.	[Variant titles](#3-variant-titles)
+3.	[Evidence View](#4-evidence-view)
 
 **GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)**
 1.	[Evidence tab organization](#1-evidence-tab-organization)
@@ -235,20 +234,11 @@ o. Filter the Gene-Disease Records or Variant Interpretations by curation status
 
 ### 1. Begin variant curation
 
-Select “Select Variant for Variant Curation” under the “Tools” Section
+Select “New Variant Curation” in the top right of the interface. Enter the Variant ID using either the [ClinVar Variation ID](https://www.ncbi.nlm.nih.gov/clinvar/) or a novel variant that you have registered with Baylor’s [ClinGen Allele Registry](http://reg.clinicalgenome.org/). Click "Retrieve" and confirm that it is the correct variant. Then select "Save and View Evidence". 
 
-![](https://drive.google.com/uc?id=11hfgwI11M9-fUC4zzG6WnWlYjw9LllHK)
+![](https://drive.google.com/uc?id=10uza483Ygxxzr3FjVLKKrDKESzfMZGzX)
 
-### 2. Select variant ID
-Read instructions carefully on how to select a variant, and then choose whether you want to enter a [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) variant using a ClinVar Variation ID or a novel variant that you have registered with Baylor’s [ClinGen Allele Registry](http://reg.clinicalgenome.org/). Select “Add ClinVar ID.”
-
-![](https://drive.google.com/uc?id=1h8zbntW3tg_SQz8PQ5e32PFMnnNROHKP)
-
-Type in the variant ID (ClinVar VariationID or CA ID, depending on selection); click “Retrieve from ClinVar” (or “Retrieve from ClinGen Allele Registry, if you have entered a CA ID).  Once you are convinced the ID you have entered represents the correct variant, select “Save and View Evidence.” 
-
-![](https://drive.google.com/uc?id=1eOiWdsnDAvWoGcb0jZlmpeSbN3VvEw_a)
-
-### 3. Variant titles
+### 2. Variant titles
 HGVS variant titles are determined according to the following preference order:
 
 ![](https://drive.google.com/uc?id=1Lmm2ZCWaclrE1k9cUVDaqUcjqL6fwgjq)
@@ -257,7 +247,7 @@ A canonical transcript is based on the transcript with the longest translation w
 
 If you hover over the “I” to the right of a variant title then text will appear that will explain how a title was derived.
 
-### 4. Evidence View
+### 3. Evidence View
 You will now be in the “Evidence View” for the selected variant (see next section)
 
 
