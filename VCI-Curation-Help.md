@@ -7,9 +7,9 @@
 2.	[How to Register](#2-how-to-register)
 
 **LOGGING IN**
-1.	[Demo Login](#1-demo-login)
-2.	[ClinGen Registered User Login](#2-clingen-registered-user-login)
-3.	[Google Login](#3-google-login)
+1.	[2.0 Login Transfer](#1-login-transfer)
+2.      [Demo Login](#2-demo-login)
+3.	[ClinGen Registered User Login](#3-clingen-registered-user-login)
 4.	[Login Troubleshooting](#4-login-troubleshooting)
 
 **AFFILIATIONS**
@@ -98,19 +98,20 @@ iii.	We will write back to you to confirm that your email address has been regis
 
 ## LOGGING IN
 
-### 1. Demo Login
+### 1. 2.0 Login Transfer
 
-You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header.
+In December 2020 a rearchitected VCI/GCI platform was launched. If you had a login before December 2020 your account has been transferred along side all of your curation data and affiliations. To access your curations within the new platform [please see here](https://docs.google.com/document/d/14L8IgiRBq_G2Gfhf6cN0iy6HxGViyxHzIbG0NTm5f-Y/edit?usp=sharing).
 
-![](https://drive.google.com/uc?id=18W8fl0SQ8d5qC7a_jV-AMJ6rdDCZUDk0)
 
-You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account. 
+### 2. Demo Login
 
-![](https://drive.google.com/uc?id=1N9dAmvJarv54jlraixN21yyxCWYOScn8)
+You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account.
 
-### 2. ClinGen Registered User Login
+_images coming soon....._
 
-In both the test ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
+### 3. ClinGen Registered User Login
+
+In both the test/demo ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.
 
 a.	If you are a first time user you will need to go to the “**Sign Up**” tab and enter your registered email address, enter your desired password, and then click “**Sign Up**.” 
 
@@ -123,15 +124,6 @@ b.	If you are a returning user accessing the interfaces from a different operati
 c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
 
 ![](https://drive.google.com/uc?id=1-nql_d6yj8YMzfsGko5HQWDFjPDRFlLY)
-
-
-### 3. Google Login
-
-You will note that one of the options on the login window is “**LOG-IN WITH GOOGLE**.” 
-
-![](https://drive.google.com/uc?id=1iwCug9PzYm4yPsbTMj-3bx98Qup-D_ws)
-
-You can click this button and log in with a Google email account, however this option is only available for Google emails that have been registered as the preferred email address by a ClinGen curator. You would need to contact us if you wish to change your preferred email to a Google email address.
 
 
 ### 4. Login Troubleshooting
