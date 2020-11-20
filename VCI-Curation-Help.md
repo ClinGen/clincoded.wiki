@@ -366,11 +366,7 @@ Clicking on a specific ACMG code will link to the pertinent section in order to 
 
 As you Save your evaluation, you will notice the Progress bar will indicate the number of criteria met according to the strength of the evaluation and whether they are Benign or Pathogenic.  Additionally, it will automatically calculate the Pathogenicity each time you Save or update an evaluation:
 
-![](https://drive.google.com/uc?id=1ry22f4LNNtrKgPYrXyYfe7tP-ufJh2YR)
-
-For instance, if PM2, PVS1 and PM1 were all met, the Progress bar would appear as follows immediately upon saving the last evaluation:
-
-
+![](https://drive.google.com/uc?id=18MC0tYRrbJUzdFDDdwO6aawfaIgKrfOP)
 
 The Calculated Pathogenicity outcomes are as follows:
 
@@ -380,7 +376,7 @@ The Calculated Pathogenicity outcomes are as follows:
 
 3.	Pathogenic
 
-4.	Likely Pathogenic
+4.	Likely pathogenic
 
 5.	Uncertain significance – insignificant evidence: there is not enough evidence to meet any of the above (1-4); there can be conflicting evidence
 
@@ -391,28 +387,18 @@ The Calculated Pathogenicity outcomes are as follows:
 
 ### 1. Interpretation with Disease Association
 
-When you are ready to evaluate disease-specific criteria for your Interpretation, you can click the “Disease +” button to add the Orphanet ID for the disease.  Be sure you’ve saved your evaluations before clicking this button.
+When you are ready to evaluate disease-specific criteria for your Interpretation, click the “Disease +” button.  Be sure you’ve saved your evaluations before clicking this button. You will see the "Add Disease" modal appear, enter the desired ID and click "Retrieve from OLS". Verify your disease term and click save. You can find further help on searching MONDO using the MONDO Search Help link.
 
-![](https://drive.google.com/uc?id=10Q3OezJPJVpG2aQaej_XRMvaNtg_EaKB)
+![](https://drive.google.com/uc?id=1z_ix72MjtvWaQkrf6ZdhBzEv-YGNuDfU)
 
+Now you will see the disease term under the variant name in the gray title area and in the top right of the “My Interpretation" banner:
 
-After clicking the “Associate with Disease” button, you will see an Add Disease box pop up for entering a disease. Enter the desired ID or, if you are unable to find an appropriate term, free text and click “Save” (note: use of an ontology term is highly recommended). You can find further help on searching MONDO using the MONDO Search Help link in the pop-up that appears - see arrows):
-
-![](https://drive.google.com/uc?id=1VpYDc5RVZpCq4pY52Zmb5X3v3cRumbA-)
-
-After entering an ID and selecting “Retrieve from OLS,” the term name and definition (if one exists) will be returned.  Select “Save” if this is the desired term.
-
-![](https://drive.google.com/uc?id=1WmwrRKx9vwnVEJf1TzKot8wEFx4eGrYq)
-
-
-Now you will see the disease term under the variant name in the gray title area and in the green “My Interpretation’ section (note: this depicts a different disease than in the example above):
-
-![](https://drive.google.com/uc?id=1OIYMHhgTOIXjkKJKsGVfE3koYnexu97_)
+![](https://drive.google.com/uc?id=1UJCGmsPyZLfRhrZieV6I-HhzFwHxgYmp)
 
 
 ### 2. Free text option for Disease
 
-If there is no MONDO term, a free text term may be entered for the disease.  Note: using a disease identifier if highly recommended.  If you cannot find an appropriate one, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
+It's highly recommended to use an ontology term, if there is no MONDO term then a free text term may be entered for the disease. If you are unsure about an appropriate disease term, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
 
 To enter a free text term, verify you click on the checkbox (see arrow below)
 
