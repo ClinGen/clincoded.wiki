@@ -395,19 +395,12 @@ Now you will see the disease term under the variant name in the gray title area 
 
 ![](https://drive.google.com/uc?id=1UJCGmsPyZLfRhrZieV6I-HhzFwHxgYmp)
 
-
 ### 2. Free text option for Disease
 
-It's highly recommended to use an ontology term, if there is no MONDO term then a free text term may be entered for the disease. If you are unsure about an appropriate disease term, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. 
+It's highly recommended to use an ontology term, if there is no MONDO term then a free text term may be entered for the disease. If you are unsure about an appropriate disease term, please feel free to contact us at clingen-helpdesk@lists.stanford.edu and we will be happy to assist. The add free text modal allows you to enter a free text term (up to 100 characters in length). You must also provide either a set of [HPO](http://human-phenotype-ontology.github.io/) terms (preferred) and/or a Definition for the term you are entering. Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
 
-To enter a free text term, verify you click on the checkbox (see arrow below)
+![](https://drive.google.com/uc?id=10R_pLu-HsLbPg1PQVuGVhGx0yFbIRo_F)
 
-![](https://drive.google.com/uc?id=1wvpTVrrordl4YCkXc90q0FZXCHrGmQn6)
-
-
-This will take you to a page where you can enter a free text term (up to 100 characters in length).   You must also provide either a set of [HPO](http://human-phenotype-ontology.github.io/) terms (preferred) or a Definition for the term you are entering.  You may also provide both.  Please remember that if someone else enters a different phrase for the same ID, the interface will not be able to determine they are equivalent.
-
-![](https://drive.google.com/uc?id=14fzTRkAU_l0kNy4qgK5cMvcYdtUT-tvZ)
 
 ### 3. Interpretation with Mode of Inheritance
 
