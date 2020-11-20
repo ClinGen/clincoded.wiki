@@ -232,7 +232,6 @@ If you hover over the “I” to the right of a variant title then text will app
 You will now be in the “Evidence View” for the selected variant (see next section)
 
 
-
 ## GENERAL ORGANIZATION OF EVIDENCE (EVIDENCE VIEW PAGE)
 
 ### 1. Evidence tab organization
@@ -247,7 +246,6 @@ Once you are in the “Evidence View,” you will see the information and eviden
 The Variant Type tab contains subtabs such that you can look at the appropriate evidence and evaluate the appropriate criteria according the to the variant type (Missense, Loss of Function, Silent & Intron, and In-frame indel). 
 
 ![](https://drive.google.com/uc?id=1V5qT70PKbloUUa4dUJNP7tPct8JldN3r)
- 
 
 ## EVIDENCE AND INTERPRETATION VIEWS
 
