@@ -7,7 +7,7 @@
 2.	[How to Register](#2-how-to-register)
 
 **LOGGING IN**
-1.	[2.0 Login Transfer](#1-login-transfer)
+1.	[2.0 Login Transfer](#1-2.0-login-transfer)
 2.      [Demo Login](#2-demo-login)
 3.	[ClinGen Registered User Login](#3-clingen-registered-user-login)
 4.	[Login Troubleshooting](#4-login-troubleshooting)
@@ -105,7 +105,7 @@ In December 2020 a rearchitected VCI/GCI platform was launched. If you had a log
 
 ### 2. Demo Login
 
-You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account.
+You can try out the test version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account.
 
 _images coming soon....._
 
