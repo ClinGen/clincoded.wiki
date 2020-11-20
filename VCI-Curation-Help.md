@@ -294,13 +294,9 @@ e.	The [ACMG criteria](https://www.acmg.net/docs/standards_guidelines_for_the_in
 ![](https://drive.google.com/uc?id=16NZbwgWG5p1NHDUNutz8BoZ8Py4MVBYC)
 
 ### 3. Curation Checkboxes on Tab Pages
-If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Variant Type tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference:
+If you have evaluated all the evidence on a particular tab page to your satisfaction, you can click the checkbox at the bottom of the tab page (for the Variant Type tab, this means you have evaluated any relevant subtabs to your satisfaction) and a check will appear on the tab for your reference. This checkbox will remain regardless of which tab you are on in the interface and can be unchecked as well:
 
-![](https://drive.google.com/uc?id=1t7ZQOkTicYhSmtjdr-ZOhJ2uQkbwb4ge)
-
-This checkbox will remain regardless of which tab you are on in the interface and can be unchecked as well:
-
-![](https://drive.google.com/uc?id=11SQv0X7blorIMo6mZi7ICprO6VoQkYlO)
+![](https://drive.google.com/uc?id=1A-Exd7zJmPvc3M-v_HjoQ9BBzXlT1A9c)
 
 
 ## MANUALLY ADDING GRANULAR EVIDENCE
