@@ -404,21 +404,13 @@ It's highly recommended to use an ontology term, if there is no MONDO term then 
 
 ### 3. Interpretation with Mode of Inheritance
 
-You can add the mode of inheritance by clicking the “Inheritance +” button.
+You can add the mode of inheritance by clicking the “Inheritance +” button. Then select your mode of inheritance, and a adjective (if desired) from 
 
-![](https://drive.google.com/uc?id=1I2oniAYmqtIgPpekTlp6M27NTYf-4hFt)
-
-Select a Mode of Inheritance:
-
-![](https://drive.google.com/uc?id=1h6m49eUO-yKK-gctAa7uId0G3WDZ_xQC)
-
-Select an adjective (the list of adjectives displayed will depend on the selected mode of inheritance):
-
-![](https://drive.google.com/uc?id=1qyyfs1BR4s49egATj4xBOllSOghpACWN)
+![](https://drive.google.com/uc?id=1IkuJ_0XvSq0eUQAvFLjOCgeR4Gwh_4CY)
 
 Now you will see the mode of inheritance term under the variant name in the gray title area:
 
-![](https://drive.google.com/uc?id=1OCv82faUBmP6Kqq6rTnDIWMoXUF5c-sn)
+![](https://drive.google.com/uc?id=1uilUYppAYhss9KqA-y7_A5xXRlteU-4b)
 
 
 ## EVALUATION SUMMARY
