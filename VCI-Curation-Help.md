@@ -357,7 +357,7 @@ Note: When 2 (or more) criteria are opposites or cannot otherwise be “Met” a
 
 As you Save your evaluations, you will notice that the Criteria bar will indicate which criteria have been “Met” (solid color background with white criteria code), “Not Met” (grey background with colored criteria code), or remain “Not Evaluated” (white background with colored criteria code).
 
-![](https://drive.google.com/uc?id=1_lZzdIxqf9dQxpc1fg0II5USdRvgg0M7)
+![](https://drive.google.com/uc?id=1njOBa9mmFNOQpRugCet6LdyoawFfihP7)
 
 Clicking on a specific ACMG code will link to the pertinent section in order to evaluate that criterion.
 
