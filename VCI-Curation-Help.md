@@ -7,8 +7,8 @@
 2.	[How to Register](#2-how-to-register)
 
 **LOGGING IN**
-1.	[2.0 Login Transfer](#1-2.0-login-transfer)
-2.      [Demo Login](#2-demo-login)
+1.	[2.0 Login Transfer](#1-20-login-transfer)
+2.      [How to register](#2-how-to-register)
 3.	[ClinGen Registered User Login](#3-clingen-registered-user-login)
 4.	[Login Troubleshooting](#4-login-troubleshooting)
 
@@ -101,7 +101,6 @@ iii.	We will write back to you to confirm that your email address has been regis
 ### 1. 2.0 Login Transfer
 
 In December 2020 a rearchitected VCI/GCI platform was launched. If you had a login before December 2020 your account has been transferred along side all of your curation data and affiliations. To access your curations within the new platform [please see here](https://docs.google.com/document/d/14L8IgiRBq_G2Gfhf6cN0iy6HxGViyxHzIbG0NTm5f-Y/edit?usp=sharing).
-
 
 ### 2. Demo Login
 
