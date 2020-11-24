@@ -8,7 +8,7 @@
 
 **LOGGING IN**
 1.	[2.0 Login Transfer](#1-20-login-transfer)
-2.      [How to register](#2-how-to-register)
+2.      [Demo Login](#2-demo-login)
 3.	[ClinGen Registered User Login](#3-clingen-registered-user-login)
 4.	[Login Troubleshooting](#4-login-troubleshooting)
 
