@@ -2,12 +2,16 @@
 
 ## Table of Contents
 
+**LOGGING IN TO THE 2.0 SITE**
+1. [What is the new site](#1-what-is-the-new-site)
+2. [How to access the site and curations](#2-how-to-access-the-site-and-curations)
+
 **REGISTRATION**
 1.	[When to Register](#1-when-to-register)
 2.	[How to Register](#2-how-to-register)
 
 **LOGGING IN**
-1.	[2.0 Login Transfer](#1-20-login-transfer)
+1.	[2.0 Login Transfer](#1-2.0-login-transfer)
 2.      [Demo Login](#2-demo-login)
 3.	[ClinGen Registered User Login](#3-clingen-registered-user-login)
 4.	[Login Troubleshooting](#4-login-troubleshooting)
@@ -70,6 +74,15 @@
 
 Feedback / Comments? Please email us at: clingen-helpdesk@lists.stanford.edu
 
+## LOGGING IN TO THE 2.0 SITE
+
+### 1. What is the new site 
+
+In December 2020 we launched a new "2.0" rearchitected VCI/GCI platform. If you had a login before December 2020 your account has been transferred along side all of your curation data and affiliations.
+
+### 2. How to access the site and curations
+To access your curations within the new platform [please see here](https://docs.google.com/document/d/14L8IgiRBq_G2Gfhf6cN0iy6HxGViyxHzIbG0NTm5f-Y/edit?usp=sharing).
+
 
 ## REGISTRATION
 
@@ -104,9 +117,7 @@ In December 2020 a rearchitected VCI/GCI platform was launched. If you had a log
 
 ### 2. Demo Login
 
-You can try out the test version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account.
-
-_images coming soon....._
+You can try out the test version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by clicking on the 'Demo Login' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account.
 
 ### 3. ClinGen Registered User Login
 
