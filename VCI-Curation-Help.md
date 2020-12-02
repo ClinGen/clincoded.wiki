@@ -93,7 +93,6 @@ You should now have access to the site and see all of your affiliations and cura
 
 ![](https://drive.google.com/uc?id=1BrI7FQ-VW4SOSBjE-SqKbxjUq4myEO9H)
 
-
 ## REGISTRATION
 
 ### 1. When to Register
