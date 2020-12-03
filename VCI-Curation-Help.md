@@ -23,7 +23,8 @@
 4.	[Affiliation Management](#4-affiliation-management)
 
 **GENERAL NAVIGATION**
-1.	[Dashboard View](#1-dashboard-view)
+1. [Landing Page](#1-landing-page)	
+2. [Dashboard View](#2-dashboard-view)
 
 **SELECTING A VARIANT FOR VARIANT CURATION**	
 1.	[Begin variant curation](#1-begin-variant-curation)
@@ -192,8 +193,11 @@ NOTE: All communication about updating an Affiliation must come via the Coordina
 
 ## GENERAL NAVIGATION 
 
-### 1. Dashboard view
+### 1. Landing Page
+When you first login you will be on the landing page, which contains general information about ClinGen and the VCI and GCI. To access your curations head to the dashboard.
+![](https://drive.google.com/uc?id=1S3CiLVZziHg7s1fES3ymoreG9vdmkXxj)
 
+### 2. Dashboard View
 a. Dashboard home – available from all pages
 
 b. Navigating to “Select Variant for Variant Curation” – available from all pages
