@@ -195,6 +195,7 @@ NOTE: All communication about updating an Affiliation must come via the Coordina
 
 ### 1. Landing Page
 When you first login you will be on the landing page, which contains general information about ClinGen and the VCI and GCI. To access your curations head to the dashboard.
+
 ![](https://drive.google.com/uc?id=1S3CiLVZziHg7s1fES3ymoreG9vdmkXxj)
 
 ### 2. Dashboard View
