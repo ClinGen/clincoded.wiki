@@ -128,7 +128,7 @@ iii.	We will write back to you to confirm that your email address has been regis
 
 ## LOGGING IN
 
-### 1. Demo Loginfer
+### 1. Demo Login
 
 You can try out the test version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by clicking on the 'Demo Login' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account.
 
