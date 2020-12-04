@@ -93,6 +93,7 @@ To access your curations within the new platform please do the following:
 8. Enter code and choose a password 
 You should now have access to the site and see all of your affiliations and curations. 
 ![](https://drive.google.com/uc?id=1BrI7FQ-VW4SOSBjE-SqKbxjUq4myEO9H)
+
 ### 3. Troubleshooting access
 If you're having issues accessing the new site please try the following: 
 1. If you don't see the verification code: 
