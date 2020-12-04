@@ -199,37 +199,28 @@ When you first login you will be on the landing page, which contains general inf
 ![](https://drive.google.com/uc?id=1S3CiLVZziHg7s1fES3ymoreG9vdmkXxj)
 
 ### 2. Dashboard View
-a. Dashboard home – available from all pages
+**Navigation Bar**
+* Available from all pages, this is where you initiate variant (A) and gene curations (B), navigate to the dashboard (C), access the help documents (D) and sign out (E). 
 
-b. Navigating to “Select Variant for Variant Curation” – available from all pages
+**Affiliation Bar**
+* Available from all pages, this is where you can change the affiliation you are curating under (F). 
 
-c. Navigating to “Create Gene-Disease Record” (described below) – available from all pages
+**Header**
+* Indicates what account and affiliation you are logged in under.
 
-d. Navigating to the online Help documentation – available from all pages
+**Tool Bar**
+* All Variant Interpretations (H) – This list contains all the Interpretations curated to date, along with their status, creator, date created and date last edited.
+* My Variant and Gene Interpretations (I)
+* All Gene-Disease Records (J) – This list contains all the Gene-Disease Records curated to date, along with their status, creator, date created and date last edited.
 
-e. Navigating to “Select Variant for Variant Curation”
+**My Variant Interpretations Table**
+* This table indicates all VCI entries for the user or logged in affiliation. The total number of curations is listed at the top (K). 
+* The table (or filtered table) can be downloaded as a .csv format (L)
+* The table can be filtered on any text in any text field (M), and on the status (N). 
+* The table displays the variant title (O), the associated disease and mode of inheritance (P), Status (Q), the calculated and modified pathogenicity (R), all criteria which are met in the variant's curation record (S), the date created (T) and the date last modified (U). 
+* There are pagination features (V) and users can expand the number of curations displayed at once (W). 
 
-f. View a list of all Variant Interpretations – This list contains all the Interpretations curated to date, along with their status, creator, date created and date last edited.
-
-g. Navigating to “Create Gene-Disease Record” (described below)
-
-h. View a list of all Gene-Disease Records – This list contains all the Gene-Disease Records curated to date, along with their status, creator, date created and date last edited.
-
-i. View of a curator’s recent history – This section provides a chronological history of all edits made by a curator within both the Gene and Variant Curation Interfaces. A curator only views their own history. Each highlighted text is a direct link to the relevant section of the Gene or Variant Curation Interface a curator was previously curating.
-
-j. View of a curator’s current Variant Interpretation curation records – This section provides a list of edits made by a curator within the Variant Curation Interface. A curator only views their own Interpretations. Each highlighted text is a direct link to the variant a curator was previously curating.
-
-k. View of a curator’s current Gene-Disease curation records – This section provides a list of edits made by a curator within the Gene Curation Interface. A curator only views their own Gene-Disease Records. Each highlighted text is a direct link to the Gene-Disease Record a curator was previously curating.
-
-l. Download the complete or filtered Gene-Disease curation records or Variant Interpretations listed as a .csv file.
-
-m. Logout – available from all pages
-
-n. Filter the Gene-Disease Records or Variant Interpretations by Variant/Gene, disease, or mode of inheritance. 
-
-o. Filter the Gene-Disease Records or Variant Interpretations by curation status. 
-
-![](https://user-images.githubusercontent.com/46766411/69371393-98e2ad80-0c54-11ea-99a2-137c8a418f24.png)  
+![](https://drive.google.com/uc?id=1B9kT38umo2Hryrb12G04khMXkQftv59Y) 
 
 ## SELECTING A VARIANT FOR VARIANT CURATION
 
@@ -237,12 +228,14 @@ o. Filter the Gene-Disease Records or Variant Interpretations by curation status
 
 Select “New Variant Curation” in the top right of the interface. Enter the Variant ID using either the [ClinVar Variation ID](https://www.ncbi.nlm.nih.gov/clinvar/) or a novel variant that you have registered with Baylor’s [ClinGen Allele Registry](http://reg.clinicalgenome.org/). Click "Retrieve" and confirm that it is the correct variant. Then select "Save and View Evidence". 
 
+![](https://drive.google.com/uc?id=1cG1gzlDz7TY3j8N6e-YHuMBWYtUereQP)
+
 ![](https://drive.google.com/uc?id=10uza483Ygxxzr3FjVLKKrDKESzfMZGzX)
 
 ### 2. Variant titles
 HGVS variant titles are determined according to the following preference order:
 
-![](https://drive.google.com/uc?id=1Lmm2ZCWaclrE1k9cUVDaqUcjqL6fwgjq)
+![](https://drive.google.com/uc?id=1RG6zBcTsis4gW9NSHL8v_0wo9pSYgEM6)
 
 A canonical transcript is based on the transcript with the longest translation with no stop codons OR if there’s no translation, the longest non-protein-coding transcript. If a single canonical transcript is not discernible, the HGVS is based on the GRCh38 genomic coordinates. 
 
