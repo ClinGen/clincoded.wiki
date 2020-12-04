@@ -11,8 +11,7 @@
 ### Variant Curation Interface (VCI)
 * TBD
 
-### Bug fixes
-* TBD
+
 
 
 # 1.0 GCI/VCI Platform
