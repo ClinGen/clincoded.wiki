@@ -2,6 +2,11 @@
 
 ## Table of Contents
 
+**LOGGING IN TO THE 2.0 SITE**
+1. [About the new site](#1-about-the-new-site)
+2. [How to access the site and curations](#2-how-to-access-the-site-and-curations)
+3. [Troubleshooting access](#3-troubleshooting-access)
+
 **OVERVIEW OF CURATION**
 1. [Quick Reference Guide](#1-quick-reference-guide)
 2. [Curator Workflow](#2-curator-workflow)
@@ -79,6 +84,34 @@
 4. [How to Unpublish](#4-how-to-unpublish)
 
 
+## LOGGING IN TO THE 2.0 SITE
+
+### 1. About the new site 
+
+**Upcoming**: In mid-December 2020 we will launch a new "2.0" rearchitected VCI/GCI platform. If you had a VCI/GCI login before December 2020 your account will be transferred along with all of your curation data and affiliations.
+
+### 2. How to access the site and curations
+To access your curations within the new platform please do the following: 
+1.  Navigate to: https://curation.clinicalgenome.org/
+2. Click “login” in the upper right corner 
+3. Enter your VCI/GCI registered email as “Username”
+4. Enter any text into the password field - it does not need to be your current VCI/GCI password
+5. You’ll be re-directed to the “Reset your password” modal
+6. Click on “Resend Code”
+7. Check your email for the sent code 
+8. Enter code and choose a password 
+You should now have access to the site and see all of your affiliations and curations. 
+
+![](https://drive.google.com/uc?id=1BrI7FQ-VW4SOSBjE-SqKbxjUq4myEO9H)
+
+### 3. Troubleshooting access
+If you're having issues accessing the new site please try the following: 
+1. If you don't see the verification code: 
+   * Ensure you are using the registered email to sign up. 
+   * Check your spam email folder if you don't receive an email with a code within about 15 minutes of clicking on the "resend code" button. The email containing the code will be titled "Your verification code" and be sent from the email address domain "@verificationemail.com"
+2. If you logged in but can't see any content: 
+   * Do a hard refresh on your browser (google how to do this for the browser you are using).
+3. If you are still having issues please contact us at clingen-helpdesk@lists.stanford.edu.  
 ## OVERVIEW OF CURATION
 
 ### 1. Quick reference guide
