@@ -1,7 +1,5 @@
 # 2.0 GCI/VCI Platform
 
-## 2020-12-TBD
-
 ## LOGGING IN TO THE 2.0 SITE
 
 ### 1. About the new site 
