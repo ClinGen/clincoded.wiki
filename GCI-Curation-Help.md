@@ -2,24 +2,18 @@
 
 ## Table of Contents
 
+**REGISTRATION**
+1. [When to Register](#1-when-to-register)
+2. [How to Register](#2-how-to-register)
+
 **LOGGING IN TO THE 2.0 SITE**
-1. [About the new site](#1-about-the-new-site)
+1. [About the 2.0 site](#1-about-the-2.0-site)
 2. [How to access the site and curations](#2-how-to-access-the-site-and-curations)
 3. [Troubleshooting access](#3-troubleshooting-access)
 
 **OVERVIEW OF CURATION**
 1. [Quick Reference Guide](#1-quick-reference-guide)
 2. [Curator Workflow](#2-curator-workflow)
-
-**REGISTRATION**
-1. [When to Register](#1-when-to-register)
-2. [How to Register](#2-how-to-register)
-
-**LOGGING IN**
-1. [Demo Login](#1-demo-login)
-2. [ClinGen Registered User Login](#2-clingen-registered-user-login)
-3. [Google Login](#3-google-login)
-4. [Login Troubleshooting](#4-login-troubleshooting)
 
 **AFFILIATIONS**
 1. [What is an Affiliation?](#1-what-is-an-affiliation)
@@ -83,43 +77,6 @@
 3. [How to Publish](#3-how-to-publish)
 4. [How to Unpublish](#4-how-to-unpublish)
 
-
-## LOGGING IN TO THE 2.0 SITE
-
-### 1. About the new site 
-
-**Upcoming**: In mid-December 2020 we will launch a new "2.0" rearchitected VCI/GCI platform. If you had a VCI/GCI login before December 2020 your account will be transferred along with all of your curation data and affiliations.
-
-### 2. How to access the site and curations
-To access your curations within the new platform please do the following: 
-1.  Navigate to: https://curation.clinicalgenome.org/
-2. Click “login” in the upper right corner 
-3. Enter your VCI/GCI registered email as “Username”
-4. Enter any text into the password field - it does not need to be your current VCI/GCI password
-5. You’ll be re-directed to the “Reset your password” modal
-6. Click on “Resend Code”
-7. Check your email for the sent code 
-8. Enter code and choose a password 
-You should now have access to the site and see all of your affiliations and curations. 
-
-![](https://drive.google.com/uc?id=1BrI7FQ-VW4SOSBjE-SqKbxjUq4myEO9H)
-
-### 3. Troubleshooting access
-If you're having issues accessing the new site please try the following: 
-1. If you don't see the verification code: 
-   * Ensure you are using the registered email to sign up. 
-   * Check your spam email folder if you don't receive an email with a code within about 15 minutes of clicking on the "resend code" button. The email containing the code will be titled "Your verification code" and be sent from the email address domain "@verificationemail.com"
-2. If you logged in but can't see any content: 
-   * Do a hard refresh on your browser (google how to do this for the browser you are using).
-3. If you are still having issues please contact us at clingen-helpdesk@lists.stanford.edu.  
-## OVERVIEW OF CURATION
-
-### 1. Quick reference guide
-![Quick reference guide](https://drive.google.com/uc?id=1bGqwrpI4Z5BvgZzU-G4qJU8rkPI559A8)
-
-### 2. Curator Workflow
-![Workflow](https://drive.google.com/uc?id=12wHxqOYmhMqEHnJZ_A7HPSVqK6odPxm_)
-  
 ## REGISTRATION
 
 ### 1. When to Register
@@ -143,51 +100,44 @@ c.	Any affiliation you have with [ClinGen](https://www.clinicalgenome.org/)
 
 iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
 
-
-## LOGGING IN
 
-### 1. Demo Login
+## LOGGING IN TO THE 2.0 SITE
 
-You can try out the test/demo version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by simply clicking on the '**Demo Login**' button in the header.
+### 1. About the 2.0 site 
 
-![](https://drive.google.com/uc?id=18W8fl0SQ8d5qC7a_jV-AMJ6rdDCZUDk0)
+**Upcoming**: In mid-December 2020 we will launch a newly rearchitected VCI/GCI platform known as the 2.0 site. If you had a VCI/GCI login before December 2020 your account will be transferred along with all of your curation data and affiliations.
 
-You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account. 
+### 2. How to access the site and curations
+To access your curations within the new platform please do the following: 
+1.  Navigate to: https://curation.clinicalgenome.org/
+2. Click “login” in the upper right corner 
+3. Enter your VCI/GCI registered email as “Username”
+4. Enter any text into the password field - it does not need to be your current VCI/GCI password
+5. You’ll be re-directed to the “Reset your password” modal
+6. Click on “Resend Code”
+7. Check your email for the sent code 
+8. Enter code and choose a password 
+You should now have access to the site and see all of your affiliations and curations. 
 
-![](https://drive.google.com/uc?id=1N9dAmvJarv54jlraixN21yyxCWYOScn8)
+![](https://drive.google.com/uc?id=1BrI7FQ-VW4SOSBjE-SqKbxjUq4myEO9H)
 
-### 2. ClinGen Registered User Login
+### 3. Troubleshooting access
+If you're having issues accessing the new site please try the following: 
+1. If you don't see the verification code: 
+   * Ensure you are using the registered email to sign up. 
+   * Check your spam email folder if you don't receive an email with a code within about 15 minutes of clicking on the "resend code" button. The email containing the code will be titled "Your verification code" and be sent from the email address domain "@verificationemail.com"
+2. If you logged in but can't see any content: 
+   * Do a hard refresh on your browser (google how to do this for the browser you are using).
+3. If you are still having issues please contact us at clingen-helpdesk@lists.stanford.edu.  
 
-In both the test ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.   The Auth0 authentication system will now produce a pop-up login window.
+## OVERVIEW OF CURATION
 
-a.	If you are a first time user you will need to go to the “**Sign Up**” tab and enter your registered email address, enter your desired password, and then click “**Sign Up**.” 
+### 1. Quick reference guide
+![Quick reference guide](https://drive.google.com/uc?id=1bGqwrpI4Z5BvgZzU-G4qJU8rkPI559A8)
 
-![](https://drive.google.com/uc?id=1RJDwH2D7arHkhAfrMjYsvsZ2cEfDfd78)
-
-As a first time user, you will also need to be verified by Auth0. When you sign up you will be sent an email in which you need to click the link in order to verify your account. After doing this you should be able to now “log in” using your email and password.
-
-b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “**Log In**” tab and then click “**LOG IN**.” 
-
-c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
-
-![](https://drive.google.com/uc?id=1-nql_d6yj8YMzfsGko5HQWDFjPDRFlLY)
-
-
-### 3. Google Login
-
-You will note that one of the options on the login window is “**LOG-IN WITH GOOGLE**.” 
-
-![](https://drive.google.com/uc?id=1iwCug9PzYm4yPsbTMj-3bx98Qup-D_ws)
-
-You can click this button and log in with a Google email account, however this option is only available for Google emails that have been registered as the preferred email address by a ClinGen curator. You would need to contact us if you wish to change your preferred email to a Google email address.
-
-
-### 4. Login Troubleshooting
-
-i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
-ii.	Have you received confirmation from us that your email address has been registered?
-
-
+### 2. Curator Workflow
+![Workflow](https://drive.google.com/uc?id=12wHxqOYmhMqEHnJZ_A7HPSVqK6odPxm_)
+  
 
 ## AFFILIATIONS
 
