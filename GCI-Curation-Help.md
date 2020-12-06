@@ -6,8 +6,8 @@
 1. [When to Register](#1-when-to-register)
 2. [How to Register](#2-how-to-register)
 
-**LOGGING IN TO THE 2.0 SITE**
-1. [About the 2.0 site](#1-about-the-2.0-site)
+**LOGGING IN TO THE CURATION INTERFACES**
+1. [About the new site](#1-about-the-new-site)
 2. [How to access the site and curations](#2-how-to-access-the-site-and-curations)
 3. [Troubleshooting access](#3-troubleshooting-access)
 
@@ -81,9 +81,9 @@
 
 ### 1. When to Register
 
-ClinGen curators who would like to access the production version of the ClinGen curation interfaces (https://curation.clinicalgenome.org/) will need to register for production interface (see section 2, below, on how to register).  Data entered into the production interface is permanently saved, so this interface should only be used for “real” curation.
+ClinGen curators who would like to access the production version of the ClinGen curation interfaces (https://curation.clinicalgenome.org/) will need to register for production interface (see section 2, below, on how to register).  Data entered into the production interface is permanently saved, so this interface should only be used for “real” curation. 
 
-You can explore the ClinGen test/demo curation interfaces (https://curation-test.clinicalgenome.org/) without registering as a ClinGen curator (see ‘Demo Login’ instructions below); however we encourage those who want to explore the interface more thoroughly to register their email with us (see section below for information on how to register).  We recommend curators become familiar with the interface by exploring the test interface before curating “real” evidence into the production interface.
+We recommend curators become familiar with the curation interfaces by exploring the test interface ((https://curation-test.clinicalgenome.org/)) before curating “real” evidence into the production interface. Data entered into the test interfaces is erased several times per year and so do NOT enter any data you wish to be permanently saved.
 
 ### 2. How to Register
 
@@ -101,9 +101,9 @@ c.	Any affiliation you have with [ClinGen](https://www.clinicalgenome.org/)
 iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
 
 
-## LOGGING IN TO THE 2.0 SITE
+## LOGGING IN TO THE CURATION INTERFACES
 
-### 1. About the 2.0 site 
+### 1. About the new site 
 
 **Upcoming**: In mid-December 2020 we will launch a newly rearchitected VCI/GCI platform known as the 2.0 site. If you had a VCI/GCI login before December 2020 your account will be transferred along with all of your curation data and affiliations.
 
