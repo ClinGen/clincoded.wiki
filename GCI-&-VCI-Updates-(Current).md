@@ -1,5 +1,17 @@
 # 2.0 GCI/VCI Platform
 
+## 2020
+
+### Sitewide
+* TBD
+
+### Gene Curation Interface (GCI)
+* TBD
+
+### Variant Curation Interface (VCI)
+* TBD
+
+
 ## LOGGING IN TO THE 2.0 SITE
 
 ### 1. About the new site 
@@ -27,17 +39,6 @@ If you're having issues accessing the new site please try the following:
 2. If you logged in but can't see any content: 
    * Do a hard refresh on your browser (google how to do this for the browser you are using).
 3. If you are still having issues please contact us at clingen-helpdesk@lists.stanford.edu. 
-
-### Sitewide
-* TBD
-
-### Gene Curation Interface (GCI)
-* TBD
-
-### Variant Curation Interface (VCI)
-* TBD
-
-
 
 
 # 1.0 GCI/VCI Platform
