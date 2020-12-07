@@ -1,6 +1,7 @@
 # 2.0 GCI/VCI Platform
 
-## 2020
+## 2020-12-TBD
+New functionality and features:
 
 ### Sitewide
 * TBD
