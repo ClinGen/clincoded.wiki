@@ -5,13 +5,15 @@
 ### New functionality and features:
 
 ### Sitewide
-* TBD
+* Variant selection UI improved (ClinGen Allele Registry IDs and ClinVar Variation IDs are now automatically recognized)
 
 ### Gene Curation Interface (GCI)
-* TBD
+* Users able to change MONDO IDs on unpublished Gene-Disease records
+* 2 new searchable fields added to GCI dashboard table (Classification/Modified and Last Modified)
 
 ### Variant Curation Interface (VCI)
-* TBD
+* 3 new searchable fields added to VCI dashboard table (Pathogenicity/Modified, Met Criteria, and Last Modified)
+
 
 
 ## LOGGING IN TO THE 2.0 SITE
