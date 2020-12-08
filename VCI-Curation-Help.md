@@ -92,6 +92,7 @@ To access your curations within the new platform please do the following:
 7. Check your email for the sent code 
 8. Enter code and choose a password 
 You should now have access to the site and see all of your affiliations and curations. 
+
 ![](https://drive.google.com/uc?id=1BrI7FQ-VW4SOSBjE-SqKbxjUq4myEO9H)
 
 ### 3. Troubleshooting access
@@ -114,18 +115,15 @@ ClinGen curators who would like to access the production version of the ClinGen 
 
 ### 2. How to Register
 
-i.	If you are a ClinGen curator, you may request an account by emailing us at clingen-helpdesk@lists.stanford.edu. The ClinGen Variant Curation Interface is available for public use. The ClinGen Gene Curation Interface is restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
+You can register for an account using the following steps:
+1. Navigate to the site https://curation-test.clinicalgenome.org/, click "login" in the upper right corner. 
+2. Fill out the form.
+3. Retrieve the code from your email address and use that to authenticate your email address. You will also be asked to agree to the site's Terms of Use. 
+Please note: You must be validated by an admin to finalize access, this may take a few days and you will be emailed when it's completed. Email us at clingen-helpdesk@lists.stanford.edu to expedite the process. 
 
-ii.	When you write to us please let us know the following:
+![](https://drive.google.com/uc?id=13ZPJAOYUR4JRe8YJg5nvGSGjqwrPPOco)
 
-a.	Your preferred email address (which you will use to log in to the interfaces)
-
-b.	Your preferred display name (first and last name)
-
-c.	Any affiliation you have with [ClinGen](https://www.clinicalgenome.org/)
-
-
-iii.	We will write back to you to confirm that your email address has been registered and can be used for logging in to the interfaces.
+If you are a part of an affiliation please follow the above steps and also ask your coordinator to arrange for you to be added to the affiliation. The ClinGen Variant Curation Interface is available for public use. The ClinGen Gene Curation Interface is restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
 
 
 ## LOGGING IN
@@ -138,23 +136,11 @@ You can try out the test version of the ClinGen interfaces ([https://curation-te
 
 In both the test/demo ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.
 
-a.	If you are a first time user you will need to go to the “**Sign Up**” tab and enter your registered email address, enter your desired password, and then click “**Sign Up**.” 
-
-![](https://drive.google.com/uc?id=1RJDwH2D7arHkhAfrMjYsvsZ2cEfDfd78)
-
-As a first time user, you will also need to be verified by Auth0. When you sign up you will be sent an email in which you need to click the link in order to verify your account. After doing this you should be able to now “log in” using your email and password.
-
-b.	If you are a returning user accessing the interfaces from a different operating system then you will see the pop-up above, in which case you should re-enter your registered email address and your selected password on the “**Log In**” tab and then click “**LOG IN**.” 
-
-c.	If you are a returning user accessing the interfaces from your usual operating system then your last log in details will likely be saved and you will see the pop-up shown below, in which case you only need to click on your email address to login. 
-
-![](https://drive.google.com/uc?id=1-nql_d6yj8YMzfsGko5HQWDFjPDRFlLY)
-
 
 ### 3. Login Troubleshooting
 
-i.	Have you registered your email address by emailing us at clingen-helpdesk@lists.stanford.edu?
-ii.	Have you received confirmation from us that your email address has been registered? 
+1. Please confirm you've authenticated your email by receiving and entering the sent code. 
+2. Otherwise please reach out for assistance by emailing us at clingen-helpdesk@lists.stanford.edu. Helpful information to include are: Screenshots of error messages received, timelines of actions including time zones (e.g. when did you try to sign in), and what browser you are using to access the site.
 
 
 ## AFFILIATIONS
