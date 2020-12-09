@@ -22,7 +22,7 @@
 
 ### 1. About the new site 
 
-**Upcoming**: In mid-December 2020 we will launch a new "2.0" rearchitected VCI/GCI platform. If you had a VCI/GCI login before December 2020 your account will be transferred along with all of your curation data and affiliations.
+**Upcoming**: On December 10th, 2020 we will launch a new "2.0" rearchitected VCI/GCI platform. If you had a VCI/GCI login before December 9th, 2020 your account will be transferred along with all of your curation data and affiliations.
 
 ### 2. How to access the site and curations
 To access your curations within the new platform please do the following: 
