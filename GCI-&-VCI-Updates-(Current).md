@@ -1,6 +1,6 @@
 # 2.0 GCI/VCI Platform
 
-## 2020-12-TBD 
+## 2020-12-10 
 
 ### New functionality and features:
 
