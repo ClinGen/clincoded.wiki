@@ -130,7 +130,7 @@ If you are a part of an affiliation please follow the above steps and also ask y
 
 ### 1. Demo Login
 
-You can try out the test version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by clicking on the 'Demo Login' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account.
+You can try out the test version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by clicking on the 'Demo Login' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account. December 2020 note: this feature is not currently available, please sign up for an account if desired.
 
 ### 2. ClinGen Registered User Login
 
