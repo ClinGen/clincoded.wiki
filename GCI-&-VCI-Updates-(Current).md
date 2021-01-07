@@ -1,11 +1,18 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-01-06
+
+### Sitewide
+* 6 new Affiliations (87 total)
+
+
 ## 2020-12-10 
 
 ### New functionality and features:
 
 ### Sitewide
 * Variant selection UI improved (ClinGen Allele Registry IDs and ClinVar Variation IDs are now automatically recognized)
+* 5 new Affiliations (81 total)
 
 ### Gene Curation Interface (GCI)
 * Users able to change MONDO IDs on unpublished Gene-Disease records
