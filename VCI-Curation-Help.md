@@ -12,9 +12,8 @@
 2.	[How to Register](#2-how-to-register)
 
 **LOGGING IN**
-1.  [Demo Login](#1-demo-login)
-2.  [ClinGen Registered User Login](#2-clingen-registered-user-login)
-3.  [Login Troubleshooting](#3-login-troubleshooting)
+1.  [ClinGen Registered User Login](#1-clingen-registered-user-login)
+2.  [Login Troubleshooting](#2-login-troubleshooting)
 
 **AFFILIATIONS**
 1.	[What is an Affiliation?](#1-what-is-an-affiliation)
@@ -108,18 +107,16 @@ If you're having issues accessing the new site please try the following:
 
 ### 1. When to Register
 
-
 We recommend curators become familiar with the interface by exploring the test interface before curating “real” evidence into the production interface.
-
-ClinGen curators who would like to access the production version of the ClinGen curation interfaces (https://curation.clinicalgenome.org/) will need to register for production interface (see section 2, below, on how to register).  Data entered into the production interface is permanently saved, so this interface should only be used for “real” curation.
-
 
 ### 2. How to Register
 
 You can register for an account using the following steps:
 1. Navigate to the site https://curation-test.clinicalgenome.org/, click "login" in the upper right corner. 
-2. Fill out the form.
-3. Retrieve the code from your email address and use that to authenticate your email address. You will also be asked to agree to the site's Terms of Use. 
+2. Click on "Create Account" in the modal
+3. Fill out the form.
+4. Retrieve the code from your email address and use that to authenticate your email address. You will also be asked to agree to the site's Terms of Use. 
+5. For production registration you can follow the same steps (2-4) at https://curation.clinicalgenome.org
 Please note: You must be validated by an admin to finalize access, this may take a few days and you will be emailed when it's completed. Email us at clingen-helpdesk@lists.stanford.edu to expedite the process. 
 
 ![](https://drive.google.com/uc?id=13ZPJAOYUR4JRe8YJg5nvGSGjqwrPPOco)
@@ -129,16 +126,12 @@ If you are a part of an affiliation please follow the above steps and also ask y
 
 ## LOGGING IN
 
-### 1. Demo Login
-
-You can try out the test version of the ClinGen interfaces ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) by clicking on the 'Demo Login' button in the header. You will be logged in to the test version of the interfaces under a generic “ClinGen Curator” account. December 2020 note: this feature is not currently available, please sign up for an account if desired.
-
-### 2. ClinGen Registered User Login
+### 1. ClinGen Registered User Login
 
 In both the test/demo ([https://curation-test.clinicalgenome.org/](https://curation-test.clinicalgenome.org/)) and production ([https://curation.clinicalgenome.org/](https://curation.clinicalgenome.org/)) versions of the ClinGen curation interfaces users who have registered an email address with us can login by clicking the “**Login**” button in the header.
 
 
-### 3. Login Troubleshooting
+### 2. Login Troubleshooting
 
 1. Please confirm you've authenticated your email by receiving and entering the sent code. 
 2. Otherwise please reach out for assistance by emailing us at clingen-helpdesk@lists.stanford.edu. Helpful information to include are: Screenshots of error messages received, timelines of actions including time zones (e.g. when did you try to sign in), and what browser you are using to access the site.
