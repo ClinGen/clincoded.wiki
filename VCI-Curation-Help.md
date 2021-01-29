@@ -2,11 +2,12 @@
 
 ## Table of Contents
 
-**LOGGING IN TO THE 2.0 SITE**
+**LOGGING IN TO THE 2.0 SITE AND HELPFUL VIDEOS**
 1. [About the new site](#1-about-the-new-site)
 2. [How to access the site and curations](#2-how-to-access-the-site-and-curations)
 3. [Troubleshooting access](#3-troubleshooting-access)
-
+4. [Helpful videos](#4-helpful-videos)
+   
 **REGISTRATION**
 1.	[When to Register](#1-when-to-register)
 2.	[How to Register](#2-how-to-register)
@@ -101,7 +102,12 @@ If you're having issues accessing the new site please try the following:
    * Check your spam email folder if you don't receive an email with a code within about 15 minutes of clicking on the "resend code" button. The email containing the code will be titled "Your verification code" and be sent from the email address domain "@verificationemail.com"
 2. If you logged in but can't see any content: 
    * Do a hard refresh on your browser (google how to do this for the browser you are using).
-3. If you are still having issues please contact us at clingen-helpdesk@lists.stanford.edu.   
+3. If you are still having issues please contact us at clingen-helpdesk@lists.stanford.edu. 
+
+### 4. Helpful videos
+1. [Getting started](https://drive.google.com/file/d/18jBJhVMwPYxTFSjeBouN5Z0bvlzDZchp/view?usp=sharing)
+2. [Affiliations](https://drive.google.com/file/d/1PQzTPLehRreZTDYPvUma81rWvuyO2XPo/view?usp=sharing)
+3. [VCI Tutorial](https://drive.google.com/drive/folders/14dYa8jWWRnMRbKhCBXu36mAgTClZXDy0?usp=sharing)
 
 ## REGISTRATION
 
