@@ -2,12 +2,14 @@
 
 ## Table of Contents
 
-**LOGGING IN TO THE 2.0 SITE AND HELPFUL VIDEOS**
+**LOGGING IN TO THE 2.0 SITE**
 1. [About the new site](#1-about-the-new-site)
 2. [How to access the site and curations](#2-how-to-access-the-site-and-curations)
 3. [Troubleshooting access](#3-troubleshooting-access)
-4. [Helpful videos](#4-helpful-videos)
-   
+
+**HELPFUL VIDEOS**
+1. [Helpful videos on getting started, affiliations, and using the VCI](#1-videos-to-help-you-get-started)
+ 
 **REGISTRATION**
 1.	[When to Register](#1-when-to-register)
 2.	[How to Register](#2-how-to-register)
@@ -104,10 +106,12 @@ If you're having issues accessing the new site please try the following:
    * Do a hard refresh on your browser (google how to do this for the browser you are using).
 3. If you are still having issues please contact us at clingen-helpdesk@lists.stanford.edu. 
 
-### 4. Helpful videos
-1. [Getting started](https://drive.google.com/file/d/18jBJhVMwPYxTFSjeBouN5Z0bvlzDZchp/view?usp=sharing)
-2. [Affiliations](https://drive.google.com/file/d/1PQzTPLehRreZTDYPvUma81rWvuyO2XPo/view?usp=sharing)
-3. [VCI Tutorial](https://drive.google.com/drive/folders/14dYa8jWWRnMRbKhCBXu36mAgTClZXDy0?usp=sharing)
+## HELPFUL VIDEOS
+
+### 1. Videos to help you get started
+1. To learn how to register and sign in please see: [Getting started](https://drive.google.com/file/d/18jBJhVMwPYxTFSjeBouN5Z0bvlzDZchp/view?usp=sharing)
+2. To learn about affiliations please see: [Affiliations](https://drive.google.com/file/d/1PQzTPLehRreZTDYPvUma81rWvuyO2XPo/view?usp=sharing)
+3. To watch a tutorial on the VCI please see: [VCI Tutorial](https://drive.google.com/drive/folders/14dYa8jWWRnMRbKhCBXu36mAgTClZXDy0?usp=sharing)
 
 ## REGISTRATION
 
