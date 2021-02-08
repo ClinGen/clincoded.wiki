@@ -16,13 +16,13 @@
 
 ### Gene Curation Interface (GCI)
 * Users able to change MONDO IDs on unpublished Gene-Disease records
-* 2 new searchable fields added to GCI dashboard table (Classification/Modified and Last Modified)
+* 2 new searchable fields added to GCI dashboard table (Classification and Last Modified)
 * SOP version 8 added as an option upon Approval (updates to GCI to fully support SOP v8 in the gene curation process will be released in early 2021)
 * Medaka added as an option for non-human model organism
 * Links to the GeneTracker updated
 
 ### Variant Curation Interface (VCI)
-* 3 new searchable fields added to VCI dashboard table (Pathogenicity/Modified, Met Criteria, and Last Modified)
+* 3 new searchable fields added to VCI dashboard table (Classification, Met Criteria, and Last Modified)
 * Links added to 2 splice tools: SpliceAI and varSEAK
 
 ## LOGGING IN TO THE 2.0 SITE
