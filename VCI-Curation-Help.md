@@ -122,12 +122,12 @@ We recommend curators become familiar with the interface by exploring the test i
 ### 2. How to Register
 
 You can register for an account using the following steps:
-1. Navigate to the site https://curation-test.clinicalgenome.org/, click "login" in the upper right corner. 
-2. Click on "Create Account" in the modal
-3. Fill out the form.
-4. Retrieve the code from your email address and use that to authenticate your email address. You will also be asked to agree to the site's Terms of Use. 
-5. For production registration you can follow the same steps (2-4) at https://curation.clinicalgenome.org
-Please note: You must be validated by an admin to finalize access, this may take a few days and you will be emailed when it's completed. Email us at clingen-helpdesk@lists.stanford.edu to expedite the process. 
+1. We have two sites, the production site at https://curation.clinicalgenome.org/, and the test site at https://curation-test.clinicalgenome.org/. 
+2. To register for either site click "login" in the upper right corner. 
+3. Click on "Create Account" in the modal
+4. Fill out the form.
+5. Retrieve the code from your email address and use that to authenticate your email address. You will also be asked to agree to the site's Terms of Use. 
+6. The test site will automatically add you as a curator, for the production site you must be validated by an admin to finalize access, this may take a few days and you will be emailed when it's completed. Email us at clingen-helpdesk@lists.stanford.edu to expedite the process. 
 
 ![](https://drive.google.com/uc?id=13ZPJAOYUR4JRe8YJg5nvGSGjqwrPPOco)
 
