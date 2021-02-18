@@ -128,10 +128,10 @@ We have two sites, the production site at https://curation.clinicalgenome.org/, 
 3. Fill out the form.
 4. Retrieve the code from your email address and use that to authenticate your email address. You will also be asked to agree to the site's Terms of Use. 
 5. The test site will automatically add you as a curator, for the production site you must be validated by an admin to finalize access, this may take a few days and you will be emailed when it's completed. Email us at clingen-helpdesk@lists.stanford.edu to expedite the process. 
+6. If you are a part of an affiliation please follow the above steps and also ask your coordinator to arrange for you to be added to the affiliation. The ClinGen Variant Curation Interface is available for public use. The ClinGen Gene Curation Interface is restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
 
 ![](https://drive.google.com/uc?id=13ZPJAOYUR4JRe8YJg5nvGSGjqwrPPOco)
 
-If you are a part of an affiliation please follow the above steps and also ask your coordinator to arrange for you to be added to the affiliation. The ClinGen Variant Curation Interface is available for public use. The ClinGen Gene Curation Interface is restricted to use by ClinGen curators. If you would like to collaborate on gene curation, please contact ClinGen at clingen@clinicalgenome.org.
 
 
 ## LOGGING IN
