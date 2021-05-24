@@ -9,7 +9,7 @@
 ## 2021-04-05
 
 ### Variant Curation Interface (VCI)
-* Variant Prioritization -- beta release (5 genes only: )
+* Variant Prioritization -- beta release (5 genes only: PTEN, CDH1, GAA, PAH, and RUNX1)
 
 
 ## 2021-02-03
