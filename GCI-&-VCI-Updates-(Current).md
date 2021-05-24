@@ -2,7 +2,7 @@
 
 ## 2021-05-21
 
-### GCI
+### Gene Curation Interface (GCI)
 * Mitochondrial inheritance -- ability to score, approve, and publish gene-disease classifications with mitochondrial inheritance
 
 
