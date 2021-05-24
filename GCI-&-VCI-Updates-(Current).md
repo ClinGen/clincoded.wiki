@@ -1,9 +1,9 @@
 # 2.0 GCI/VCI Platform
 
-## 2021-01-06
+## 2021-05-21
 
-### Sitewide
-* 6 new Affiliations (87 total)
+### GCI
+* Mitochondrial inheritance -- ability to score, approve, and publish gene-disease classifications with mitochondrial inheritance
 
 
 ## 2020-12-10 
