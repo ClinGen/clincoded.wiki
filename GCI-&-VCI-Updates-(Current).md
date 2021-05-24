@@ -6,6 +6,31 @@
 * Mitochondrial inheritance -- ability to score, approve, and publish gene-disease classifications with mitochondrial inheritance
 
 
+## 2021-04-05
+
+### Variant Curation Interface (VCI)
+* Variant Prioritization -- beta release (5 genes only: )
+
+
+## 2021-02-03
+
+### Sitewide
+* Demo site registration is now self-service
+
+
+## 2021-01-26
+
+### Sitewide
+* VCI dashboard table "pathogenicity" updated to "classification" and only show final classifications for provisional/approved classifications
+* GCI dashboard table updated to only show final classifications for provisional/approved classifications 
+
+
+## 2021-01-21
+
+### Gene Curation Interface (GCI)
+* Evidence summary text now required to save a classification
+
+
 ## 2020-12-10 
 
 ### New functionality and features:
