@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-06-01
+
+### Variant Curation Interface (VCI)
+* LOVD link -- displayed on basic info tab when data is available at that genomic position
+
+
 ## 2021-05-21
 
 ### Gene Curation Interface (GCI)
