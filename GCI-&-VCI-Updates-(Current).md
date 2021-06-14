@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-06-14
+
+### Sitewide
+* Dashboard tables -- loading speeds up to three times faster
+
+
 ## 2021-06-01
 
 ### Variant Curation Interface (VCI)
