@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-07-08
+
+### Gene Curation Interface (GCI)
+* SOPv8 test site -- released for testing new GCI SOPv8 scoring framework
+
+
 ## 2021-07-07
 
 ### Gene Curation Interface (GCI)
