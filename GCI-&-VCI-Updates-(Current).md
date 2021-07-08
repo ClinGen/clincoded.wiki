@@ -3,7 +3,7 @@
 ## 2021-07-07
 
 ### Gene Curation Interface (GCI)
-* Time unit options -- extended to include "Hours", and "Weeks gestation" 
+* Age units -- extended to include options for "Hours", and "Weeks gestation" 
 
 
 ## 2021-06-14
