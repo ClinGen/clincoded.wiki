@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-07-07
+
+### Gene Curation Interface (GCI)
+* Time unit options -- extended to include "Hours", and "Weeks gestation" 
+
+
 ## 2021-06-14
 
 ### Sitewide
