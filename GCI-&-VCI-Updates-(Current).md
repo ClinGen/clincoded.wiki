@@ -1,5 +1,11 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-07-29
+
+### Variant Curation Interface (VCI)
+* Comprehensive audit trail -- view the full edit history for each interpretation
+
+
 ## 2021-07-08
 
 ### Gene Curation Interface (GCI)
