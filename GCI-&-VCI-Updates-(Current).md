@@ -1,7 +1,5 @@
 # 2.0 GCI/VCI Platform
 
-The Gene Curation Interface (GCI ) is kept up-to-date with ClinGen’s Gene-Disease Validity Standard Operating Procedures. As such, the GCI was updated today to support Gene Disease Clinical Validity SOPv8 
-
 ## 2021-07-30
 
 ### Gene Curation Interface (GCI)
