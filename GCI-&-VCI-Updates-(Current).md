@@ -1,5 +1,14 @@
 # 2.0 GCI/VCI Platform
 
+The Gene Curation Interface (GCI ) is kept up-to-date with ClinGen’s Gene-Disease Validity Standard Operating Procedures. As such, the GCI was updated today to support Gene Disease Clinical Validity SOPv8 
+
+## 2021-07-30
+
+### Gene Curation Interface (GCI)
+* SOPv8 update -- the GCI now supports SOPv8(https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedure-version-8/), including the scoring of individual variants instead of probands
+
+
+
 ## 2021-07-29
 
 ### Variant Curation Interface (VCI)
