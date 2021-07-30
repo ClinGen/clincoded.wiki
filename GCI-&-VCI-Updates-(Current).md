@@ -3,7 +3,7 @@
 ## 2021-07-30
 
 ### Gene Curation Interface (GCI)
-* SOPv8 update -- the GCI now supports SOPv8 (https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedure-version-8/), including the scoring of individual variants instead of probands
+* SOPv8 update -- the GCI now supports SOPv8 (https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedure-version-8/), such as the scoring of individual variants instead of probands
 
 
 
