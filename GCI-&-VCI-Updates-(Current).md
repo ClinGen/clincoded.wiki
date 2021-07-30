@@ -4,6 +4,7 @@
 
 ### Gene Curation Interface (GCI)
 * SOPv8 update -- the GCI now supports SOPv8 (https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedure-version-8/), such as the scoring of individual variants instead of probands
+* Earliest clinical publication -- users can select which paper(s) represents the earliest clinical publication(s) to assist with determining 'Replication Over Time'
 
 
 
