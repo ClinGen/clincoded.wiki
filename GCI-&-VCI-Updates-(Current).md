@@ -1,5 +1,12 @@
 # 2.0 GCI/VCI Platform
 
+## 2021-08-06
+
+### Variant Curation Interface (GCI)
+* Variant Prioritization (VP) -- allows filtering of bulk variants sets for any given gene
+
+
+
 ## 2021-07-30
 
 ### Gene Curation Interface (GCI)
