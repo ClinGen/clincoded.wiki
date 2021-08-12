@@ -19,6 +19,7 @@ The Variant Prioritization (VP) is a VCI feature requested by ClinGen Expert Pan
 Any user with an active curation interface login can access the VP. The VP can be accessed from both the [demo/test interface](https://curation-test.clinicalgenome.org/) and the [production interface](https://curation.clinicalgenome.org). Select VP features for saving searches are restricted to users logged in as an affiliation. 
 
 To access the VP from within the interfaces, click on the “Variant Prioritization” button in the top right of the screen. 
+
 ![](https://drive.google.com/file/d/1qao5Vmc3YKzSCq2vsc_VVS4bfKobsA2Z/view?usp=sharing)
 
 ## 3. VP Searches 
