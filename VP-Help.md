@@ -22,6 +22,7 @@ To access the VP from within the interfaces, click on the “Variant Prioritizat
 
 ![](https://drive.google.com/file/d/1qao5Vmc3YKzSCq2vsc_VVS4bfKobsA2Z/view?usp=sharing)
 
+
 ## 3. VP Searches 
 Searches on the VP are currently based on the HGNC gene name. A list of all supported genes is displayed under the search bar on the search page. The VP will return all variants for the given gene identified to ClinGen’s Allele Registry, along with their associated data. This search process may take a few minutes. 
 
