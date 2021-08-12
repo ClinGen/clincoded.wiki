@@ -48,6 +48,9 @@ d. gnomAD v.2.1.1 subpopulations, total, male and female, and population filters
 e. REVEL scores
 f. VCI interpretation status
 
+Filters can be added using the [+ add filter] button, and the filter options are expanded using the right-handed arrow. 
+![](https://drive.google.com/uc?id=1_ud7WYn9sVap5rbBUtTxSeGYjnBKZvAn)
+
 ## 6. Columns 
 
 ## 7. The VP Data Pipeline
