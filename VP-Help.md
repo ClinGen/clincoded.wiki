@@ -49,6 +49,7 @@ e. REVEL scores
 f. VCI interpretation status
 
 Filters can be added using the [+ add filter] button, and the filter options are expanded using the right-handed arrow. 
+
 ![](https://drive.google.com/uc?id=1_ud7WYn9sVap5rbBUtTxSeGYjnBKZvAn)
 
 ## 6. Columns 
