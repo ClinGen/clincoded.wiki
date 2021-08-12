@@ -20,7 +20,7 @@ Any user with an active curation interface login can access the VP. The VP can b
 
 To access the VP from within the interfaces, click on the “Variant Prioritization” button in the top right of the screen. 
 
-![](https://drive.google.com/file/d/1qao5Vmc3YKzSCq2vsc_VVS4bfKobsA2Z/view?usp=sharing)
+![](https://drive.google.com/uc?id=1qao5Vmc3YKzSCq2vsc_VVS4bfKobsA2Z)
 
 
 ## 3. VP Searches 
