@@ -30,6 +30,15 @@ Searches on the VP are currently based on the HGNC gene name. A list of all supp
 
 ## 4. The Filter View
 
+![](https://drive.google.com/uc?id=1xR-dYGekItxrK4M-0iy-dkVVcGx3B5RE)
+The filter view has the following sections: 
+a. The search term used for the search
+b. The filters applied
+c. Toggle the "columns" section to control the data displayed in the "Selection" section.
+d. Use the "Add Filter" button to add new filters 
+e. The filter progress bar shows how many variants were initially selected for, how many match and don't match the applied filters, and how many variants are actively selected in the selection section.
+f. The selection section displays the data for filtered upon variants and enables specific variant selection. 
+
 ## 5. Filters
 
 ## 6. Columns 
