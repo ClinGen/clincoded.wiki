@@ -40,6 +40,13 @@ e. The filter progress bar shows how many variants were initially selected for, 
 f. The selection section displays the data for filtered upon variants and enables specific variant selection. 
 
 ## 5. Filters
+The VP supports the following filters: 
+a. ClinVar Aggregated Clinical Significance
+b. ClinVar Review Status
+c. Molecular Consequences (limited to MANE select transcripts)
+d. gnomAD v.2.1.1 subpopulations, total, male and female, and population filters for both exome and genomes
+e. REVEL scores
+f. VCI interpretation status
 
 ## 6. Columns 
 
