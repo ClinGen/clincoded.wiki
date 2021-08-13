@@ -40,15 +40,9 @@ e. The filter progress bar shows how many variants were initially selected for, 
 f. The selection section displays the data for filtered upon variants and enables specific variant selection. 
 
 ## 5. Filters
-The VP supports the following filters: 
-a. ClinVar Aggregated Clinical Significance
-b. ClinVar Review Status
-c. Molecular Consequences (limited to MANE select transcripts)
-d. gnomAD v.2.1.1 subpopulations, total, male and female, and population filters for both exome and genomes
-e. REVEL scores
-f. VCI interpretation status
+The VP supports the following filters:ClinVar Aggregated Clinical Significance, ClinVar Review Status, Molecular Consequences (limited to MANE select transcripts), gnomAD v.2.1.1 (subpopulations, total, male and female, and population filters for both exome and genomes), REVEL scores, VCI interpretation status.
 
-Filters can be added using the [+ add filter] button, and the filter options are expanded using the right-handed arrow. 
+Filters can be added using the "+ add filter" button, and the filter options are expanded using the right-handed arrow. Applied filters are displayed in the filter view. 
 
 ![](https://drive.google.com/uc?id=1_ud7WYn9sVap5rbBUtTxSeGYjnBKZvAn)
 
@@ -64,4 +58,5 @@ The data in the VP originates from multiple sources, specifically: Ensembl, MANE
 ## 9. Saving Searches
 
 ## 10. Loading Searches 
+Previously saved affiliation VP searches can be loaded from the search page using the blue "View my saved searches" button, or from filter view using the blue "load" button near the search bar. 
 
