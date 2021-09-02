@@ -1,5 +1,9 @@
 # 2.0 GCI/VCI Platform
 
+NOTE: This has now been moved over to our new GitHub repo that represents our 2.0 platform. To view the updated document, please visit: 
+https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/GCI-&-VCI-Updates-(Current)
+
+
 ## 2021-08-06
 
 ### Variant Curation Interface (VCI)
