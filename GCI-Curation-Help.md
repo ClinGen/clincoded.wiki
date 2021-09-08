@@ -1,3 +1,7 @@
+This was the curation help for the retired 1.0 GCI/VCI platform. To see the Help doc for the current 2.0 platform, go to: [Curation Help for GCI](https://github.com/ClinGen/gene-and-variant-curation-tools/wiki/Curation-Help-for-GCI)
+
+
+
 # Gene Curation Interface Help Doc
 
 ## Table of Contents
